@@ -143,15 +143,13 @@ def main():
 
     with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
         excluded = 0
-        null_dates = 0
+        seen_paths = set()
+        dup_paths = 0
         bad_clock = []
         for n, row in enumerate(csv.reader(f), start=1):
             row = (row + [""] * 5)[:5]
             if any(EXCLUDE in v.upper() for v in row):
                 excluded += 1
-                continue
-            if row[3].strip().upper() == "NULL":
-                null_dates += 1
                 continue
             area, insp, clock, date, path = row
             eid = equip_id(area)
@@ -163,6 +161,11 @@ def main():
             if not vw:
                 bad_clock.append(row)
                 continue
+            pkey = path.strip().upper()
+            if pkey in seen_paths:  # keep only the first row for each Path
+                dup_paths += 1
+                continue
+            seen_paths.add(pkey)
             fn = "_".join([eid, iid, cd, vw]).replace('"', "").replace("/", "-")
             all_rows.append(row + [eid, resp, iid, cd, vw, fn])
             problems = [k for k, v in (("no EquipID", eid), ("no lookup match (MISC)", matched),
@@ -173,7 +176,7 @@ def main():
     out = Path(a.csv_file).with_suffix(".xlsx")
     number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {null_dates} rows with NULL Date removed, {len(bad_clock)} rows with invalid Clock removed)")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed)")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
