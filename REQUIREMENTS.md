@@ -25,7 +25,7 @@ Add these headings to the five source columns, in order:
 ### 3. Row exclusions
 Remove a row from the output if any of the following is true:
 1. Any column contains the text `ZZZZ` (any capitalization).
-2. `Date` is not in the year **2021** (this includes `Date` = NULL).
+2. `Date` is not in the **year in the source file name** (e.g. `2021 DATA.csv` → keep only 2021; `2020 DATA.csv` → keep only 2020). This includes `Date` = NULL. If the file name has no year, the script stops and asks for one (`--year`).
 3. `Clock` does not contain a valid time (see step 8).
 4. The `Path` is the same as a row already kept (duplicate source file). Only the first row for each Path is kept.
 
@@ -93,7 +93,7 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 
 ## Decisions (review)
 1. EquipIDs not found in the Area of Responsibility file stay as **MISC**; no lookup additions.
-2. Only rows with a Date in **2021** are kept; rows with a NULL Date are **removed**.
+2. Only rows whose Date year matches the **year in the file name** are kept; rows with a NULL Date are **removed**.
 3. `+`, `,`, spaces and `&` are **allowed** in Filename.
 4. Duplicate Filenames are not numbered; only the first row is kept (see #8).
 5. Rows with a duplicate Path are **excluded**; the first row for each Path is kept.

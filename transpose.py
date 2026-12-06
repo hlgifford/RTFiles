@@ -179,10 +179,16 @@ def main():
     ap.add_argument("--date-source", choices=["path", "date"], default="path",
                     help="CreateDate from first 10 chars of Path (default) or from the Date column")
     ap.add_argument("--output", default=None, help="output .xlsx name (default: CSV name with .xlsx)")
-    ap.add_argument("--year", default="2021",
-                    help="keep only rows whose Date is in this year ('' to disable)")
+    ap.add_argument("--year", default=None,
+                    help="keep only rows whose Date is in this year "
+                         "(default: the 4-digit year in the CSV file name; '' to disable)")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
     a = ap.parse_args()
+    if a.year is None:
+        m = re.search(r"(?<!\d)((?:19|20)\d{2})(?!\d)", Path(a.csv_file).name)
+        if not m:
+            sys.exit(f"No year found in file name {a.csv_file!r}; pass --year YYYY (or --year '' to disable)")
+        a.year = m.group(1)
 
     lookup = load_lookup(a.lookup_xlsx, a.key_col)
     all_rows = [HEADERS + NEW_COLS]
