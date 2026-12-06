@@ -106,7 +106,8 @@ def create_date(s):
 
 
 def view(s):
-    m = re.fullmatch(r"(\d{1,2})[:;](\d{2})", s.strip())
+    # accepts "6:00", "12;30", and a time followed by a note, e.g. "06:00 / RESHOT"
+    m = re.match(r"(\d{1,2})[:;](\d{2})(?:\s|$)", s.strip())
     return f"{int(m.group(1)):02d}{m.group(2)}" if m else ""
 
 

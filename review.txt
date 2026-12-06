@@ -1,5 +1,5 @@
 Wrote 2021 DATA.xlsx (11803 rows, 111 rows containing ZZZZ removed, 932 rows with NULL Date removed)
-2335 rows need review:
+2334 rows need review:
   row 2: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-09
   row 3: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-11
   row 4: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-11
@@ -7,7 +7,6 @@ Wrote 2021 DATA.xlsx (11803 rows, 111 rows containing ZZZZ removed, 932 rows wit
   row 6: no lookup match (MISC) | 54>177KE | 9:00 | 2018-04-14
   row 7: no lookup match (MISC) | 54>177KE | 9:00 | 2021-08-13
   row 395: no lookup match (MISC) | 54>177KE | 3:00 | 2021-08-13
-  row 630: bad time | FIELD>01C | 06:00 / RESHOT | 2019-07-10
   row 722: no lookup match (MISC) | 4946>FS3-BKP6-377 | 12:00 | 2021-12-17
   row 723: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2008-01-11
   row 724: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2017-03-31
@@ -200,3 +199,4 @@ Wrote 2021 DATA.xlsx (11803 rows, 111 rows containing ZZZZ removed, 932 rows wit
   row 2941: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2019-09-05
   row 2942: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2021-05-26
   row 2943: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2008-01-11
+  row 2944: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2013-06-15
