@@ -31,7 +31,7 @@ Add these headings to the five source columns, in order:
 ### 3. Row exclusions
 Remove a row from the output if any of the following is true:
 1. Any column contains the text `ZZZZ` (any capitalization).
-1a. `InspectID` contains `Test` (any capitalization, e.g. `TEST`, `test`, `TEST1`).
+1a. `Area` or `InspectID` contains `Test` (any capitalization, e.g. `TEST`, `test`, `TEST1`, `TEST>SHOTS`).
 2. `Date` is not in the **year in the source file name** (e.g. `2021 DATA.csv` → keep only 2021; `2020 DATA.csv` → keep only 2020). This includes `Date` = NULL. If the file name has no year, the script stops and asks for one (`--year`).
 3. `Clock` does not contain a valid time (see step 8).
 4. The `Path` is the same as a row already kept (duplicate source file). Only the first row for each Path is kept.
@@ -43,6 +43,8 @@ The source CSV is not modified; rows are only left out of the Excel output.
 ### 4. EquipID
 - If `Area` contains `>`, take the characters after the first `>`.
   Example: `FIELD>14-PWI/SWI` → `14-PWI/SWI`
+- Any further `>` after the first is removed.
+  Example: `4955>>8"-B5.3-NGL-62` → `8"-B5.3-NGL-62` (the `"` is then removed from the Filename)
 - If there is no `>`, copy `Area` as is.
   Example: `WI 8` → `WI 8`
 

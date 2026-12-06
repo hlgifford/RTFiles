@@ -95,7 +95,8 @@ def load_lookup(path, key_col):
 
 
 def equip_id(area):
-    return area.split(">", 1)[1].strip() if ">" in area else area.strip()
+    # text after the first ">"; any further ">" is removed ("4955>>8-B5" -> "8-B5")
+    return area.split(">", 1)[1].replace(">", "").strip() if ">" in area else area.strip()
 
 
 def clean_inspect(s):
@@ -214,7 +215,7 @@ def main():
             if any(EXCLUDE in v.upper() for v in row):
                 excluded += 1
                 continue
-            if "TEST" in row[1].upper():  # InspectID contains Test (any case)
+            if "TEST" in row[0].upper() or "TEST" in row[1].upper():  # Area or InspectID contains Test (any case)
                 test_rows += 1
                 continue
             if a.year and not row[rule_col].strip().startswith(f"{a.year}-"):
@@ -266,7 +267,7 @@ def main():
         later_dups = []
         number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in Area or InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
