@@ -123,26 +123,32 @@ def main():
 
     with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
         excluded = 0
+        null_dates = 0
         for n, row in enumerate(csv.reader(f), start=1):
             row = (row + [""] * 5)[:5]
             if any(EXCLUDE in v.upper() for v in row):
                 excluded += 1
                 continue
+            if row[3].strip().upper() == "NULL":
+                null_dates += 1
+                continue
             area, insp, clock, date, path = row
             eid = equip_id(area)
             resp = lookup.get(eid.upper(), "")
+            matched = bool(resp)
+            resp = resp or "MISC"
             iid = clean_inspect(insp)
             cd, vw = create_date(date), view(clock)
             fn = "_".join([eid, iid, cd, vw])
             all_rows.append(row + [eid, resp, iid, cd, vw, fn])
-            problems = [k for k, v in (("no EquipID", eid), ("no lookup match", resp),
+            problems = [k for k, v in (("no EquipID", eid), ("no lookup match (MISC)", matched),
                                        ("bad date", cd), ("bad time", vw)) if not v]
             if problems:
                 review.append((len(all_rows), ", ".join(problems), area, clock, date))
 
     out = Path(a.csv_file).with_suffix(".xlsx")
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed)")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {null_dates} rows with NULL Date removed)")
     print(f"{len(review)} rows need review:")
     for r in review[:200]:
         print("  row %d: %s | %s | %s | %s" % r)
