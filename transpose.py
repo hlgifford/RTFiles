@@ -145,6 +145,15 @@ def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020, key=None):
     return kept, dropped
 
 
+def drop_later_duplicates(rows, col=-1):
+    """Keep the first row (source order) for each Filename; drop the rest."""
+    seen, kept, dropped = set(), [rows[0]], []
+    for r in rows[1:]:
+        (dropped if r[col] in seen else kept).append(r)
+        seen.add(r[col])
+    return kept, dropped
+
+
 def number_duplicates(rows, col=-1):
     """Append _1, _2, ... (in row order) to every Filename that occurs more than once."""
     from collections import Counter
@@ -218,9 +227,14 @@ def main():
             all_rows, key=lambda r: (r[5].upper(), r[7].upper(), r[9]))
     else:
         all_rows, old_dups = drop_old_duplicates(all_rows)
-    number_duplicates(all_rows)
+    if a.date_source == "path":
+        # remaining duplicate Filenames (ties on the latest date): keep the first row only
+        all_rows, later_dups = drop_later_duplicates(all_rows)
+    else:
+        later_dups = []
+        number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date))")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
