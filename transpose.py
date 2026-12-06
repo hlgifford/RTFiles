@@ -119,7 +119,7 @@ def view(s):
     return f"{int(m.group(1)):02d}{m.group(2)}" if m else ""
 
 
-def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020):
+def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020, key=None):
     """For Filenames that occur more than once, keep only the row(s) with the most
     recent Date, and only if that Date is in min_year or later. Rows with a
     unique Filename are always kept. A NULL or non-date Date never qualifies."""
@@ -129,15 +129,16 @@ def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020):
         d = r[date_col].strip()
         return d if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and int(d[:4]) >= min_year else None
 
-    counts = Counter(r[col] for r in rows[1:])
+    key = key or (lambda r: r[col])
+    counts = Counter(key(r) for r in rows[1:])
     latest = defaultdict(str)
     for r in rows[1:]:
         d = valid_date(r)
-        if counts[r[col]] > 1 and d and d > latest[r[col]]:
-            latest[r[col]] = d
+        if counts[key(r)] > 1 and d and d > latest[key(r)]:
+            latest[key(r)] = d
     kept, dropped = [rows[0]], []
     for r in rows[1:]:
-        if counts[r[col]] == 1 or (valid_date(r) and valid_date(r) == latest[r[col]]):
+        if counts[key(r)] == 1 or (valid_date(r) and valid_date(r) == latest[key(r)]):
             kept.append(r)
         else:
             dropped.append(r)
@@ -210,7 +211,13 @@ def main():
                 review.append((len(all_rows), ", ".join(problems), area, clock, date))
 
     out = Path(a.output) if a.output else Path(a.csv_file).with_suffix(".xlsx")
-    all_rows, old_dups = drop_old_duplicates(all_rows)
+    if a.date_source == "date":
+        # Filename contains the Date, so group records of the same item
+        # (EquipID + InspectionID + View) across dates and keep the latest.
+        all_rows, old_dups = drop_old_duplicates(
+            all_rows, key=lambda r: (r[5].upper(), r[7].upper(), r[9]))
+    else:
+        all_rows, old_dups = drop_old_duplicates(all_rows)
     number_duplicates(all_rows)
     write_xlsx(out, all_rows)
     print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date))")
