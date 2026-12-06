@@ -1,0 +1,210 @@
+Wrote 2021 DATA - CreateDate from Date.xlsx (12056 rows, 111 rows containing ZZZZ removed, 8 rows with invalid Clock removed, 90 rows with duplicate Path removed, 581 duplicate-Filename rows removed (not the most recent 2020+ date))
+  removed (invalid Clock): FIELD>GC3/GC2MI | D-7281OB-1 | ROUNDTREE, JENSE | NULL | 2021\05\04\DIS_CROSS\6041290.dcm
+  removed (invalid Clock): FIELD>07C/15C | 044+25,009'00" | STATEN, STEVEN | 2021-05-08 | 2021\05\09\FS3_DS07\6042123.dcm
+  removed (invalid Clock): FIELD>M-69 | 27819 | WEIDNER, MARC | 2021-05-08 | 2021\05\09\GC2_M_PAD\6042854.dcm
+  removed (invalid Clock): FIELD>LS05-AL | GW 40+92,049'07" | FREDRICKSON, ROPE | NULL | 2021\06\15\LPC_DSL5\6052350.dcm
+  removed (invalid Clock): FIELD>LS05-AL | GW 40+92,049'07" | FREDRICKSON, ROPE | NULL | 2021\06\15\LPC_DSL5\6052351.dcm
+  removed (invalid Clock): FIELD>LS05-AL | GW 40+92,049'07" | FREDRICKSON, ROPE | NULL | 2021\06\15\LPC_DSL5\6052352.dcm
+  removed (invalid Clock): FIELD>LS05-AL | GW 40+92,049'07" | FREDRICKSON, ROPE | NULL | 2021\06\15\LPC_DSL5\6052353.dcm
+  removed (invalid Clock): 4946>FS3-BKP6-377 | 4946MW.71.5.D | Hilcorp | OT-18 | 2021\12\29\FS3_FS3\6779193.dcm
+3168 rows need review:
+  row 2: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-09
+  row 3: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-11
+  row 4: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-11
+  row 5: no lookup match (MISC) | 54>177KE | 9:00 | 2011-06-10
+  row 6: no lookup match (MISC) | 54>177KE | 9:00 | 2018-04-14
+  row 7: no lookup match (MISC) | 54>177KE | 9:00 | 2021-08-13
+  row 35: bad date | FIELD>02C | 6:00 | NULL
+  row 37: bad date | FIELD>02C | 6:00 | NULL
+  row 38: bad date | FIELD>02C | 6:00 | NULL
+  row 180: bad date | FIELD>E-47 | 9:00 | NULL
+  row 259: bad date | FIELD>12C | 6:00 | NULL
+  row 280: bad date | FIELD>12C | 6:00 | NULL
+  row 330: bad date | FIELD>12B | 6:00 | NULL
+  row 367: bad date | FIELD>12C | 6:00 | NULL
+  row 368: bad date | FIELD>12C | 6:00 | NULL
+  row 370: bad date | FIELD>12C | 6:00 | NULL
+  row 403: bad date | FIELD>18D | 6:00 | NULL
+  row 406: no lookup match (MISC) | 54>177KE | 3:00 | 2021-08-13
+  row 432: bad date | FIELD>01C | 6:00 | NULL
+  row 447: bad date | FIELD>01C | 6:00 | NULL
+  row 463: bad date | FIELD>G-74 | 6:00 | NULL
+  row 481: bad date | FIELD>G-74 | 6:00 | NULL
+  row 500: bad date | FIELD>01B | 6:00 | NULL
+  row 518: bad date | FIELD>D-86 | 6:00 | NULL
+  row 543: bad date | FIELD>K-36 | 6:00 | NULL
+  row 544: bad date | FIELD>K-36 | 6:00 | NULL
+  row 573: bad date | FIELD>LS02 TIE IN | 12:00 | NULL
+  row 574: bad date | FIELD>LS02 TIE IN | 12:00 | NULL
+  row 594: bad date | FIELD>LS02 TIE IN | 9:00 | NULL
+  row 596: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 597: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 599: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 600: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 602: bad date | FIELD>LS02 TIE IN | 4:30 | NULL
+  row 604: bad date | FIELD>LS02 TIE IN | 7:30 | NULL
+  row 609: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 610: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 611: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 619: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 624: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 625: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 626: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 628: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 630: bad date | FIELD>F-47 | 6:00 | NULL
+  row 643: bad date | FIELD>F-47 | 6:00 | NULL
+  row 680: bad date | FIELD>01C | 6:00 | NULL
+  row 693: bad date | FIELD>C-88 | 6:00 | NULL
+  row 694: bad date | FIELD>C-88 | 6:00 | NULL
+  row 707: bad date | FIELD>J-48 | 6:00 | NULL
+  row 764: no lookup match (MISC) | 4946>FS3-BKP6-377 | 12:00 | 2021-12-17
+  row 765: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2008-01-11
+  row 766: no lookup match (MISC) | 510>RB-01-D | 9:00 | 2017-03-31
+  row 767: no lookup match (MISC) | 510>RB-01-D | 4:30 | 2021-05-26
+  row 768: no lookup match (MISC) | 510>RB-01-D | 1:30 | 2021-05-26
+  row 769: no lookup match (MISC) | 510>RB-01-D | 10:30 | 2021-05-26
+  row 770: no lookup match (MISC) | 510>RB-01-D | 7:30 | 2021-05-26
+  row 771: no lookup match (MISC) | 510>RB-01-D | 7:30 | 2021-05-26
+  row 798: bad date | FIELD>J-42 | 6:00 | NULL
+  row 804: bad date | FIELD>J-42 | 6:00 | NULL
+  row 805: bad date | FIELD>J-42 | 6:00 | NULL
+  row 806: bad date | FIELD>J-42 | 6:00 | NULL
+  row 921: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 922: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 954: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 963: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 978: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 984: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 998: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1019: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1050: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1128: bad date | FIELD>J-46 | 6:00 | NULL
+  row 1137: bad date | FIELD>J-46 | 6:00 | NULL
+  row 1221: no lookup match (MISC) | 301>2918-F2.4 | 9:00 | 2018-02-03
+  row 1222: no lookup match (MISC) | 301>2918-F2.4 | 9:00 | 2021-07-14
+  row 1223: no lookup match (MISC) | 301>2918-F2.4 | 3:00 | 2018-02-03
+  row 1224: no lookup match (MISC) | 301>2918-F2.4 | 3:00 | 2021-07-14
+  row 1225: no lookup match (MISC) | 301>2916K4 | 3:00 | 2018-02-05
+  row 1226: no lookup match (MISC) | 301>2916K4 | 3:00 | 2018-10-30
+  row 1227: no lookup match (MISC) | 301>2916K4 | 3:00 | 2021-07-20
+  row 1228: no lookup match (MISC), bad date | 301>2916K4 | 9:00 | NULL
+  row 1229: no lookup match (MISC) | 301>2916K4 | 9:00 | 2007-06-25
+  row 1230: no lookup match (MISC) | 301>2916K4 | 9:00 | 2012-04-20
+  row 1231: no lookup match (MISC) | 301>2916K4 | 9:00 | 2017-05-22
+  row 1232: no lookup match (MISC) | 301>2916K4 | 9:00 | 2018-02-05
+  row 1233: no lookup match (MISC) | 301>2916K4 | 9:00 | 2020-05-18
+  row 1234: no lookup match (MISC) | 301>2916K4 | 3:00 | 2021-07-16
+  row 1235: no lookup match (MISC) | 301>2916K4 | 3:00 | 2018-02-05
+  row 1236: no lookup match (MISC) | 301>2916K4 | 3:00 | 2018-10-30
+  row 1237: no lookup match (MISC) | 301>2916K4 | 3:00 | 2021-07-16
+  row 1238: no lookup match (MISC) | 513>10901K | 6:00 | 2012-01-20
+  row 1239: no lookup match (MISC) | 513>10901K | 6:00 | 2017-05-15
+  row 1240: no lookup match (MISC) | 513>10901K | 6:00 | 2018-03-04
+  row 1241: no lookup match (MISC) | 513>10901K | 6:00 | 2021-07-12
+  row 1254: bad date | FIELD>12C | 6:00 | NULL
+  row 1276: bad date | FIELD>13D | 6:00 | NULL
+  row 1339: bad date | FIELD>C-88 | 0:00 | NULL
+  row 1364: no lookup match (MISC), bad date | 4955>BKP6-NGL-49-OT-501 | 6:00 | NULL
+  row 1365: no lookup match (MISC) | 301>2657KF | 10:30 | 2021-08-10
+  row 1372: bad date | FIELD>B-95 | 6:00 | NULL
+  row 1390: bad date | FIELD>B-95 | 6:00 | NULL
+  row 1391: bad date | FIELD>B-95 | 6:00 | NULL
+  row 1392: bad date | FIELD>B-95 | 6:00 | NULL
+  row 1393: bad date | FIELD>B-95 | 6:00 | NULL
+  row 1474: bad date | FIELD>N-42 | 6:00 | NULL
+  row 1490: bad date | FIELD>N-45 | 6:00 | NULL
+  row 1536: bad date | FIELD>01C | 7:30 | NULL
+  row 1697: no lookup match (MISC) | 54>1230KE | 9:00 | 2018-11-09
+  row 1698: no lookup match (MISC) | 54>1230KE | 9:00 | 2021-08-25
+  row 1699: no lookup match (MISC) | 54>1230KE | 3:00 | 2021-08-16
+  row 1700: no lookup match (MISC) | 54>1230KE | 3:00 | 2005-12-05
+  row 1701: no lookup match (MISC) | 54>1230KE | 3:00 | 2010-05-31
+  row 1702: no lookup match (MISC) | 54>1230KE | 3:00 | 2018-11-09
+  row 1703: no lookup match (MISC) | 54>1230KE | 3:00 | 2021-08-27
+  row 1704: no lookup match (MISC) | 54>1239KE | 3:00 | 2018-11-09
+  row 1705: no lookup match (MISC) | 54>1239KE | 3:00 | 2021-08-25
+  row 1706: no lookup match (MISC) | 54>1239KE | 9:00 | 2018-11-09
+  row 1707: no lookup match (MISC) | 54>1239KE | 9:00 | 2021-08-25
+  row 1708: no lookup match (MISC) | 54>1238KE | 12:00 | 2018-11-09
+  row 1709: no lookup match (MISC) | 54>1238KE | 12:00 | 2021-08-25
+  row 1712: bad date | FIELD>E-45 | 6:00 | NULL
+  row 1717: bad date | FIELD>E-45 | 6:00 | NULL
+  row 1721: bad date | FIELD>E-44 | 6:00 | NULL
+  row 1725: bad date | FIELD>E-44 | 6:00 | NULL
+  row 1753: no lookup match (MISC) | 301>2721KF | 3:00 | 2012-11-30
+  row 1754: no lookup match (MISC) | 301>2721KF | 3:00 | 2018-11-23
+  row 1755: no lookup match (MISC) | 301>2721KF | 9:00 | 2021-08-20
+  row 1756: no lookup match (MISC) | 301>2670KF | 3:00 | 2003-12-04
+  row 1757: no lookup match (MISC) | 301>2670KF | 3:00 | 2001-12-07
+  row 1758: no lookup match (MISC) | 301>2670KF | 3:00 | 2011-12-01
+  row 1759: no lookup match (MISC) | 301>2670KF | 3:00 | 2018-11-23
+  row 1760: no lookup match (MISC) | 301>2670KF | 3:00 | 2021-08-31
+  row 1761: no lookup match (MISC) | 301>2666K4 | 3:00 | 2021-08-20
+  row 1762: no lookup match (MISC) | 301>2701KF | 3:00 | 2009-05-10
+  row 1763: no lookup match (MISC) | 301>2701KF | 3:00 | 2010-11-26
+  row 1764: no lookup match (MISC) | 301>2701KF | 0:00 | 2013-12-05
+  row 1765: no lookup match (MISC) | 301>2701KF | 3:00 | 2017-04-14
+  row 1766: no lookup match (MISC) | 301>2701KF | 9:00 | 2021-08-20
+  row 1767: no lookup match (MISC) | 301>2666K4 | 3:00 | 2011-12-01
+  row 1768: no lookup match (MISC) | 301>2666K4 | 3:00 | 2018-11-23
+  row 1769: no lookup match (MISC) | 301>2666K4 | 3:00 | 2021-08-20
+  row 1770: no lookup match (MISC) | 301>2713KA | 3:00 | 2009-05-09
+  row 1771: no lookup match (MISC) | 301>2713KA | 3:00 | 2012-11-30
+  row 1772: no lookup match (MISC) | 301>2713KA | 3:00 | 2018-11-23
+  row 1773: no lookup match (MISC) | 301>2713KA | 3:00 | 2021-09-07
+  row 1783: bad date | FIELD>D-81 | 6:00 | NULL
+  row 1786: bad date | FIELD>D-81 | 6:00 | NULL
+  row 1787: bad date | FIELD>D-81 | 6:00 | NULL
+  row 1797: bad date | FIELD>D-81 | 6:00 | NULL
+  row 1842: bad date | FIELD>Y-43 | 6:00 | NULL
+  row 1857: no lookup match (MISC) | 54>1230KE | 9:00 | 2014-02-23
+  row 1858: no lookup match (MISC) | 54>1230KE | 9:00 | 2019-02-05
+  row 1859: no lookup match (MISC) | 54>1230KE | 9:00 | 2021-08-27
+  row 1860: no lookup match (MISC) | 54>1230KE | 3:00 | 2021-08-16
+  row 1861: no lookup match (MISC) | 54>1230KE | 9:00 | 2010-05-31
+  row 1862: no lookup match (MISC) | 54>1230KE | 9:00 | 2009-11-11
+  row 1879: bad date | FIELD>01C | 6:00 | NULL
+  row 1932: bad date | FIELD>12B | 9:00 | NULL
+  row 1936: bad date | FIELD>12B | 9:00 | NULL
+  row 1998: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2006-08-04
+  row 1999: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2007-08-30
+  row 2000: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2011-05-16
+  row 2001: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2016-04-30
+  row 2002: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2017-07-17
+  row 2003: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2019-03-05
+  row 2004: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2021-11-11
+  row 2005: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-05-15
+  row 2006: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-06-19
+  row 2007: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-07-24
+  row 2008: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-08-26
+  row 2009: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-09-09
+  row 2010: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-10-10
+  row 2011: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2019-11-09
+  row 2012: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2019-12-11
+  row 2013: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-01-15
+  row 2014: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-02-08
+  row 2015: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-03-22
+  row 2016: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2020-04-12
+  row 2017: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2006-08-04
+  row 2018: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2007-08-30
+  row 2019: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2011-05-16
+  row 2020: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2016-04-30
+  row 2021: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2017-07-17
+  row 2022: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2019-03-05
+  row 2023: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-10-10
+  row 2024: no lookup match (MISC) | 4941>RB-37-28410 | 9:00 | 2021-11-11
+  row 2025: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-05-15
+  row 2026: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-05-16
+  row 2027: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-06-19
+  row 2028: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-07-24
+  row 2029: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-08-26
+  row 2030: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-09-09
+  row 2031: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2019-11-09
+  row 2032: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2019-12-11
+  row 2033: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-01-15
+  row 2034: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-02-08
+  row 2035: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-03-22
+  row 2036: no lookup match (MISC) | 4941>RB-37-28410 | 3:00 | 2020-04-12
+  row 2037: no lookup match (MISC) | 54>1236KE | 12:00 | 2004-12-04
+  row 2038: no lookup match (MISC) | 54>1236KE | 12:00 | 2008-02-19
+  row 2039: no lookup match (MISC) | 54>1236KE | 12:00 | 2014-02-20

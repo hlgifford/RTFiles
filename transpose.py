@@ -100,6 +100,12 @@ def clean_inspect(s):
     return s.replace("`", ".").replace("'", ".").replace('"', "")
 
 
+def create_date_from_date(date):
+    # Date column "yyyy-mm-dd" -> "yyyymmdd"; NULL / non-date -> ""
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", date.strip())
+    return "".join(m.groups()) if m else ""
+
+
 def create_date(path):
     # first ten characters of Path, e.g. "2021\\08\\10" -> "20210810"
     m = re.fullmatch(r"(\d{4})[\\/](\d{2})[\\/](\d{2})", path.strip()[:10])
@@ -160,6 +166,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv_file")
     ap.add_argument("lookup_xlsx")
+    ap.add_argument("--date-source", choices=["path", "date"], default="path",
+                    help="CreateDate from first 10 chars of Path (default) or from the Date column")
+    ap.add_argument("--output", default=None, help="output .xlsx name (default: CSV name with .xlsx)")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
     a = ap.parse_args()
 
@@ -183,7 +192,8 @@ def main():
             matched = bool(resp)
             resp = resp or "MISC"
             iid = clean_inspect(insp)
-            cd, vw = create_date(path), view(clock)
+            cd = create_date(path) if a.date_source == "path" else create_date_from_date(date)
+            vw = view(clock)
             if not vw:
                 bad_clock.append(row)
                 continue
@@ -199,7 +209,7 @@ def main():
             if problems:
                 review.append((len(all_rows), ", ".join(problems), area, clock, date))
 
-    out = Path(a.csv_file).with_suffix(".xlsx")
+    out = Path(a.output) if a.output else Path(a.csv_file).with_suffix(".xlsx")
     all_rows, old_dups = drop_old_duplicates(all_rows)
     number_duplicates(all_rows)
     write_xlsx(out, all_rows)
