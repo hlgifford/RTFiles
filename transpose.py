@@ -222,7 +222,12 @@ def main():
             matched = bool(resp)
             resp = resp or "MISC"
             iid = clean_inspect(insp)
-            cd = create_date(path) if a.date_source == "path" else create_date_from_date(date)
+            if archive:   # CreateDate (and Filename date) from FIRSTARCHIVEDATE date part
+                cd = create_date_from_date(row[4].strip()[:10])
+            elif a.date_source == "path":
+                cd = create_date(path)
+            else:
+                cd = create_date_from_date(date)
             vw = view(clock)
             if not vw:
                 bad_clock.append(row)

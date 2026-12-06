@@ -1,4 +1,4 @@
-Wrote 2021 FIRSTARCHIVEDATE DATA.xlsx (6137 rows, 111 rows containing ZZZZ removed, 5142 rows with FIRSTARCHIVEDATE not in 2021 removed, 8 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 1448 repeated Filename rows removed (first kept))
+Wrote 2021 FIRSTARCHIVEDATE DATA.xlsx (5985 rows, 111 rows containing ZZZZ removed, 5142 rows with FIRSTARCHIVEDATE not in 2021 removed, 8 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 1600 repeated Filename rows removed (first kept))
   removed (invalid Clock): FIELD>GC3/GC2MI | D-7281OB-1 | ROUNDTREE, JENSE | NULL | 2021-05-04 08:22:20.537 | 2021\05\04\DIS_CROSS\6041290.dcm
   removed (invalid Clock): FIELD>07C/15C | 044+25,009'00" | STATEN, STEVEN | 05/08/21 | 2021-05-10 08:37:11.857 | 2021\05\09\FS3_DS07\6042123.dcm
   removed (invalid Clock): FIELD>M-69 | 27819 | WEIDNER, MARC | 5/8/21 | 2021-05-11 14:15:17.310 | 2021\05\09\GC2_M_PAD\6042854.dcm

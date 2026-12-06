@@ -13,7 +13,7 @@ Convert the inspection source CSV into an Excel workbook with derived columns, i
 A source file may have 6 columns: `Area`, `InspectID`, `Clock`, `Date`, `FIRSTARCHIVEDATE`, `Path` (e.g. `2021 FIRSTARCHIVEDATE DATA.csv`). The script detects this automatically. In this layout:
 - The **date part** of `FIRSTARCHIVEDATE` (`2021-08-10 17:29:44.397` → `2021-08-10`) is used in place of `Date` for the year filter and the most-recent-date rules. The time is ignored.
 - `Date` and `FIRSTARCHIVEDATE` are both kept in the output as they appear in the source.
-- CreateDate still comes from `Path`.
+- **CreateDate** (and therefore the date in the Filename) comes from the date part of `FIRSTARCHIVEDATE`, formatted `yyyymmdd` (`2021-08-10 17:29:44.397` → `20210810`). `Path` is not used for the date in this layout.
 
 ## Output
 - An Excel file with the same base name as the source CSV (e.g. `2021 DATA.xlsx`).
