@@ -1,5 +1,8 @@
-Wrote 2021 DATA.xlsx (11803 rows, 111 rows containing ZZZZ removed, 932 rows with NULL Date removed)
-2332 rows need review:
+Wrote 2021 DATA.xlsx (11800 rows, 111 rows containing ZZZZ removed, 932 rows with NULL Date removed, 3 rows with invalid Clock removed)
+  removed (invalid Clock): FIELD>07C/15C | 044+25,009'00" | STATEN, STEVEN | 2021-05-08 | 2021\05\09\FS3_DS07\6042123.dcm
+  removed (invalid Clock): FIELD>M-69 | 27819 | WEIDNER, MARC | 2021-05-08 | 2021\05\09\GC2_M_PAD\6042854.dcm
+  removed (invalid Clock): 4946>FS3-BKP6-377 | 4946MW.71.5.D | Hilcorp | OT-18 | 2021\12\29\FS3_FS3\6779193.dcm
+2329 rows need review:
   row 2: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-09
   row 3: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-11
   row 4: no lookup match (MISC) | 301>2410KE | 6:00 | 2021-08-11

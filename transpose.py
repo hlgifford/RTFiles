@@ -126,6 +126,7 @@ def main():
     with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
         excluded = 0
         null_dates = 0
+        bad_clock = []
         for n, row in enumerate(csv.reader(f), start=1):
             row = (row + [""] * 5)[:5]
             if any(EXCLUDE in v.upper() for v in row):
@@ -141,6 +142,9 @@ def main():
             resp = resp or "MISC"
             iid = clean_inspect(insp)
             cd, vw = create_date(path), view(clock)
+            if not vw:
+                bad_clock.append(row)
+                continue
             fn = "_".join([eid, iid, cd, vw])
             all_rows.append(row + [eid, resp, iid, cd, vw, fn])
             problems = [k for k, v in (("no EquipID", eid), ("no lookup match (MISC)", matched),
@@ -150,7 +154,9 @@ def main():
 
     out = Path(a.csv_file).with_suffix(".xlsx")
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {null_dates} rows with NULL Date removed)")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {null_dates} rows with NULL Date removed, {len(bad_clock)} rows with invalid Clock removed)")
+    for r in bad_clock:
+        print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
     for r in review[:200]:
         print("  row %d: %s | %s | %s | %s" % r)
