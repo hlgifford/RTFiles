@@ -114,18 +114,27 @@ def view(s):
 
 
 def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020):
-    """For Filenames that occur more than once, keep only rows whose Date year is
-    min_year or later. Rows with a unique Filename are always kept. A NULL or
-    non-date Date counts as earlier than min_year."""
-    from collections import Counter
+    """For Filenames that occur more than once, keep only the row(s) with the most
+    recent Date, and only if that Date is in min_year or later. Rows with a
+    unique Filename are always kept. A NULL or non-date Date never qualifies."""
+    from collections import Counter, defaultdict
+
+    def valid_date(r):
+        d = r[date_col].strip()
+        return d if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and int(d[:4]) >= min_year else None
+
     counts = Counter(r[col] for r in rows[1:])
+    latest = defaultdict(str)
+    for r in rows[1:]:
+        d = valid_date(r)
+        if counts[r[col]] > 1 and d and d > latest[r[col]]:
+            latest[r[col]] = d
     kept, dropped = [rows[0]], []
     for r in rows[1:]:
-        m = re.match(r"(\d{4})-", r[date_col].strip())
-        if counts[r[col]] > 1 and not (m and int(m.group(1)) >= min_year):
-            dropped.append(r)
-        else:
+        if counts[r[col]] == 1 or (valid_date(r) and valid_date(r) == latest[r[col]]):
             kept.append(r)
+        else:
+            dropped.append(r)
     return kept, dropped
 
 
@@ -194,7 +203,7 @@ def main():
     all_rows, old_dups = drop_old_duplicates(all_rows)
     number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows dated before 2020 removed)")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date))")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")

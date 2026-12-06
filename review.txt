@@ -1,4 +1,4 @@
-Wrote 2021 DATA.xlsx (7339 rows, 111 rows containing ZZZZ removed, 8 rows with invalid Clock removed, 90 rows with duplicate Path removed, 5298 duplicate-Filename rows dated before 2020 removed)
+Wrote 2021 DATA.xlsx (6814 rows, 111 rows containing ZZZZ removed, 8 rows with invalid Clock removed, 90 rows with duplicate Path removed, 5823 duplicate-Filename rows removed (not the most recent 2020+ date))
   removed (invalid Clock): FIELD>GC3/GC2MI | D-7281OB-1 | ROUNDTREE, JENSE | NULL | 2021\05\04\DIS_CROSS\6041290.dcm
   removed (invalid Clock): FIELD>07C/15C | 044+25,009'00" | STATEN, STEVEN | 2021-05-08 | 2021\05\09\FS3_DS07\6042123.dcm
   removed (invalid Clock): FIELD>M-69 | 27819 | WEIDNER, MARC | 2021-05-08 | 2021\05\09\GC2_M_PAD\6042854.dcm
