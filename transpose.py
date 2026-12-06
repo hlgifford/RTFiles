@@ -112,6 +112,24 @@ def view(s):
     return f"{int(m.group(1)):02d}{m.group(2)}" if m else ""
 
 
+def number_duplicates(rows, col=-1):
+    """Append _1, _2, ... (in row order) to every Filename that occurs more than once."""
+    from collections import Counter
+    counts = Counter(r[col] for r in rows[1:])
+    taken = set(counts)
+    seq = Counter()
+    for r in rows[1:]:
+        base = r[col]
+        if counts[base] > 1:
+            while True:
+                seq[base] += 1
+                new = f"{base}_{seq[base]}"
+                if new not in taken:
+                    break
+            taken.add(new)
+            r[col] = new
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv_file")
@@ -145,7 +163,7 @@ def main():
             if not vw:
                 bad_clock.append(row)
                 continue
-            fn = "_".join([eid, iid, cd, vw])
+            fn = "_".join([eid, iid, cd, vw]).replace('"', "").replace("/", "-")
             all_rows.append(row + [eid, resp, iid, cd, vw, fn])
             problems = [k for k, v in (("no EquipID", eid), ("no lookup match (MISC)", matched),
                                        ("bad date", cd), ("bad time", vw)) if not v]
@@ -153,6 +171,7 @@ def main():
                 review.append((len(all_rows), ", ".join(problems), area, clock, date))
 
     out = Path(a.csv_file).with_suffix(".xlsx")
+    number_duplicates(all_rows)
     write_xlsx(out, all_rows)
     print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {null_dates} rows with NULL Date removed, {len(bad_clock)} rows with invalid Clock removed)")
     for r in bad_clock:
