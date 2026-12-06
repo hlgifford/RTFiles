@@ -1,10 +1,4 @@
-Wrote 2021 DATA.xlsx (12631 rows, 111 rows containing ZZZZ removed, 14 rows with invalid Clock removed, 90 rows with duplicate Path removed)
-  removed (invalid Clock): FIELD>A-74 | B-10362.100D-GW | 12:00-06:00 | NULL | 2021\04\20\GC3_A_PAD\6037905.dcm
-  removed (invalid Clock): FIELD>A-74 | B-10362.100D-GW | 12:00-06:00 | NULL | 2021\04\20\GC3_A_PAD\6037906.dcm
-  removed (invalid Clock): FIELD>A-74 | B-10362.100D-GW | 12:00-06:00 | NULL | 2021\04\20\GC3_A_PAD\6037907.dcm
-  removed (invalid Clock): FIELD>A-74 | B-10362.100D-GW | 12:00-06:00 | NULL | 2021\04\20\GC3_A_PAD\6037908.dcm
-  removed (invalid Clock): FIELD>A-74 | B-10362.100D-GW | 12:00-06:00 | NULL | 2021\04\20\GC3_A_PAD\6037903.dcm
-  removed (invalid Clock): FIELD>A-74 | B-10362.100D-GW | 12:00-06:00 | NULL | 2021\04\20\GC3_A_PAD\6037904.dcm
+Wrote 2021 DATA.xlsx (12637 rows, 111 rows containing ZZZZ removed, 8 rows with invalid Clock removed, 90 rows with duplicate Path removed)
   removed (invalid Clock): FIELD>GC3/GC2MI | D-7281OB-1 | ROUNDTREE, JENSE | NULL | 2021\05\04\DIS_CROSS\6041290.dcm
   removed (invalid Clock): FIELD>07C/15C | 044+25,009'00" | STATEN, STEVEN | 2021-05-08 | 2021\05\09\FS3_DS07\6042123.dcm
   removed (invalid Clock): FIELD>M-69 | 27819 | WEIDNER, MARC | 2021-05-08 | 2021\05\09\GC2_M_PAD\6042854.dcm

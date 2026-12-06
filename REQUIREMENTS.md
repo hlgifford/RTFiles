@@ -60,6 +60,7 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 - A time followed by a note is accepted; the note is ignored.
   Example: `06:00 / RESHOT` → `0600`
 - A `;` typed in place of `:` is accepted. Example: `12;30` → `1230`
+- A range uses the first clock position. Example: `12:00-06:00` → `1200`
 - Anything else (e.g. a person's name, `Hilcorp`) is invalid and the row is excluded (step 3).
 
 ### 9. Filename
@@ -79,14 +80,14 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 |---|---|
 | Source rows | 12,846 |
 | Excluded – contains ZZZZ | 111 |
-| Excluded – invalid Clock | 14 |
+| Excluded – invalid Clock | 8 |
 | Excluded – duplicate Path (6 `.tar` files repeated) | 90 |
-| Output rows | 12,631 |
+| Output rows | 12,637 |
 | Rows kept with Date = NULL | 921 |
-| ResponseArea PBW / PBE / NORTH / MISC | 5,654 / 4,297 / 29 / 2,651 |
-| Filenames with a duplicate sequence number | 7,063 |
-| Unique Filenames | 12,631 (all) |
-| Unique Paths | 12,631 (all) |
+| ResponseArea PBW / PBE / NORTH / MISC | 5,660 / 4,297 / 29 / 2,651 |
+| Filenames with a duplicate sequence number | 7,069 |
+| Unique Filenames | 12,637 (all) |
+| Unique Paths | 12,637 (all) |
 
 ## Decisions (review)
 1. EquipIDs not found in the Area of Responsibility file stay as **MISC**; no lookup additions.
@@ -94,3 +95,4 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 3. `+`, `,`, spaces and `&` are **allowed** in Filename.
 4. Duplicate Filenames are numbered `_1`, `_2`, … in source-row order (no Path file number).
 5. Rows with a duplicate Path are **excluded**; the first row for each Path is kept.
+6. A Clock range such as `12:00-06:00` uses the **first** clock position.
