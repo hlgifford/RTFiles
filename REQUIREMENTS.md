@@ -25,10 +25,11 @@ Add these headings to the five source columns, in order:
 ### 3. Row exclusions
 Remove a row from the output if any of the following is true:
 1. Any column contains the text `ZZZZ` (any capitalization).
-2. `Clock` does not contain a valid time (see step 8).
-3. The `Path` is the same as a row already kept (duplicate source file). Only the first row for each Path is kept.
+2. `Date` is not in the year **2021** (this includes `Date` = NULL).
+3. `Clock` does not contain a valid time (see step 8).
+4. The `Path` is the same as a row already kept (duplicate source file). Only the first row for each Path is kept.
 
-Rows where `Date` is `NULL` are **kept**; CreateDate comes from Path, so they still get a valid date.
+CreateDate still comes from Path (step 7); `Date` is only used for the year filter and the duplicate rules.
 
 The source CSV is not modified; rows are only left out of the Excel output.
 
@@ -52,7 +53,7 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 ### 7. CreateDate
 - Take the first ten characters of `Path` (format `yyyy\mm\dd`) and format as `yyyymmdd`.
   Example: `2021\08\10\GC3_GC3\6073099.dcm` → `20210810`
-- The `Date` column is not used for CreateDate or any derived column.
+- The `Date` column is not used for CreateDate.
 
 ### 8. View
 - From `Clock`, format the time as `hhmm` with a leading zero.
@@ -80,24 +81,23 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 |---|---|
 | Source rows | 12,846 |
 | Excluded – contains ZZZZ | 111 |
-| Excluded – invalid Clock | 8 |
-| Excluded – duplicate Path (6 `.tar` files repeated) | 90 |
-| Excluded – duplicate Filename, not the most recent 2020+ Date | 5,823 |
+| Excluded – Date not in 2021 (incl. NULL) | 6,499 |
+| Excluded – invalid Clock | 2 |
+| Excluded – duplicate Path | 0 |
+| Excluded – duplicate Filename, not the most recent Date | 151 |
 | Excluded – repeated Filename after date rule (first kept) | 161 |
-| Duplicate Filename groups removed entirely (no 2020+ row) | 127 groups / 576 rows |
-| Output rows | 6,653 |
-| Rows kept with Date = NULL (unique Filename) | 562 |
-| ResponseArea PBW / PBE / NORTH / MISC | 3,600 / 1,064 / 25 / 1,964 |
-| Unique Filenames | 6,653 (all) |
-| Unique Paths | 6,653 (all) |
+| Output rows | 5,922 |
+| ResponseArea PBW / PBE / NORTH / MISC | 3,460 / 860 / 7 / 1,595 |
+| Unique Filenames | 5,922 (all) |
+| Unique Paths | 5,922 (all) |
 
 ## Decisions (review)
 1. EquipIDs not found in the Area of Responsibility file stay as **MISC**; no lookup additions.
-2. Rows with a NULL Date are **kept**.
+2. Only rows with a Date in **2021** are kept; rows with a NULL Date are **removed**.
 3. `+`, `,`, spaces and `&` are **allowed** in Filename.
 4. Duplicate Filenames are not numbered; only the first row is kept (see #8).
 5. Rows with a duplicate Path are **excluded**; the first row for each Path is kept.
 6. A Clock range such as `12:00-06:00` uses the **first** clock position.
 7. For duplicate Filenames, only the row(s) with the **most recent Date (2020 or later)** are kept.
 8. If several rows tie on the most recent Date, only the **first** row (source order) is kept; no sequence numbers.
-9. Duplicate Filename groups with **no** row dated 2020 or later are **removed completely** (127 groups / 576 rows in 2021 DATA).
+9. Duplicate Filename groups with **no** row dated 2020 or later are **removed completely** (no longer applies in practice, since only 2021 rows remain).

@@ -179,6 +179,8 @@ def main():
     ap.add_argument("--date-source", choices=["path", "date"], default="path",
                     help="CreateDate from first 10 chars of Path (default) or from the Date column")
     ap.add_argument("--output", default=None, help="output .xlsx name (default: CSV name with .xlsx)")
+    ap.add_argument("--year", default="2021",
+                    help="keep only rows whose Date is in this year ('' to disable)")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
     a = ap.parse_args()
 
@@ -188,6 +190,7 @@ def main():
 
     with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
         excluded = 0
+        wrong_year = 0
         seen_paths = set()
         dup_paths = 0
         bad_clock = []
@@ -195,6 +198,9 @@ def main():
             row = (row + [""] * 5)[:5]
             if any(EXCLUDE in v.upper() for v in row):
                 excluded += 1
+                continue
+            if a.year and not row[3].strip().startswith(f"{a.year}-"):
+                wrong_year += 1
                 continue
             area, insp, clock, date, path = row
             eid = equip_id(area)
@@ -234,7 +240,7 @@ def main():
         later_dups = []
         number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {wrong_year} rows with Date not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
