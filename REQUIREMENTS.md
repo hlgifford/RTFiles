@@ -69,7 +69,8 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 2. Make the name file-system safe (Filename column only; EquipID and InspectionID columns keep the original values):
    - Remove `"`
    - Replace `/` with `-`
-3. If the same Filename occurs more than once, add `_1`, `_2`, … to the end of every occurrence, numbered in row order. Unique Filenames are not changed.
+3. If the same Filename occurs more than once, keep only the rows whose `Date` is in **2020 or later**. Rows with `Date` = NULL (or not a date) in a duplicate group are removed. Rows with a unique Filename are always kept, whatever their Date. If no row in a duplicate group is 2020 or later, the whole group is removed.
+4. If the same Filename still occurs more than once, add `_1`, `_2`, … to the end of every occurrence, numbered in row order. Unique Filenames are not changed.
    Example: `XF-21_D-405A.17D-GW_20210105_1100_1`, `XF-21_D-405A.17D-GW_20210105_1100_2`
 
 ## Output columns (in order)
@@ -82,12 +83,14 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 | Excluded – contains ZZZZ | 111 |
 | Excluded – invalid Clock | 8 |
 | Excluded – duplicate Path (6 `.tar` files repeated) | 90 |
-| Output rows | 12,637 |
-| Rows kept with Date = NULL | 921 |
-| ResponseArea PBW / PBE / NORTH / MISC | 5,660 / 4,297 / 29 / 2,651 |
-| Filenames with a duplicate sequence number | 7,069 |
-| Unique Filenames | 12,637 (all) |
-| Unique Paths | 12,637 (all) |
+| Excluded – duplicate Filename, Date before 2020 or NULL | 5,298 |
+| Duplicate Filename groups removed entirely (no 2020+ row) | 127 groups / 576 rows |
+| Output rows | 7,339 |
+| Rows kept with Date = NULL (unique Filename) | 562 |
+| ResponseArea PBW / PBE / NORTH / MISC | 3,861 / 1,317 / 27 / 2,134 |
+| Filenames with a duplicate sequence number | 1,257 |
+| Unique Filenames | 7,339 (all) |
+| Unique Paths | 7,339 (all) |
 
 ## Decisions (review)
 1. EquipIDs not found in the Area of Responsibility file stay as **MISC**; no lookup additions.
@@ -96,3 +99,4 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 4. Duplicate Filenames are numbered `_1`, `_2`, … in source-row order (no Path file number).
 5. Rows with a duplicate Path are **excluded**; the first row for each Path is kept.
 6. A Clock range such as `12:00-06:00` uses the **first** clock position.
+7. For duplicate Filenames, only rows dated **2020 or later** are kept.

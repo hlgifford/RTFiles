@@ -113,6 +113,22 @@ def view(s):
     return f"{int(m.group(1)):02d}{m.group(2)}" if m else ""
 
 
+def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020):
+    """For Filenames that occur more than once, keep only rows whose Date year is
+    min_year or later. Rows with a unique Filename are always kept. A NULL or
+    non-date Date counts as earlier than min_year."""
+    from collections import Counter
+    counts = Counter(r[col] for r in rows[1:])
+    kept, dropped = [rows[0]], []
+    for r in rows[1:]:
+        m = re.match(r"(\d{4})-", r[date_col].strip())
+        if counts[r[col]] > 1 and not (m and int(m.group(1)) >= min_year):
+            dropped.append(r)
+        else:
+            kept.append(r)
+    return kept, dropped
+
+
 def number_duplicates(rows, col=-1):
     """Append _1, _2, ... (in row order) to every Filename that occurs more than once."""
     from collections import Counter
@@ -175,9 +191,10 @@ def main():
                 review.append((len(all_rows), ", ".join(problems), area, clock, date))
 
     out = Path(a.csv_file).with_suffix(".xlsx")
+    all_rows, old_dups = drop_old_duplicates(all_rows)
     number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed)")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows dated before 2020 removed)")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
