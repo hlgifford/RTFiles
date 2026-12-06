@@ -100,8 +100,9 @@ def clean_inspect(s):
     return s.replace("`", ".").replace("'", ".").replace('"', "")
 
 
-def create_date(s):
-    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", s.strip())
+def create_date(path):
+    # first ten characters of Path, e.g. "2021\\08\\10" -> "20210810"
+    m = re.fullmatch(r"(\d{4})[\\/](\d{2})[\\/](\d{2})", path.strip()[:10])
     return "".join(m.groups()) if m else ""
 
 
@@ -139,7 +140,7 @@ def main():
             matched = bool(resp)
             resp = resp or "MISC"
             iid = clean_inspect(insp)
-            cd, vw = create_date(date), view(clock)
+            cd, vw = create_date(path), view(clock)
             fn = "_".join([eid, iid, cd, vw])
             all_rows.append(row + [eid, resp, iid, cd, vw, fn])
             problems = [k for k, v in (("no EquipID", eid), ("no lookup match (MISC)", matched),
