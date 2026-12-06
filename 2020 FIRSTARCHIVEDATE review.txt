@@ -1,4 +1,4 @@
-Wrote 2020 FIRSTARCHIVEDATE DATA.xlsx (11737 rows, 93 rows containing ZZZZ removed, 27672 rows with FIRSTARCHIVEDATE not in 2020 removed, 158 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 16260 repeated Filename rows removed (first kept))
+Wrote 2020 FIRSTARCHIVEDATE DATA.xlsx (11737 rows, 93 rows containing ZZZZ removed, 0 rows with Test in InspectID removed, 27672 rows with FIRSTARCHIVEDATE not in 2020 removed, 158 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 16260 repeated Filename rows removed (first kept))
   removed (invalid Clock): FIELD>04-01 | 07B | reshoot  06:00 | 2020/01/10 | 2020-01-11 22:03:12.290 | 2020\01\15\FS2_DS04\5565363.dcm
   removed (invalid Clock): FIELD>04-01 | 07B | Reshoot2 06:00 | 2020/01/12 | 2020-01-11 22:03:12.290 | 2020\01\15\FS2_DS04\5565364.dcm
   removed (invalid Clock): YRD PPNG>AZ-24-1902-1-L493 | TK1902B,004`00"-N | RS  06:00 | 2020/01/04 | 2020-01-06 09:56:58.007 | 2020\01\13\FS2_DS11\5580468.dcm

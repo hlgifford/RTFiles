@@ -1,5 +1,4 @@
-Wrote 2022 FIRSTARCHIVEDATE DATA.xlsx (15858 rows, 82 rows containing ZZZZ removed, 724 rows with FIRSTARCHIVEDATE not in 2022 removed, 55 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 9811 repeated Filename rows removed (first kept))
-  removed (invalid Clock): Name | Study top test | View | Gen 1 | 2022-03-04 17:30:00.570 | 2022\03\04\Test_ID\6128511.dcm
+Wrote 2022 FIRSTARCHIVEDATE DATA.xlsx (15858 rows, 82 rows containing ZZZZ removed, 1 rows with Test in InspectID removed, 724 rows with FIRSTARCHIVEDATE not in 2022 removed, 54 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 9811 repeated Filename rows removed (first kept))
   removed (invalid Clock): Name | Study | View | Gen 1 | 2022-03-04 17:31:57.433 | 2022\03\04\Test_ID\6128551.dcm
   removed (invalid Clock): FIELD>K-74 | 13.99D | 1 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216774.dcm
   removed (invalid Clock): FIELD>K-74 | 13.99D | 2 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216775.dcm

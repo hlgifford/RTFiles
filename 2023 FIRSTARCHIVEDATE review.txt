@@ -1,4 +1,4 @@
-Wrote 2023 FIRSTARCHIVEDATE DATA.xlsx (24624 rows, 22 rows containing ZZZZ removed, 592 rows with FIRSTARCHIVEDATE not in 2023 removed, 22 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4602 repeated Filename rows removed (first kept))
+Wrote 2023 FIRSTARCHIVEDATE DATA.xlsx (24619 rows, 22 rows containing ZZZZ removed, 40 rows with Test in InspectID removed, 591 rows with FIRSTARCHIVEDATE not in 2023 removed, 22 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4568 repeated Filename rows removed (first kept))
   removed (invalid Clock): 301>LBRB-51-8002 | GC1-301MW.27A.0. | RS 03:00 | RS2020/09/18 | 2023-01-16 09:43:08.873 | 2023\01\16\GC1_GC1\6264675.dcm
   removed (invalid Clock): SPENCER FENNELL | RT-1179 | TEST PLATE | PRACTICAL | 2023-05-18 18:16:57.637 | 2023\05\18\PRACTICAL\6325081.dcm
   removed (invalid Clock): SPENCER FENNELL | RT-1180 | TEST PLATE | PRACTICAL | 2023-05-18 18:17:10.533 | 2023\05\18\PRACTICAL\6325089.dcm
@@ -21,7 +21,7 @@ Wrote 2023 FIRSTARCHIVEDATE DATA.xlsx (24624 rows, 22 rows containing ZZZZ remov
   removed (invalid Clock): 4911>RB-27-28110 | 4911MW.14B.0.U-W | 09:00, 06:00 | 2008/03/24 | 2023-11-08 06:15:54.900 | 2023\11\07\FS2_DS04\6407383.dcm
   removed (invalid Clock): 4911>RB-27-28110 | 4911MW.14B.0.U-W | 09:00, 06:00 | 2010/04/15 | 2023-11-08 06:15:54.900 | 2023\11\07\FS2_DS04\6407384.dcm
   removed (invalid Clock): 4911>RB-27-28111 | 4911MW.20.1.U-VL | RS VIEW ? 12:00 | 04-SWI | 2023-11-16 14:32:58.467 | 2023\11\15\FS2_DS04\6474888.dcm
-17389 rows need review:
+17386 rows need review:
   row 6: no lookup match (MISC) | FIELD>PBE 01C @ Main | 06:00 | 01C
   row 7: no lookup match (MISC) | FIELD>PBE 01C @ Main | 06:00 | 01C
   row 8: no lookup match (MISC) | FIELD>PBE 01C @ Main | 06:00 | 01C

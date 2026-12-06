@@ -1,4 +1,4 @@
-Wrote 2025 FIRSTARCHIVEDATE DATA.xlsx (12805 rows, 0 rows containing ZZZZ removed, 4778 rows with FIRSTARCHIVEDATE not in 2025 removed, 115 rows with invalid Clock removed, 16 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4250 repeated Filename rows removed (first kept))
+Wrote 2025 FIRSTARCHIVEDATE DATA.xlsx (12800 rows, 0 rows containing ZZZZ removed, 29 rows with Test in InspectID removed, 4776 rows with FIRSTARCHIVEDATE not in 2025 removed, 115 rows with invalid Clock removed, 16 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4228 repeated Filename rows removed (first kept))
   removed (invalid Clock): FIELD>N-42 | 15668B.17.D | . | N-42 | 2025-12-31 12:41:54.067 | 2025\12\31\GC2_GC2\6720266.dcm
   removed (invalid Clock): 54>J-38K | MW.15.1.U | 9 OR 3 | J-41 | 2025-01-17 13:28:07.500 | 2025\01\16\GC2_J_PAD\6596230.dcm
   removed (invalid Clock): FIELD>F-49 | 101.34.D | 06:00/RESHOT | 2019/07/01 | 2025-07-19 07:51:15.480 | 2025\07\19\GC1_F_PAD\6658846.dcm
@@ -114,7 +114,7 @@ Wrote 2025 FIRSTARCHIVEDATE DATA.xlsx (12805 rows, 0 rows containing ZZZZ remove
   removed (invalid Clock): 4955>B5.3-NGL-62 | MW.112.D | . | ALPS8-NGL | 2025-12-31 12:36:04.787 | 2025\12\30\FS3_PRB\6720212.dcm
   removed (invalid Clock): 8A>YY2-201-K-CO | MW.1.3.D | . | Y-43 | 2025-12-31 12:38:46.827 | 2025\12\31\GC2_GC2\6720236.dcm
   removed (invalid Clock): FIELD>OT-21 | 7892.36.D | . | OT-21 | 2025-12-31 12:39:30.750 | 2025\12\30\DIS_CROSS\6720246.dcm
-11054 rows need review:
+11030 rows need review:
   row 4: no lookup match (MISC) | 8002>PC-2858-BKP7 | 06:00 | MPU S PAD PC 12
   row 5: no lookup match (MISC) | 8002>PC-2858-BKP7 | 09:00 | MPU S PAD PC 12
   row 6: no lookup match (MISC) | 4940>F2.4-FS3-20008 | 09:00 | 07-SWI

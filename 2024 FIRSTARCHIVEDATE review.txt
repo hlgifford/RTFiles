@@ -1,8 +1,5 @@
-Wrote 2024 FIRSTARCHIVEDATE DATA.xlsx (19756 rows, 1 rows containing ZZZZ removed, 1422 rows with FIRSTARCHIVEDATE not in 2024 removed, 12 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4064 repeated Filename rows removed (first kept))
+Wrote 2024 FIRSTARCHIVEDATE DATA.xlsx (19748 rows, 1 rows containing ZZZZ removed, 18 rows with Test in InspectID removed, 1422 rows with FIRSTARCHIVEDATE not in 2024 removed, 9 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4057 repeated Filename rows removed (first kept))
   removed (invalid Clock): FIELD>T14 - CFP PC 14 | 1787.35.D | DUPLICATE IMAGE BY MISTAKE- SL | DUPLICATE IMAGE BY MISTAKE- SL | 2024-02-27 05:48:48.937 | 2024\02\26\MPU_CFP\6467139.dcm
-  removed (invalid Clock): TEST | MISTRAS TEST | TEST | TEST | 2024-03-25 09:27:58.680 | 2024\03\24\TEST\6482126.dcm
-  removed (invalid Clock): TEST | MISTRAS TEST | TEST | TEST | 2024-03-25 09:27:59.653 | 2024\03\24\TEST\6482130.dcm
-  removed (invalid Clock): TEST | MISTRAS TEST | TEST | TEST | 2024-03-25 09:28:02.577 | 2024\03\24\TEST\6482134.dcm
   removed (invalid Clock): 450>4346KB | MW.11.2.D | . | F-74 | 2024-05-16 08:04:34.063 | 2024\05\16\GC1_GC1\6793841.dcm
   removed (invalid Clock): 4906>D-14-475 | MW.4A.12.2.D | 09.00 | 2015/12/08 | 2024-09-21 07:29:46.577 | 2024\09\21\FS3_FS3\6539844.dcm
   removed (invalid Clock): 4941>F2.4-37-16003 | MW.27.2.1A.0.U-N | Hilcorp | 14-PWI-SWI | 2024-10-21 15:12:28.137 | 2024\10\21\FS3_DS14\6731987.dcm
@@ -11,7 +8,7 @@ Wrote 2024 FIRSTARCHIVEDATE DATA.xlsx (19756 rows, 1 rows containing ZZZZ remove
   removed (invalid Clock): FIELD>09A | MW.2.0.D-NPL | 09:00, 03:00 | NULL | 2024-10-29 08:22:47.357 | 2024\10\29\FS2_DS09\6563214.dcm
   removed (invalid Clock): FIELD>09A | MW.2.0.D-NPL | 09:00, 03:00 | NULL | 2024-10-29 08:22:47.357 | 2024\10\29\FS2_DS09\6563215.dcm
   removed (invalid Clock): YRD PPNG>PO-1228-UF4 | 279.15.0.D-WOL | 03:00WRONG LOC | 2018/01/02 | 2024-11-16 06:49:56.183 | 2024\11\16\LPC_DSL1\6757731.dcm
-16427 rows need review:
+16412 rows need review:
   row 8: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | 2006/12/10
   row 9: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | 2012/02/25
   row 10: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | 2017/04/28
