@@ -1,0 +1,214 @@
+Wrote 2024 FIRSTARCHIVEDATE DATA.xlsx (19756 rows, 1 rows containing ZZZZ removed, 1422 rows with FIRSTARCHIVEDATE not in 2024 removed, 12 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 4064 repeated Filename rows removed (first kept))
+  removed (invalid Clock): FIELD>T14 - CFP PC 14 | 1787.35.D | DUPLICATE IMAGE BY MISTAKE- SL | DUPLICATE IMAGE BY MISTAKE- SL | 2024-02-27 05:48:48.937 | 2024\02\26\MPU_CFP\6467139.dcm
+  removed (invalid Clock): TEST | MISTRAS TEST | TEST | TEST | 2024-03-25 09:27:58.680 | 2024\03\24\TEST\6482126.dcm
+  removed (invalid Clock): TEST | MISTRAS TEST | TEST | TEST | 2024-03-25 09:27:59.653 | 2024\03\24\TEST\6482130.dcm
+  removed (invalid Clock): TEST | MISTRAS TEST | TEST | TEST | 2024-03-25 09:28:02.577 | 2024\03\24\TEST\6482134.dcm
+  removed (invalid Clock): 450>4346KB | MW.11.2.D | . | F-74 | 2024-05-16 08:04:34.063 | 2024\05\16\GC1_GC1\6793841.dcm
+  removed (invalid Clock): 4906>D-14-475 | MW.4A.12.2.D | 09.00 | 2015/12/08 | 2024-09-21 07:29:46.577 | 2024\09\21\FS3_FS3\6539844.dcm
+  removed (invalid Clock): 4941>F2.4-37-16003 | MW.27.2.1A.0.U-N | Hilcorp | 14-PWI-SWI | 2024-10-21 15:12:28.137 | 2024\10\21\FS3_DS14\6731987.dcm
+  removed (invalid Clock): FIELD>09A | MW.2.0.D-NPL | 09:00, 03:00 | 2010/07/02 | 2024-10-29 08:22:47.357 | 2024\10\29\FS2_DS09\6563212.dcm
+  removed (invalid Clock): FIELD>09A | MW.2.0.D-NPL | 09:00, 03:00 | 2010/07/02 | 2024-10-29 08:22:47.357 | 2024\10\29\FS2_DS09\6563213.dcm
+  removed (invalid Clock): FIELD>09A | MW.2.0.D-NPL | 09:00, 03:00 | NULL | 2024-10-29 08:22:47.357 | 2024\10\29\FS2_DS09\6563214.dcm
+  removed (invalid Clock): FIELD>09A | MW.2.0.D-NPL | 09:00, 03:00 | NULL | 2024-10-29 08:22:47.357 | 2024\10\29\FS2_DS09\6563215.dcm
+  removed (invalid Clock): YRD PPNG>PO-1228-UF4 | 279.15.0.D-WOL | 03:00WRONG LOC | 2018/01/02 | 2024-11-16 06:49:56.183 | 2024\11\16\LPC_DSL1\6757731.dcm
+16427 rows need review:
+  row 8: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | 2006/12/10
+  row 9: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | 2012/02/25
+  row 10: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | 2017/04/28
+  row 11: no lookup match (MISC) | 56>LB-A-7501 | 09:00 | A-74
+  row 12: no lookup match (MISC) | 4920>42-0702DLC | 09:00 | LS02
+  row 13: no lookup match (MISC) | 4920>42-0702DLC | 12:00 | LS02
+  row 14: no lookup match (MISC) | 4918>DLC7-41-0330 | 12:00 | LS04-05
+  row 15: no lookup match (MISC) | 4918>DLC7-41-0330 | 09:00 | LS04-05
+  row 18: no lookup match (MISC) | FIELD>PO-9401-DLC7 | 03:00 | LS04
+  row 19: no lookup match (MISC) | 302B>GC1-500097-B5.4 | 09:00 | OT-28
+  row 27: no lookup match (MISC) | FIELD>RB-PO-9401 | 09:00 | LS04
+  row 28: no lookup match (MISC) | 4906>DM-14-10402 | 12:00 | 15D
+  row 29: no lookup match (MISC) | 4906>DM-14-10402 | 12:00 | 15D
+  row 30: no lookup match (MISC) | C>PC-4205-B4 | 06:00 | NULL
+  row 31: no lookup match (MISC) | C>PC-4205-B4 | 06:00 | MPU F TO L-MOOSE PC 14
+  row 32: no lookup match (MISC) | YRD PPNG>4325KA | 03:00 | D-36
+  row 33: no lookup match (MISC) | 4955>NGL-B5.4-48 | 06:00 | 2021/12/20
+  row 34: no lookup match (MISC) | 4955>NGL-B5.4-48 | 09:00 | OT-28
+  row 35: no lookup match (MISC) | 4955>NGL-B5.4-48 | 12:00 | OT-28
+  row 38: no lookup match (MISC) | 510>RB-02-N | 09:00 | N-74
+  row 41: no lookup match (MISC) | 4901>41-0159DB | 12:00 | LS01
+  row 42: no lookup match (MISC) | 4901>41-0159DB | 09:00 | LS01
+  row 43: no lookup match (MISC) | 49401>FT2-31-16095 | 06:00 | LPC-SWI
+  row 44: no lookup match (MISC) | 49401>FT2-31-16095 | 09:00 | LPC-SWI
+  row 45: no lookup match (MISC) | 49401>FT2-31-16095 | 12:00 | LPC-SWI
+  row 46: no lookup match (MISC) | 49401>FT2-31-16095 | 03:00 | LPC-SWI
+  row 47: no lookup match (MISC) | 4913>B5.4-FS1-367 | 09:00 | OT-18
+  row 48: no lookup match (MISC) | 4913>B5.4-FS1-367 | 12:00 | OT-18
+  row 49: no lookup match (MISC) | C>PC-4215-B4 | 03:00 | MPU F TO L-MOOSE PC 14
+  row 50: no lookup match (MISC) | C>PC-4215-B4 | 09:00 | MPU F TO L-MOOSE PC 14
+  row 51: no lookup match (MISC) | 80-4901>1500#-80-32 | 09:00 | COT FRM 30 OIL
+  row 53: no lookup match (MISC) | 8A>YY3-201K-CO | 03:00 | Y-44
+  row 54: no lookup match (MISC) | FIELD>03-2916-FNC7 | 06:00 | EWE-69
+  row 55: no lookup match (MISC) | FIELD>03-2916-FNC7 | 03:00 | EWE-69
+  row 56: no lookup match (MISC) | FIELD>6”-CC3-301-K-CO | 06:00 | C-95
+  row 58: no lookup match (MISC) | 525>RB-01-9903 | 03:00 | XF-21
+  row 59: no lookup match (MISC) | FIELD>6”-CC4-301K-CO | 06:00 | MPU C-96
+  row 60: no lookup match (MISC) | 59>M-176KE | 09:00 | M-69
+  row 61: no lookup match (MISC) | 8>H-124K | 03:00 | H-44
+  row 62: no lookup match (MISC) | 8>H-124K | 03:00 | H-44
+  row 66: no lookup match (MISC) | YRD PPNG>41-0164DLC | 09:00 | LS01
+  row 67: no lookup match (MISC) | YRD PPNG>41-0164DLC | 06:00 | LS01
+  row 68: no lookup match (MISC) | YRD PPNG>D-11001HA | 06:00 | D-36
+  row 69: no lookup match (MISC) | YRD PPNG>D-11001HA | 03:00 | D-36
+  row 71: no lookup match (MISC) | 8002>Z-8002-BKP7 | 03:00 | MPU S PAD PC 12
+  row 72: no lookup match (MISC) | 8002>Z-8002-BKP7 | 03:00 | MPU S PAD PC 12
+  row 73: no lookup match (MISC) | 8002>Z-8002-BKP7 | 03:00 | MPU S PAD PC 12
+  row 75: no lookup match (MISC) | YRD PPNG>D-11001HA | 06:00 | D-36
+  row 76: no lookup match (MISC) | 525>DT-01-20306 | 03:00 | 2017/04/03
+  row 77: no lookup match (MISC) | 525>DT-01-20306 | 03:00 | XF-31
+  row 78: no lookup match (MISC) | 525>DT-01-20306 | 03:00 | XF-31
+  row 92: no lookup match (MISC) | 54>G-43K | 06:00 | G-43
+  row 93: no lookup match (MISC) | 54>G-43K | 09:00 | G-43
+  row 96: no lookup match (MISC) | YRD PPNG>SL-1301-UC4 | 09:00 | LS01
+  row 97: no lookup match (MISC) | YRD PPNG>SL-1301-UC4 | 06:00 | LS01
+  row 98: no lookup match (MISC) | 4920>42-1004BL | 06:00 | LS04-05
+  row 99: no lookup match (MISC) | 4920>42-1004BL | 06:00 | LS04-05
+  row 100: no lookup match (MISC) | 4920>42-1004BL | 09:00 | LS04-05
+  row 101: no lookup match (MISC) | FIELD>RB-PO-9401 | 03:00 | LS05
+  row 102: no lookup match (MISC) | FIELD>RB-PO-9401 | 09:00 | LS04
+  row 108: no lookup match (MISC) | 4955>NGL-BKP6-48 | 09:00 | 2021/12/20
+  row 109: no lookup match (MISC) | 4955>NGL-BKP6-48 | 03:00 | OT-28
+  row 110: no lookup match (MISC) | 59>J-74KA | 09:00 | M-74
+  row 111: no lookup match (MISC) | 59>J-74KA | 09:00 | J-74
+  row 113: no lookup match (MISC) | FIELD>E-111K-6" | 02:00 | E-43
+  row 114: no lookup match (MISC) | 8>113K | 09:00 | J-48
+  row 115: no lookup match (MISC) | FIELD>6”-CC7-301K-CO | 06:00 | C-93
+  row 116: no lookup match (MISC) | FIELD>4323-KA-24" | 03:00 | J-74
+  row 117: no lookup match (MISC) | FIELD>4323-KA-24" | 04:00 | J-74
+  row 118: no lookup match (MISC) | FIELD>4323-KA-24" | 05:00 | J-74
+  row 119: no lookup match (MISC) | FIELD>4323-KA-24" | 03:00 | J-74
+  row 120: no lookup match (MISC) | FIELD>4323-KA-24" | 04:00 | J-74
+  row 121: no lookup match (MISC) | FIELD>4323-KA-24" | 05:00 | J-74
+  row 123: no lookup match (MISC) | 20>Z-2008-FNC6 | 09:00 | MPU B PAD WI 8
+  row 125: no lookup match (MISC) | 4911>RB-27-28111 | 09:00 | 04-SWI
+  row 126: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 127: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 128: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 129: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 130: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 131: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 132: no lookup match (MISC) | FIELD>4325KA | 05:00 | C-36
+  row 133: no lookup match (MISC) | FIELD>4325KA | 12:00 | C-36
+  row 134: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 135: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 136: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 137: no lookup match (MISC) | FIELD>4325KA | 03:00 | C-36
+  row 138: no lookup match (MISC) | FIELD>4325KA | 12:00 | C-36
+  row 139: no lookup match (MISC) | 58>D-36JE | 03:00 | D-36
+  row 140: no lookup match (MISC) | 58>D-36JE | 03:00 | D-36
+  row 141: no lookup match (MISC) | 58>D-36JE | 03:00 | D-36
+  row 142: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 143: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 144: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 145: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 146: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 147: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 148: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 149: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 150: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 151: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 152: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 153: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 154: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 155: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 156: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 157: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 158: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 159: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 160: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 161: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 162: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 163: no lookup match (MISC) | 58>D-36KA | 12:00 | D-36
+  row 164: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 165: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 166: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 167: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 168: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 169: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 170: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 171: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 172: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 173: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 174: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 175: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 176: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 177: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 178: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 179: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 180: no lookup match (MISC) | 58>D-36KA | 06:00 | D-36
+  row 181: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 182: no lookup match (MISC) | 58>D-36KA | 03:00 | D-36
+  row 183: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 184: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 185: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 186: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 187: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 188: no lookup match (MISC) | 58>LB-D-7501 | 09:00 | D-36
+  row 189: no lookup match (MISC) | 58>LB-D-7501 | 09:00 | D-36
+  row 190: no lookup match (MISC) | 58>LB-D-7501 | 09:00 | D-36
+  row 191: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 192: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 193: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 194: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 195: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 196: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 197: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 198: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 199: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 200: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 201: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 202: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 203: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 204: no lookup match (MISC) | 450>3953KB | 03:00 | C-36
+  row 205: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 206: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 207: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 208: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 209: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 210: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 211: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 212: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 213: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 214: no lookup match (MISC) | 58>D-11002JE | 03:00 | D-36
+  row 215: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 216: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 217: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 218: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 219: no lookup match (MISC) | 58>D-11002JE | 09:00 | D-36
+  row 220: no lookup match (MISC) | 58>D-11002JE | 12:00 | D-36
+  row 221: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 222: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 223: no lookup match (MISC) | 58>LB-D-7501 | 03:00 | D-36
+  row 224: no lookup match (MISC) | 58>D-76JE | 09:00 | D-36
+  row 225: no lookup match (MISC) | 58>D-76JE | 09:00 | D-36
+  row 226: no lookup match (MISC) | 58>D-225JE | 06:00 | D-36
+  row 227: no lookup match (MISC) | 58>D-225JE | 09:00 | D-36
+  row 228: no lookup match (MISC) | 58>D-225JE | 09:00 | D-36
+  row 229: no lookup match (MISC) | 58>D-225JE | 03:00 | D-36
+  row 230: no lookup match (MISC) | 58>D-225JE | 09:00 | D-36
+  row 231: no lookup match (MISC) | 58>D-76JE | 09:00 | D-36
+  row 232: no lookup match (MISC) | 58>D-76JE | 09:00 | D-36
+  row 233: no lookup match (MISC) | 58>D-76JE | 03:00 | D-36
+  row 234: no lookup match (MISC) | 58>D-76JE | 03:00 | D-36
+  row 235: no lookup match (MISC) | 58>D-76JE | 03:00 | D-36
+  row 236: no lookup match (MISC) | 58>D-76JE | 03:00 | D-36
+  row 237: no lookup match (MISC) | 58>D11001JE | 03:00 | D-36
+  row 238: no lookup match (MISC) | 58>D11001JE | 03:00 | D-36
+  row 239: no lookup match (MISC) | 58>D-76JE | 03:00 | D-36
+  row 240: no lookup match (MISC) | 58>D-76JE | 03:00 | D-36
+  row 241: no lookup match (MISC) | FIELD>DL-14-19216 | 06:00 | 02-FS3-NGL
+  row 242: no lookup match (MISC) | FIELD>DL-14-19216 | 03:00 | 02-FS3-NGL
+  row 243: no lookup match (MISC) | FIELD>DL-14-19216 | 03:00 | 02-FS3-NGL
+  row 244: no lookup match (MISC) | 58>D-76JE | 09:00 | D-36
+  row 245: no lookup match (MISC) | 58>D-76JE | 09:00 | D-36
+  row 246: no lookup match (MISC) | 4911>46-0664DLC | 06:00 | PTMC01
+  row 247: no lookup match (MISC) | 4911>46-0664DLC | 03:00 | PTMC01
+  row 248: no lookup match (MISC) | 4911>46-0664DLC | 03:00 | PTMC01
+  row 249: no lookup match (MISC) | 4911>46-0664DLC | 06:00 | PTMC01
+  row 250: no lookup match (MISC) | 4911>46-0664DLC | 09:00 | PTMC01

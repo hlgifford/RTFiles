@@ -1,0 +1,360 @@
+Wrote 2020 FIRSTARCHIVEDATE DATA.xlsx (11737 rows, 93 rows containing ZZZZ removed, 27672 rows with FIRSTARCHIVEDATE not in 2020 removed, 158 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 16260 repeated Filename rows removed (first kept))
+  removed (invalid Clock): FIELD>04-01 | 07B | reshoot  06:00 | 2020/01/10 | 2020-01-11 22:03:12.290 | 2020\01\15\FS2_DS04\5565363.dcm
+  removed (invalid Clock): FIELD>04-01 | 07B | Reshoot2 06:00 | 2020/01/12 | 2020-01-11 22:03:12.290 | 2020\01\15\FS2_DS04\5565364.dcm
+  removed (invalid Clock): YRD PPNG>AZ-24-1902-1-L493 | TK1902B,004`00"-N | RS  06:00 | 2020/01/04 | 2020-01-06 09:56:58.007 | 2020\01\13\FS2_DS11\5580468.dcm
+  removed (invalid Clock): 4961A>16-26 | 52 | View ? RS 09:00 | 2020/01/06 | 2020-01-07 18:31:58.620 | 2020\01\08\FS2_DS16_WPM\5549021.dcm
+  removed (invalid Clock): 4921>09-33 | 10AB | RS  03:00 | 2020/01/11 | 2020-01-13 01:47:12.070 | 2020\01\13\FS2_DS09_WPM\5562683.dcm
+  removed (invalid Clock): 4921>09-17 | 898 | 12:00/09:00 | 2009/04/03 | 2020-01-13 20:19:41.763 | 2020\01\13\FS2_DS09_WPM\5560144.dcm
+  removed (invalid Clock): 4921>09-17 | 898 | 12:00/09:00 | 2009/04/03 | 2020-01-13 20:19:41.763 | 2020\01\13\FS2_DS09_WPM\5560145.dcm
+  removed (invalid Clock): 4901>PB-6-F2.4-D03-108 | 1174 | RESHOOT 06:00 | 2020/01/12 | 2020-01-14 22:32:21.813 | 2020\01\17\FS2_DS03_WPM\6109505.dcm
+  removed (invalid Clock): FIELD>03-35 | 016+01,001`00" | Info only 06:00 | 2020/01/21 | 2020-01-22 18:37:28.563 | 2020\07\05\FS2_DS03\5809096.dcm
+  removed (invalid Clock): FIELD>03-23 | 007+02,005'00" | Reshoot 06:00 | 2020/01/01 | 2020-01-18 18:28:08.830 | 2020\01\19\FS2_DS03\5580669.dcm
+  removed (invalid Clock): FIELD>03-23 | 007+02,005'00" | Reshoot 06:00 | 2020/01/17 | 2020-01-18 18:28:08.830 | 2020\01\19\FS2_DS03\5580670.dcm
+  removed (invalid Clock): 4911>04-09-ABDN | DHP.4 | Reshoot 03:00 | 2020/01/06 | 2020-01-08 10:18:21.940 | 2020\01\08\FS2_DS04_WPM\5548385.dcm
+  removed (invalid Clock): FIELD>16-25 | 009+00,001`09" | 0.25 | 2020/01/24 | 2020-01-26 00:08:10.083 | 2020\01\31\FS2_DS16\5601800.dcm
+  removed (invalid Clock): FIELD>03-12/36 | 003+00,000`00" | Reshoot 06:00 | 2020/01/23 | 2020-01-25 03:08:23.057 | 2020\01\30\FS2_DS03\5601466.dcm
+  removed (invalid Clock): FIELD>03-28 | 005+27,023'00" | WRONG LOCATION | 1990/06/26 | 2020-01-25 04:12:47.043 | 2020\01\24\FS2_DS03\5601254.dcm
+  removed (invalid Clock): FIELD>03-28 | 005+27,023'00" | WRONG LOCATION | 1990/06/26 | 2020-01-25 04:12:47.043 | 2020\01\24\FS2_DS03\5601255.dcm
+  removed (invalid Clock): 4935>A-16-17022 | 919 | E mail sent to delete 06:00 | 2020/01/25 | 2020-01-26 20:44:32.733 | 2020\01\26\FS2_FS2\5594830.dcm
+  removed (invalid Clock): 4935>A-16-17023 | 920 | E mail sent to delete 06:00 | 2020/01/25 | 2020-01-26 20:44:46.010 | 2020\01\26\FS2_FS2\5594836.dcm
+  removed (invalid Clock): FIELD>04-30 | 004+10,017`00" | RS 06:00 | 2020/01/19 | 2020-02-08 13:22:03.110 | 2020\02\08\FS2_DS04\5613844.dcm
+  removed (invalid Clock): FIELD>04-30 | 004+10,017`00" | RS 2 06:00 | 2020/01/25 | 2020-02-08 13:22:03.110 | 2020\02\08\FS2_DS04\5613845.dcm
+  removed (invalid Clock): 4921>09-16 | 895 | 12:00/03:00 | 2009/04/03 | 2020-01-13 20:19:01.107 | 2020\01\13\FS2_DS09_WPM\5560083.dcm
+  removed (invalid Clock): 4921>09-16 | 895 | 12:00/03:00 | 2009/04/03 | 2020-01-13 20:19:01.107 | 2020\01\13\FS2_DS09_WPM\5560084.dcm
+  removed (invalid Clock): 4921>09-14 | 891 | 12:00/03:00 | 2009/04/03 | 2020-01-13 20:19:05.883 | 2020\01\13\FS2_DS09_WPM\5560089.dcm
+  removed (invalid Clock): 4921>09-14 | 891 | 12:00/03:00 | 2009/04/03 | 2020-01-13 20:19:05.883 | 2020\01\13\FS2_DS09_WPM\5560090.dcm
+  removed (invalid Clock): 4921>09-16 | 896 | 12:00/03:00 | 2009/04/03 | 2020-01-13 20:19:10.330 | 2020\01\13\FS2_DS09_WPM\5560095.dcm
+  removed (invalid Clock): 4921>09-16 | 896 | 12:00/03:00 | 2009/04/03 | 2020-01-13 20:19:10.330 | 2020\01\13\FS2_DS09_WPM\5560096.dcm
+  removed (invalid Clock): 4921>09-14 | 892 | 09:00/06:00 | 2009/04/03 | 2020-01-13 20:19:14.580 | 2020\01\13\FS2_DS09_WPM\5560101.dcm
+  removed (invalid Clock): 4921>09-14 | 892 | 09:00/06:00 | 2009/04/03 | 2020-01-13 20:19:14.580 | 2020\01\13\FS2_DS09_WPM\5560102.dcm
+  removed (invalid Clock): WH>09-08 | 5 | reshoot recur @ 12:00 only 06:00 | 2020/01/13 | 2020-01-16 12:57:35.827 | 2020\01\19\FS2_DS09\5581298.dcm
+  removed (invalid Clock): FIELD>04-30 | 08A | Reshoot 06:00 | 2020/01/10 | 2020-01-17 23:51:36.570 | 2020\01\19\FS2_DS04\5582065.dcm
+  removed (invalid Clock): FIELD>04-30 | 008+00,003`02" | Reshoot 06:00 | 2020/01/10 | 2020-01-17 23:51:47.990 | 2020\01\19\FS2_DS04\5582092.dcm
+  removed (invalid Clock): FIELD>04-30 | 08B | Reshoot 06:00 | 2020/01/10 | 2020-01-17 23:51:48.257 | 2020\01\19\FS2_DS04\5582045.dcm
+  removed (invalid Clock): 4901>03-04 | 1062 | 06:00/09:00 | 2009/02/16 | 2020-01-18 15:50:29.310 | 2020\01\18\FS2_DS03_WPM\5578339.dcm
+  removed (invalid Clock): 4901>03-04 | 1062 | 06:00/09:00 | 2009/02/16 | 2020-01-18 15:50:29.310 | 2020\01\18\FS2_DS03_WPM\5578340.dcm
+  removed (invalid Clock): FIELD>03-18 | 002+00,044`00"-NP | Reshoot 06:00 | 2020/01/18 | 2020-01-19 19:10:10.533 | 2020\01\21\FS2_DS03\5584856.dcm
+  removed (invalid Clock): 4941>18-26 | PHC.1 | RS 03:00 | RS 2020/02/23 | 2020-02-24 12:47:40.317 | 2020\02\25\FS1_DS18_WPM\5646458.dcm
+  removed (invalid Clock): 4941>18D | 120 | RS 06:00 | 2020/02/24 | 2020-02-25 21:43:01.280 | 2020\02\27\FS1_DS18_WPM\5652933.dcm
+  removed (invalid Clock): FIELD>03-08 | 06B | Blank 06:00 | 2020/01/22 | 2020-01-23 22:04:18.593 | 2020\01\23\FS2_DS03\5588888.dcm
+  removed (invalid Clock): FIELD>M-74 | M1001.38D-WOL | Reshoot 06:00 | 2020/01/23 | 2020-01-26 01:34:34.590 | 2020\05\16\GC2_M_PAD\5748969.dcm
+  removed (invalid Clock): 4951>15-16 | 363 | RS 04:00 | RS 2020/03/02 | 2020-03-03 20:46:16.950 | 2020\03\04\FS3_DS15_WPM\5654369.dcm
+  removed (invalid Clock): 4921>05BCLH | 67 | RS 09:00 | RS 2020/02/15 | 2020-02-16 11:04:03.440 | 2020\02\18\FS1_DS05_WPM\5638221.dcm
+  removed (invalid Clock): FIELD>G-05 | 500.31U | RS 06:00 | 2020/04/13 | 2020-04-14 15:23:13.370 | 2020\04\18\GC1_G_PAD\5704488.dcm
+  removed (invalid Clock): FIELD>G-05 | 500.31U | RS 06:00 | 2020/04/15 | 2020-04-14 15:23:13.370 | 2020\04\18\GC1_G_PAD\5704489.dcm
+  removed (invalid Clock): 4941>18-16 | 162 | RS 03:00 | RS 2020/02/23 | 2020-02-24 12:47:58.390 | 2020\02\25\FS1_DS18_WPM\5646452.dcm
+  removed (invalid Clock): 22>515Y | 818-GW | THIS IS 817-GW | 2020/05/19 | 2020-05-21 08:35:40.587 | 2020\05\20\GC2_GC2\5756544.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695268.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695269.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695270.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695271.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695272.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695273.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695274.dcm
+  removed (invalid Clock): WH>Y-21 | 1-GW | 3,6,9,&12 | NULL | 2020-04-07 20:15:03.657 | 2020\04\07\GC1_Y_PAD\5695275.dcm
+  removed (invalid Clock): FIELD>15-31 | 007+00,001'00"-WO | RS 06:00 | RS 2020/03/05 | 2020-03-06 23:23:07.550 | 2020\03\07\FS3_DS15\5660335.dcm
+  removed (invalid Clock): FIELD>D-20 | 85.4D | RS 09:00 | RS 2020/04/12 | 2020-04-13 22:10:42.563 | 2020\06\08\GC1_D_PAD\5781631.dcm
+  removed (invalid Clock): 58>D-13 | 758 | RS 09:00 | RS 2020/04/13 | 2020-04-14 19:01:00.180 | 2020\04\15\GC1_D_WPM\5703214.dcm
+  removed (invalid Clock): 54>M-24 | 1141 | 09:00/12:00 | 2006/11/22 | 2020-06-18 17:46:35.780 | 2020\06\18\GC2_M_WPM\5795158.dcm
+  removed (invalid Clock): 54>M-24 | 1141 | 09:00/12:00 | 2009/06/22 | 2020-06-18 17:46:35.780 | 2020\06\18\GC2_M_WPM\5795159.dcm
+  removed (invalid Clock): 54>M-24 | 1141 | 09:00/12:00 | 2009/06/22 | 2020-06-18 17:46:35.780 | 2020\06\18\GC2_M_WPM\5795160.dcm
+  removed (invalid Clock): 54>M-24 | 1141 | 09:00/12:00 | 2008/07/17 | 2020-06-18 17:46:35.780 | 2020\06\18\GC2_M_WPM\5795161.dcm
+  removed (invalid Clock): FIELD>Z-02/67 | 137.14D | 09:0 | 2010/09/01 | 2020-06-21 23:11:41.730 | 2020\06\21\GC2_Z_PAD\5796984.dcm
+  removed (invalid Clock): WH>C-19 | 5 | ACTUALY ITEM 7 @12:00 | 2020/03/27 | 2020-03-28 19:21:44.757 | 2020\03\28\GC3_C_PAD\5691706.dcm
+  removed (invalid Clock): WH>C-19 | 7 | ACTUALY ITEM 7 @12:00 | 2020/03/27 | 2020-03-30 16:04:03.417 | 2020\03\30\GC3_C_PAD\5687402.dcm
+  removed (invalid Clock): WH>H-11 | 38 | RS09:00 | 2020/07/02 | 2020-07-07 08:01:50.877 | 2020\08\30\GC2_H_PAD\5917445.dcm
+  removed (invalid Clock): WH>H-11 | 38 | RS09:00 | 2020/08/21 | 2020-07-07 08:01:50.877 | 2020\08\30\GC2_H_PAD\5917446.dcm
+  removed (invalid Clock): FIELD>A-23 | 348.5U | RS 06:00 | RS 2020/04/04 | 2020-04-05 17:49:09.963 | 2020\04\09\GC3_A_PAD\5695930.dcm
+  removed (invalid Clock): YRD PPNG>846H | T-A-9304.20D | RS 03:00 | RS 2020/04/08 | 2020-04-09 18:18:12.337 | 2020\04\09\GC3_A_PAD\5804572.dcm
+  removed (invalid Clock): FIELD>D-17 | 12.21D | RS 06:00 | RS 2020/04/11 | 2020-04-12 22:22:52.573 | 2020\04\13\GC1_D_PAD\5700989.dcm
+  removed (invalid Clock): FIELD>D-22 | 49.12D | RS 06:00 | RS 2020/04/12 | 2020-04-13 22:11:11.850 | 2020\04\15\GC1_D_PAD\5702755.dcm
+  removed (invalid Clock): YRD PPNG>4056X | 20003.6D-NPL | wrong | 2006/03/20 | 2020-07-19 13:18:09.887 | 2020\07\19\GC1_GC1\5826161.dcm
+  removed (invalid Clock): YRD PPNG>4056X | 20003.6D-NPL | wrong | 2011/08/28 | 2020-07-19 13:18:09.887 | 2020\07\19\GC1_GC1\5826162.dcm
+  removed (invalid Clock): YRD PPNG>4056X | 20003.6D-NPL | wrong | 2014/11/22 | 2020-07-19 13:18:09.887 | 2020\07\19\GC1_GC1\5826163.dcm
+  removed (invalid Clock): WH>G-17 | 8 | RS 06:00 | RS 2020/04/15 | 2020-04-16 21:18:22.950 | 2020\04\18\GC1_G_PAD\5704414.dcm
+  removed (invalid Clock): WH>G-15 | 12 | RS 06:00 | RS 2020/04/15 | 2020-04-16 21:18:45.163 | 2020\04\18\GC1_G_PAD\5704462.dcm
+  removed (invalid Clock): plate Check | dark room | 1224 | plate Check | 2020-05-12 09:24:32.433 | 2020\05\11\Dark_Room\5738480.dcm
+  removed (invalid Clock): plate Check | dark room | 1020 | NULL | 2020-05-12 09:24:32.433 | 2020\05\12\Dark_room\5738487.dcm
+  removed (invalid Clock): plate Check | dark room | 0009 | Plate Check | 2020-05-12 09:24:32.433 | 2020\05\12\Dark_room\5738490.dcm
+  removed (invalid Clock): plate Check | dark room | 0009 | Plate Check | 2020-05-12 09:24:32.433 | 2020\05\12\Dark_room\5738491.dcm
+  removed (invalid Clock): Plate Check | Dark Room | 1210 | NULL | 2020-05-12 09:24:35.873 | 2020\05\11\Plate_Check\5738484.dcm
+  removed (invalid Clock): Plate Check | Dark Room | 1210 | NULL | 2020-05-12 09:24:35.873 | 2020\05\11\Plate_Check\5738485.dcm
+  removed (invalid Clock): 22>515Y | 817-GW | THIS IS 818-GW | 2020/05/19 | 2020-05-21 09:18:37.370 | 2020\05\20\GC2_GC2\5756550.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2007/09/12 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888176.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | NULL | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888177.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2010/09/18 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888178.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2010/09/18 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888179.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2010/09/18 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888180.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2009/09/12 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888181.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2010/09/18 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888182.dcm
+  removed (invalid Clock): YRD PPNG>AL-19-5392 | 000+00,003'00"-WO | 9, 6, 3, 12 | 2008/07/16 | 2020-08-09 10:39:50.520 | 2020\08\15\CGF_CGF\5888183.dcm
+  removed (invalid Clock): 5>436B | 533 | 03:00rd'ed | 2004/01/11 | 2020-06-27 19:51:16.743 | 2020\06\27\GC2_GC2\5803110.dcm
+  removed (invalid Clock): 4901>B-18-2 | 100 | 01:30/04:30 | 2010/12/02 | 2020-07-17 06:20:14.987 | 2020\07\16\CCP_CCP\6503607.dcm
+  removed (invalid Clock): 4901>B-18-2 | 100 | 01:30/04:30 | 2010/12/02 | 2020-07-17 06:20:14.987 | 2020\07\16\CCP_CCP\6503608.dcm
+  removed (invalid Clock): 474PR>3857H | 6.5D-NPL | RS 09:00 | RS 2020/09/15 | 2020-09-16 11:30:31.750 | 2020\09\16\GC3_GC3\5941712.dcm
+  removed (invalid Clock): 474PR>3857H | 5A.9D-NPL | RS 09:00 | RS 2020/09/15 | 2020-09-16 11:30:38.587 | 2020\09\16\GC3_GC3\5941716.dcm
+  removed (invalid Clock): 4905>A-14-5238 | 41 | RS 09:00 | RS 2020/09/18 | 2020-09-19 08:22:38.643 | 2020\09\20\FS3_FS3\5947577.dcm
+  removed (invalid Clock): YRD PPNG>42-1802A | 1 | RS 03:00 | RS 2020/09/21 | 2020-09-22 11:37:04.870 | 2020\10\02\LPC_LPC\5962438.dcm
+  removed (invalid Clock): YRD PPNG>42-1802A | 1 | RS 03:00 | RS 2020/09/24 | 2020-09-22 11:37:04.870 | 2020\10\02\LPC_LPC\5962439.dcm
+  removed (invalid Clock): 4906>D-14-473 | 859 | 09.00 | 2015/12/08 | 2020-09-23 10:53:12.130 | 2020\09\23\FS3_FS3\5952931.dcm
+  removed (invalid Clock): FIELD>B-81 | 3817 | 06:00, 12:00 | NULL | 2020-08-05 08:03:30.207 | 2020\08\04\GC3_B_PAD\5870574.dcm
+  removed (invalid Clock): FIELD>B-81 | 3817 | 06:00, 12:00 | 2004/07/28 | 2020-08-05 08:03:30.207 | 2020\08\04\GC3_B_PAD\5870575.dcm
+  removed (invalid Clock): FIELD>B-81 | 3817 | 06:00, 12:00 | 2010/08/18 | 2020-08-05 08:03:30.207 | 2020\08\04\GC3_B_PAD\5870576.dcm
+  removed (invalid Clock): FIELD>B-81 | 3817 | 06:00, 12:00 | 2010/08/18 | 2020-08-05 08:03:30.207 | 2020\08\04\GC3_B_PAD\5870577.dcm
+  removed (invalid Clock): YRD PPNG>07C/15C | FS3HSM-78,006`00" | RS 09:00 | RS 2020/09/27 | 2020-09-28 14:00:58.490 | 2020\09\28\FS3_FS3\5958045.dcm
+  removed (invalid Clock): 4938>52-2605FL | 313 | RS 03:00 | RS 2020/09/29 | 2020-09-30 07:49:41.260 | 2020\10\03\LPC_LPC\5962911.dcm
+  removed (invalid Clock): 474PR>3710H | 6.5D-NPL | RS 03:00 | RS 2020/09/15 | 2020-09-16 11:30:24.567 | 2020\09\16\GC3_GC3\5941708.dcm
+  removed (invalid Clock): 2>371B | 850-N | 06:00SK | 2020/11/19 Skewed | 2020-11-22 16:41:23.740 | 2020\11\21\GC1_GC1\6021450.dcm
+  removed (invalid Clock): HP-PR>C-93 | 9A.4D-WOL | RS 03:00 | RS 2020/09/25 | 2020-09-26 14:10:26.513 | 2020\09\28\GC3_GC3\5957178.dcm
+  removed (invalid Clock): HP-PR>C-92 | 9A.1D-WOL | RS 03:00 | RS 2020/09/25 | 2020-09-26 14:10:30.040 | 2020\09\28\GC3_GC3\5957183.dcm
+  removed (invalid Clock): 4923>A-42-2183 | 747 | RS 09:00 | RS 2020/09/26 | 2020-09-27 06:45:32.720 | 2020\09\28\LPC_LPC\5957925.dcm
+  removed (invalid Clock): 4938>52-2605FL | 309 | RS 03:00 | RS 2020/09/28 | 2020-09-29 09:20:37.797 | 2020\10\03\LPC_LPC\5962925.dcm
+  removed (invalid Clock): 4938>52-2605FL | 309 | RS 03:00 | RS 2020/09/29 | 2020-09-29 09:20:37.797 | 2020\10\03\LPC_LPC\5962926.dcm
+  removed (invalid Clock): 474PR>3710H | 5A.9D-NPL | RS 03:00 | RS 2020/09/15 | 2020-09-16 11:30:42.023 | 2020\09\16\GC3_GC3\5941719.dcm
+  removed (invalid Clock): 474PR>3710H | 3A.9D-NPL | RS 03:00 | RS 2020/09/15 | 2020-09-16 11:30:45.660 | 2020\09\16\GC3_GC3\5941721.dcm
+  removed (invalid Clock): 4905>A-14-5238 | 97 | RS 03:00 | RS 2020/09/18 | 2020-09-19 08:22:24.767 | 2020\09\20\FS3_FS3\5947583.dcm
+  removed (invalid Clock): 4951>42-3608AZ | 315 | RS 03:00 | RS 2020/09/25 | 2020-09-26 11:01:03.073 | 2020\09\30\LPC_LPC\5960314.dcm
+  removed (invalid Clock): 4923>42-28102 | 694-GW | RS 06:00 | 2020/09/26 | 2020-09-27 07:27:00.087 | 2020\10\02\LPC_LPC\5962275.dcm
+  removed (invalid Clock): 4923>42-28102 | 694-GW | RS 06:00 | 2020/09/27 | 2020-09-27 07:27:00.087 | 2020\10\02\LPC_LPC\5962276.dcm
+  removed (invalid Clock): 4922>PO-2102-KF4 | 165 | RS 03:00 | RS2020/09/07 | 2020-11-11 09:56:01.057 | 2020\11\11\LPC_DSL2_WPM\6021439.dcm
+  removed (invalid Clock): 19>60125-D1.3 | 1156 | Info 03:00 | 2020/01/11 | 2020-01-07 08:49:18.677 | 2020\09\26\GC1_GC1\5981298.dcm
+  removed (invalid Clock): 19>60125-D1.3 | 1156 | Info 09:00 | 2020/01/11 | 2020-01-07 08:49:18.677 | 2020\09\26\GC1_GC1\5981299.dcm
+  removed (invalid Clock): 19>60125-D1.3 | 1156 | Info 06:00 | 2020/01/11 | 2020-01-07 08:49:18.677 | 2020\09\26\GC1_GC1\5981300.dcm
+  removed (invalid Clock): 19>60125-D1.3 | 1156 | Info 06:00 | 2020/01/11 | 2020-01-07 08:49:18.677 | 2020\09\26\GC1_GC1\5981301.dcm
+  removed (invalid Clock): FIELD>04-02 | 06B | RS 4 06:00 | 2020/01/25 | 2020-01-12 01:25:10.947 | 2020\01\26\FS2_DS04\5605704.dcm
+  removed (invalid Clock): 4921>09-33 | 530 | RS  09:00 | 2020/01/11 | 2020-01-13 01:47:05.940 | 2020\01\13\FS2_DS09_WPM\5562666.dcm
+  removed (invalid Clock): 4921>09-14 | 890 | 12:00/09:00 | 2009/04/03 | 2020-01-13 20:18:56.380 | 2020\01\13\FS2_DS09_WPM\5560077.dcm
+  removed (invalid Clock): 4921>09-14 | 890 | 12:00/09:00 | 2009/04/03 | 2020-01-13 20:18:56.380 | 2020\01\13\FS2_DS09_WPM\5560078.dcm
+  removed (invalid Clock): 4921>09-17 | 899 | 06:00/03:00 | 2009/04/03 | 2020-01-13 20:19:37.300 | 2020\01\20\FS2_DS09_WPM\5584255.dcm
+  removed (invalid Clock): 4921>09-17 | 899 | 06:00/03:00 | 2009/04/03 | 2020-01-13 20:19:37.300 | 2020\01\20\FS2_DS09_WPM\5584256.dcm
+  removed (invalid Clock): FIELD>03-23 | 007+05,015'07" | Reshoot 06:00 | 2020/01/01 | 2020-01-18 18:28:16.340 | 2020\01\18\FS2_DS03\5578633.dcm
+  removed (invalid Clock): FIELD>03-27 | 006+00,007`00" | Reshoot 06:00 | 2020/01/22 | 2020-01-24 00:21:03.670 | 2020\01\24\FS2_DS03\5591116.dcm
+  removed (invalid Clock): FIELD>02-05 | 05B | RS 06:00 | 2020/02/16 RS | 2020-02-17 19:14:33.130 | 2020\02\18\FS1_DS02\5637738.dcm
+  removed (invalid Clock): 4951>15-16 | 236 | RS 03:00 | RS 2020/03/02 | 2020-03-03 20:45:55.953 | 2020\03\04\FS3_DS15_WPM\5654388.dcm
+  removed (invalid Clock): FIELD>15-07 | 03B | RS 06:00 | RS 2020/03/05 | 2020-03-06 23:23:21.600 | 2020\03\07\FS3_DS15\5660321.dcm
+  removed (invalid Clock): 4906>DL-14-401 | CTH.0AF | RS06:00 | 2020/03/15 | 2020-03-16 05:24:16.360 | 2020\09\23\FS3_FS3\5954545.dcm
+  removed (invalid Clock): 4906>DL-14-401 | CTH.0AF | RS06:00 | 2020/08/19 | 2020-03-16 05:24:16.360 | 2020\09\23\FS3_FS3\5954546.dcm
+  removed (invalid Clock): 4906>DL-14-401 | CTH.0AF | Reshoot06:00 | 2020/08/21 | 2020-03-16 05:24:16.360 | 2020\09\23\FS3_FS3\5954547.dcm
+  removed (invalid Clock): 4906>DL-14-401 | CTH.0AF | RS 06:00 | RS 2020/09/21 | 2020-03-16 05:24:16.360 | 2020\09\23\FS3_FS3\5954548.dcm
+  removed (invalid Clock): FIELD>D-06 | 1001.40U | RS 06:00 | RS 2020/04/10 | 2020-04-11 19:47:12.457 | 2020\06\08\GC1_D_PAD\5774949.dcm
+  removed (invalid Clock): FIELD>G-11 | 11.6U | RS 06:00 | RS 2020/04/12 | 2020-04-13 20:19:27.783 | 2020\04\25\GC1_G_PAD\5722244.dcm
+  removed (invalid Clock): FIELD>G-09 | 21.12U-NPL | RS 09:00 | RS 2020/04/12 | 2020-04-13 20:20:29.277 | 2020\04\25\GC1_G_PAD\5722198.dcm
+  removed (invalid Clock): FIELD>G-04 | 300.7U | RS 03:00 | 2020/04/13 | 2020-04-14 15:23:06.697 | 2020\04\18\GC1_G_PAD\5704399.dcm
+  removed (invalid Clock): FIELD>G-04 | 300.7U | RS 03:00 | 2020/04/15 | 2020-04-14 15:23:06.697 | 2020\04\18\GC1_G_PAD\5704400.dcm
+  removed (invalid Clock): WH>G-16 | 10 | RS 09:00 | RS 2020/04/15 | 2020-04-16 21:18:07.450 | 2020\04\18\GC1_G_PAD\5704428.dcm
+  removed (invalid Clock): WH>G-15 | 3 | RS12:00 | 2020/04/15 | 2020-04-16 21:18:18.453 | 2020\04\18\GC1_G_PAD\5704441.dcm
+  removed (invalid Clock): Plate check | Plate check | 1210 | 2020/05/10 | 2020-05-12 09:23:56.447 | 2020\05\10\Plate_check\5738453.dcm
+  removed (invalid Clock): Plate check | Plate check | 1215 | 2020/05/10 | 2020-05-12 09:23:56.447 | 2020\05\10\Plate_check\5738454.dcm
+  removed (invalid Clock): Plate check | Plate check | 1218 | 2020/05/10 | 2020-05-12 09:23:56.447 | 2020\05\10\Plate_check\5738455.dcm
+  removed (invalid Clock): FIELD>M-29/30 | 64.19U | 03:0 | 2009/08/03 | 2020-06-09 15:19:19.470 | 2020\06\09\GC2_M_PAD\5794704.dcm
+  removed (invalid Clock): 19>GC2-11511-A4.3 | 200 | WRONG ITEM 03:00 | Wrong item 2020/06/24 | 2020-06-25 08:03:43.227 | 2020\06\25\GC2_GC2\5801645.dcm
+  removed (invalid Clock): 329PR>D-36 | 0011KL3.0.4D-TOL | 03:00/06:00 | 2007/09/01 | 2020-07-18 13:11:46.197 | 2020\07\19\GC1_GC1\6221182.dcm
+  removed (invalid Clock): 329PR>D-36 | 0011KL3.0.4D-TOL | 03:00/06:00 | 2007/09/01 | 2020-07-18 13:11:46.197 | 2020\07\19\GC1_GC1\6221183.dcm
+  removed (invalid Clock): 474PR>3857H | 3A.9D-NPL | RS 09:00 | RS 2020/09/15 | 2020-09-16 11:30:28.317 | 2020\09\16\GC3_GC3\5941710.dcm
+  removed (invalid Clock): 474PR>3857H | 2.1D-NPL | RS 09:00 | RS 2020/09/15 | 2020-09-16 11:30:35.207 | 2020\09\16\GC3_GC3\5941714.dcm
+  removed (invalid Clock): 4906>D-14-474 | 858 | 09.00 | 2015/12/08 | 2020-09-23 10:53:06.910 | 2020\09\23\FS3_FS3\5953007.dcm
+  removed (invalid Clock): 4926>42-2043AZ | 511 | RS 09:00 | RS 2020/09/27 | 2020-09-28 08:24:49.607 | 2020\09\30\LPC_LPC\5959309.dcm
+  removed (invalid Clock): YRD PPNG>07C/15C | FS3HSM-78,006`00" | RS 09:00 | RS 2020/09/27 | 2020-09-28 14:01:01.930 | 2020\09\30\FS3_FS3\5959592.dcm
+  removed (invalid Clock): FIELD>03D | FID 1904 INFO | FID 1904 | 2020/10/6 | 2020-10-07 12:11:37.597 | 2020\10\07\FS2_DS03\5969711.dcm
+  removed (invalid Clock): 4922>PO-2102-KF4 | 165 | RS 03:00 | RS2020/09/07 | 2020-10-24 14:38:41.300 | 2020\10\23\LPC_DSL2\5999968.dcm
+21379 rows need review:
+  row 2: no lookup match (MISC) | FIELD>M-03/38MI | 03:00 | 2019/12/30
+  row 3: no lookup match (MISC) | FIELD>M-03/38MI | 06:00 | 2019/12/30
+  row 4: no lookup match (MISC) | FIELD>M-03/38MI | 04:30 | 2019/12/30
+  row 5: no lookup match (MISC) | FIELD>M-03/38MI | 01:30 | 2019/12/30
+  row 6: no lookup match (MISC) | FIELD>M-03/38MI | 07:30 | 2020/01/01
+  row 7: no lookup match (MISC) | FIELD>16-29 | 06:00 | 2020/01/01
+  row 8: no lookup match (MISC) | FIELD>16-29 | 09:00 | 2020/01/01
+  row 9: no lookup match (MISC) | FIELD>16-29 | 03:00 | 2020/01/24
+  row 10: no lookup match (MISC) | FIELD>16-29 | 06:00 | 2020/03/05
+  row 11: no lookup match (MISC) | FIELD>16-29 | 03:00 | 2012/09/20
+  row 12: no lookup match (MISC) | 4906>BM-16-10405 | 12:00 | 2020/01/01
+  row 13: no lookup match (MISC) | 4906>BM-16-10405 | 02:00 | 2020/01/01
+  row 14: no lookup match (MISC) | 4906>BM-16-10405 | 04:00 | 2020/01/01
+  row 15: no lookup match (MISC) | 4906>BM-16-10405 | 06:00 | 2020/01/01
+  row 16: no lookup match (MISC) | 4906>BM-16-10405 | 08:00 | 2020/01/01
+  row 17: no lookup match (MISC) | 4906>BM-16-10405 | 10:00 | 2020/01/01
+  row 18: no lookup match (MISC) | FIELD>11-34 | 06:00 | 2010/07/01
+  row 19: no lookup match (MISC) | FIELD>11-34 | 06:00 | 2016/11/09
+  row 20: no lookup match (MISC) | FIELD>11-34 | 06:00 | 2020/01/01
+  row 21: no lookup match (MISC) | FIELD>11-33 | 03:00 | 2012/09/09
+  row 22: no lookup match (MISC) | FIELD>11-33 | 03:00 | 2020/01/01
+  row 23: no lookup match (MISC) | 4911>04MD | 03:00 | 2006/02/10
+  row 24: no lookup match (MISC) | 4911>04MD | 03:00 | 2009/03/04
+  row 25: no lookup match (MISC) | 4911>04MD | 03:00 | 2020/01/02
+  row 26: no lookup match (MISC) | 4911>FYB-27-19104 | 09:00 | 2020/01/02
+  row 27: no lookup match (MISC) | WH>11-40 | 09:00 | 2020/01/02
+  row 28: no lookup match (MISC) | WH>11-29 | 06:00 | 2020/01/02
+  row 29: no lookup match (MISC) | 4971>FQ-27-6021 | 03:00 | 2020/01/02
+  row 30: no lookup match (MISC) | 4971>FQ-27-6021 | 03:00 | 2008/06/06
+  row 31: no lookup match (MISC) | 4971>FQ-27-6021 | 12:00 | 2020/01/02
+  row 32: no lookup match (MISC) | 4971>FQ-27-6021 | 12:00 | 2005/03/28
+  row 33: no lookup match (MISC) | 4971>FQ-27-6021 | 12:00 | 2011/06/12
+  row 34: no lookup match (MISC) | 4971>17TH | 12:00 | 2003/03/13
+  row 35: no lookup match (MISC) | 4971>17TH | 12:00 | NULL
+  row 36: no lookup match (MISC) | 4971>17TH | 12:00 | 2009/02/10
+  row 37: no lookup match (MISC) | 4971>17TH | 12:00 | 2020/01/03
+  row 38: no lookup match (MISC) | 4971>17-01 | 03:00 | 2004/04/17
+  row 39: no lookup match (MISC) | 4971>17-01 | 03:00 | NULL
+  row 40: no lookup match (MISC) | 4971>17-01 | 03:00 | 2009/03/14
+  row 41: no lookup match (MISC) | 4971>17-01 | 03:00 | 2020/01/03
+  row 42: no lookup match (MISC) | 4961>16-01 | 06:00 | 2004/02/26
+  row 43: no lookup match (MISC) | 4961>16-01 | 06:00 | 1997/11/10
+  row 44: no lookup match (MISC) | 4961>16-01 | 06:00 | NULL
+  row 45: no lookup match (MISC) | 4961>16-01 | 06:00 | 2020/01/04
+  row 46: no lookup match (MISC) | 4911>04TH | 06:00 | 2005/05/16
+  row 47: no lookup match (MISC) | 4911>04TH | 06:00 | 2003/05/31
+  row 48: no lookup match (MISC) | 4911>04TH | 06:00 | 2009/10/17
+  row 49: no lookup match (MISC) | 4911>04TH | 06:00 | 2008/08/07
+  row 50: no lookup match (MISC) | 4911>04TH | 06:00 | NULL
+  row 51: no lookup match (MISC) | 4911>04TH | 06:00 | 2020/01/04
+  row 52: no lookup match (MISC) | 4911>04-06 | 06:00 | 2020/01/04
+  row 53: no lookup match (MISC) | 4911A>04-36/46 | 06:00 | 2009/03/08
+  row 54: no lookup match (MISC) | 4911A>04-36/46 | 06:00 | NULL
+  row 55: no lookup match (MISC) | 4911A>04-36/46 | 06:00 | 2020/01/04
+  row 59: no lookup match (MISC) | 4921B>FQA-23-10054 | 12:00 | 2006/05/22
+  row 60: no lookup match (MISC) | 4921B>FQA-23-10054 | 12:00 | 2008/03/07
+  row 61: no lookup match (MISC) | 4921B>FQA-23-10054 | 12:00 | 2012/12/06
+  row 62: no lookup match (MISC) | 4921B>FQA-23-10054 | 12:00 | 2016/05/03
+  row 63: no lookup match (MISC) | 4921B>FQA-23-10054 | 12:00 | 2020/01/05
+  row 64: no lookup match (MISC) | 4911>04-15/44 | 12:00 | 2020/01/05
+  row 65: no lookup match (MISC) | 4911>04-15/44 | 12:00 | NULL
+  row 66: no lookup match (MISC) | 4901>03-01 | 03:00 | 2012/12/14
+  row 67: no lookup match (MISC) | 4901>03-01 | 03:00 | 2016/02/21
+  row 68: no lookup match (MISC) | 4901>03-01 | 03:00 | 2019/02/27
+  row 69: no lookup match (MISC) | 4901>03-01 | 03:00 | 2020/01/05
+  row 70: no lookup match (MISC) | 4901>03-01 | 03:00 | 2004/01/29
+  row 71: no lookup match (MISC) | 4901>03-01 | 03:00 | 2010/05/01
+  row 72: no lookup match (MISC) | 4901>03-01 | 03:00 | 2004/01/29
+  row 73: no lookup match (MISC) | 4901>03-01 | 03:00 | 2008/03/13
+  row 74: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2004/01/25
+  row 75: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2005/04/13
+  row 76: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2007/04/03
+  row 77: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2010/03/23
+  row 78: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2012/12/06
+  row 79: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2016/05/04
+  row 80: no lookup match (MISC) | 4925>AX-24-19102 | 03:00 | 2020/01/05
+  row 81: no lookup match (MISC) | 4961>16-17 | 03:00 | 2003/03/07
+  row 82: no lookup match (MISC) | 4961>16-17 | 03:00 | 1998/11/11
+  row 83: no lookup match (MISC) | 4961>16-17 | 03:00 | 2008/04/15
+  row 84: no lookup match (MISC) | 4961>16-17 | 03:00 | 2012/12/11
+  row 85: no lookup match (MISC) | 4961>16-17 | 03:00 | 2016/05/24
+  row 86: no lookup match (MISC) | 4961>16-17 | 03:00 | 2020/01/05
+  row 87: no lookup match (MISC) | 4961>16-17 | 06:00 | 2003/03/06
+  row 88: no lookup match (MISC) | 4961>16-17 | 06:00 | 1998/11/10
+  row 89: no lookup match (MISC) | 4961>16-17 | 06:00 | 2020/01/05
+  row 90: no lookup match (MISC) | 4961>16-17 | 12:00 | 2020/01/05
+  row 91: no lookup match (MISC) | 4961>16-17 | 06:00 | 2001/12/09
+  row 92: no lookup match (MISC) | 4961>16-17 | 06:00 | 2007/03/31
+  row 93: no lookup match (MISC) | 4961>16-17 | 06:00 | 2012/02/28
+  row 94: no lookup match (MISC) | 4961>16-17 | 06:00 | 2016/05/01
+  row 95: no lookup match (MISC) | 4961>16-17 | 12:00 | 2016/05/01
+  row 96: no lookup match (MISC) | 4915>FYB-27-19104 | 06:00 | 2003/03/19
+  row 97: no lookup match (MISC) | 4915>FYB-27-19104 | 06:00 | 1992/12/17
+  row 98: no lookup match (MISC) | 4915>FYB-27-19104 | 06:00 | NULL
+  row 99: no lookup match (MISC) | 4915>FYB-27-19104 | 06:00 | 2020/01/05
+  row 100: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2013/06/13
+  row 101: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2013/09/08
+  row 102: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/01/01
+  row 103: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/01/01
+  row 104: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/01/01
+  row 105: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/01/01
+  row 106: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/01/04
+  row 107: no lookup match (MISC) | 4971>RB-27-28711 | 09:00 | 2014/02/06
+  row 108: no lookup match (MISC) | 4971>RB-27-28711 | 09:00 | 2014/02/07
+  row 109: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/03/19
+  row 110: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/03/21
+  row 111: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/06/02
+  row 112: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2014/12/07
+  row 113: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2015/06/11
+  row 114: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2015/12/07
+  row 115: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2012/12/09
+  row 116: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2012/12/29
+  row 117: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2016/05/27
+  row 118: no lookup match (MISC) | 4971>RB-27-28711 | 09:00 | 2020/01/04
+  row 119: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | NULL
+  row 120: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | NULL
+  row 121: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2006/05/21
+  row 122: no lookup match (MISC) | 4971>RB-27-28711 | 06:00 | 2007/04/11
+  row 123: no lookup match (MISC) | 4971>RB-27-28711 | 09:00 | 2020/01/03
+  row 124: no lookup match (MISC) | 19>60125-D1.3 | 12:00 | 2020/01/06
+  row 125: no lookup match (MISC) | 19>60125-D1.3 | 12:00 | 2020/01/07
+  row 126: no lookup match (MISC) | 19>60125-D1.3 | 12:00 | 2020/01/09
+  row 127: no lookup match (MISC) | 19>60125-D1.3 | 12:00 | 2020/01/10
+  row 128: no lookup match (MISC) | 19>60125-D1.3 | 12:00 | 2020/01/11
+  row 129: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2020/01/06
+  row 130: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2010/06/28
+  row 131: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2012/05/01
+  row 132: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2012/11/01
+  row 133: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2015/02/19
+  row 134: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2016/05/29
+  row 135: no lookup match (MISC) | 4951>12-37AL | 09:00 | 2011/05/19
+  row 136: no lookup match (MISC) | 4961A>16-25 | 06:00 | 2006/02/28
+  row 137: no lookup match (MISC) | 4961A>16-25 | 06:00 | 2012/12/15
+  row 138: no lookup match (MISC) | 4961A>16-25 | 06:00 | 2020/01/06
+  row 139: no lookup match (MISC) | 4961A>16-25 | 06:00 | 2020/01/06
+  row 140: no lookup match (MISC) | 4961A>16-25 | 06:00 | 2009/03/17
+  row 141: no lookup match (MISC) | 4961A>16-28 | 12:00 | 2020/01/06
+  row 142: no lookup match (MISC) | 4961A>16-28 | 12:00 | 2006/02/28
+  row 143: no lookup match (MISC) | 4961A>16-28 | 12:00 | 2008/04/10
+  row 144: no lookup match (MISC) | 4961A>16-28 | 12:00 | 2012/12/15
+  row 145: no lookup match (MISC) | 4961A>16-28 | 12:00 | 2016/04/16
+  row 146: no lookup match (MISC) | 4961A>16-28 | 03:00 | 2012/12/15
+  row 147: no lookup match (MISC) | 4961A>16-28 | 03:00 | 2020/01/06
+  row 148: no lookup match (MISC) | 4961A>16-28 | 09:00 | 2020/01/06
+  row 149: no lookup match (MISC) | 4961A>16-28 | 09:00 | 2010/03/22
+  row 154: no lookup match (MISC) | 4911>04-06 | 03:00 | 2008/03/27
+  row 155: no lookup match (MISC) | 4911>04-06 | 03:00 | 2020/01/06
+  row 156: no lookup match (MISC) | 4911>FYB-27-19104 | 03:00 | 2008/03/19
+  row 157: no lookup match (MISC) | 4911>FYB-27-19104 | 03:00 | 2020/01/06
+  row 158: no lookup match (MISC) | 4911>04TH | 12:00 | 2008/03/26
+  row 159: no lookup match (MISC) | 4911>04TH | 12:00 | 2020/01/06
+  row 160: no lookup match (MISC) | 4941>11-32/31 | 06:00 | 2016/07/12
+  row 161: no lookup match (MISC) | 4941>11-32/31 | 06:00 | 2004/02/05
+  row 162: no lookup match (MISC) | 4941>11-32/31 | 06:00 | NULL
+  row 163: no lookup match (MISC) | 4941>11-32/31 | 06:00 | 2008/02/24
+  row 164: no lookup match (MISC) | 4941>11-32/31 | 06:00 | 2020/01/06
+  row 165: no lookup match (MISC) | 4941>11-32/31 | 06:00 | 2012/12/07
+  row 166: no lookup match (MISC) | 4941>11-22/16 | 09:00 | 2004/02/06
+  row 167: no lookup match (MISC) | 4941>11-22/16 | 09:00 | 1997/08/15
+  row 168: no lookup match (MISC) | 4941>11-22/16 | 09:00 | 2008/03/02
+  row 169: no lookup match (MISC) | 4941>11-22/16 | 09:00 | 2012/12/07
+  row 170: no lookup match (MISC) | 4941>11-22/16 | 09:00 | 2016/07/12
+  row 171: no lookup match (MISC) | 4941>11-22/16 | 09:00 | 2020/01/06
+  row 172: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2003/03/06
+  row 173: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2001/11/04
+  row 174: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2000/12/04
+  row 175: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2008/02/24
+  row 176: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2012/12/07
+  row 177: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2016/07/11
+  row 178: no lookup match (MISC) | 4941>11-32/31 | 09:00 | 2020/01/06
+  row 179: no lookup match (MISC) | 4921>09-52 | 12:00 | 2003/04/11
+  row 180: no lookup match (MISC) | 4921>09-52 | 12:00 | NULL
+  row 181: no lookup match (MISC) | 4921>09-52 | 12:00 | 2020/01/07
+  row 182: no lookup match (MISC) | 4961>16-02 | 03:00 | 2004/02/26
+  row 183: no lookup match (MISC) | 4961>16-02 | 03:00 | 1997/11/10
+  row 184: no lookup match (MISC) | 4961>16-02 | 03:00 | 2009/02/27
+  row 185: no lookup match (MISC) | 4961>16-02 | 03:00 | 2020/01/07
+  row 186: no lookup match (MISC) | 4961>16-13 | 03:00 | 2005/04/12
+  row 187: no lookup match (MISC) | 4961>16-13 | 03:00 | 2003/03/20
+  row 188: no lookup match (MISC) | 4961>16-13 | 03:00 | 1997/03/15
+  row 189: no lookup match (MISC) | 4961>16-13 | 03:00 | 2002/05/21
+  row 190: no lookup match (MISC) | 4961>16-13 | 03:00 | 2008/05/15
+  row 191: no lookup match (MISC) | 4961>16-13 | 03:00 | 2010/03/22
+  row 192: no lookup match (MISC) | 4961>16-13 | 09:00 | 2012/12/10
+  row 193: no lookup match (MISC) | 4961>16-13 | 03:00 | 2012/12/11
+  row 194: no lookup match (MISC) | 4961>16-13 | 03:00 | 2016/04/21
+  row 195: no lookup match (MISC) | 4961>16-13 | 09:00 | 2016/04/21
+  row 196: no lookup match (MISC) | 4961>16-13 | 03:00 | 2020/01/07
+  row 197: no lookup match (MISC) | 4961>16-13 | 09:00 | 2020/01/07
+  row 198: no lookup match (MISC) | 4961>16DCLH | 03:00 | 2003/03/03
+  row 199: no lookup match (MISC) | 4961>16DCLH | 03:00 | 2005/04/07
+  row 200: no lookup match (MISC) | 4961>16DCLH | 03:00 | 2008/05/01
+  row 201: no lookup match (MISC) | 4961>16DCLH | 03:00 | 2012/12/11
+  row 202: no lookup match (MISC) | 4961>16DCLH | 03:00 | 2016/05/21
+  row 203: no lookup match (MISC) | 4961>16DCLH | 03:00 | 2020/01/07
+  row 204: no lookup match (MISC) | 4961>16DCLH | 06:00 | 1998/12/31
+  row 205: no lookup match (MISC) | 4961>16DCLH | 06:00 | 2004/02/28
+  row 206: no lookup match (MISC) | 4961>16DCLH | 06:00 | 2008/04/15
+  row 207: no lookup match (MISC) | 4961>16DCLH | 06:00 | 2020/01/07
+  row 208: no lookup match (MISC) | 4961>16DCLH | 09:00 | 2012/12/11
