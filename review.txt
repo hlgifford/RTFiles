@@ -1,0 +1,202 @@
+Wrote 2021 DATA.xlsx (12846 rows)
+3378 rows need review:
+  row 2: no lookup match | 301>2410KE | 6:00 | 2021-08-09
+  row 3: no lookup match | 301>2410KE | 6:00 | 2021-08-11
+  row 4: no lookup match | 301>2410KE | 6:00 | 2021-08-11
+  row 5: no lookup match | 54>177KE | 9:00 | 2011-06-10
+  row 6: no lookup match | 54>177KE | 9:00 | 2018-04-14
+  row 7: no lookup match | 54>177KE | 9:00 | 2021-08-13
+  row 35: bad date | FIELD>02C | 6:00 | NULL
+  row 37: bad date | FIELD>02C | 6:00 | NULL
+  row 38: bad date | FIELD>02C | 6:00 | NULL
+  row 180: bad date | FIELD>E-47 | 9:00 | NULL
+  row 259: bad date | FIELD>12C | 6:00 | NULL
+  row 280: bad date | FIELD>12C | 6:00 | NULL
+  row 330: bad date | FIELD>12B | 6:00 | NULL
+  row 367: bad date | FIELD>12C | 6:00 | NULL
+  row 368: bad date | FIELD>12C | 6:00 | NULL
+  row 370: bad date | FIELD>12C | 6:00 | NULL
+  row 403: bad date | FIELD>18D | 6:00 | NULL
+  row 406: no lookup match | 54>177KE | 3:00 | 2021-08-13
+  row 432: bad date | FIELD>01C | 6:00 | NULL
+  row 447: bad date | FIELD>01C | 6:00 | NULL
+  row 463: bad date | FIELD>G-74 | 6:00 | NULL
+  row 481: bad date | FIELD>G-74 | 6:00 | NULL
+  row 500: bad date | FIELD>01B | 6:00 | NULL
+  row 518: no lookup match | ZZZZ | 12:00 | 2016-02-03
+  row 519: no lookup match | ZZZZ | 3:00 | 2016-02-03
+  row 520: no lookup match | ZZZZ | 9:00 | 2016-02-03
+  row 521: no lookup match | ZZZZ | 6:00 | 2016-02-03
+  row 522: no lookup match | ZZZZ | 12:00 | 2005-04-21
+  row 523: no lookup match | ZZZZ | 12:00 | 2005-09-09
+  row 524: no lookup match | ZZZZ | 6:00 | 2020-07-27
+  row 525: no lookup match | ZZZZ | 6:00 | 2021-06-27
+  row 526: no lookup match | ZZZZ | 12:00 | 2018-08-13
+  row 527: no lookup match | ZZZZ | 6:00 | 2017-08-23
+  row 528: no lookup match | ZZZZ | 9:00 | 2017-08-23
+  row 529: no lookup match | ZZZZ | 12:00 | 2017-08-23
+  row 530: no lookup match | ZZZZ | 3:00 | 2018-08-13
+  row 531: no lookup match | ZZZZ | 6:00 | 2018-08-13
+  row 532: no lookup match | ZZZZ | 9:00 | 2018-08-13
+  row 533: no lookup match | ZZZZ | 6:00 | 2009-09-03
+  row 534: no lookup match | ZZZZ | 3:00 | 2016-08-12
+  row 535: no lookup match | ZZZZ | 6:00 | 2016-08-12
+  row 536: no lookup match | ZZZZ | 9:00 | 2016-08-12
+  row 537: no lookup match | ZZZZ | 12:00 | 2016-08-12
+  row 538: no lookup match | ZZZZ | 3:00 | 2017-08-23
+  row 539: no lookup match | ZZZZ | 3:00 | 2009-09-03
+  row 540: no lookup match | ZZZZ | 3:00 | 2008-09-04
+  row 541: no lookup match | ZZZZ | 3:00 | 2010-08-25
+  row 542: no lookup match | ZZZZ | 6:00 | 2010-03-18
+  row 543: no lookup match | ZZZZ | 6:00 | 2009-04-02
+  row 544: no lookup match, bad date | ZZZZ | 6:00 | NULL
+  row 545: no lookup match | ZZZZ | 6:00 | 2007-09-08
+  row 546: no lookup match | ZZZZ | 6:00 | 2006-10-31
+  row 547: no lookup match | ZZZZ | 6:00 | 2007-04-10
+  row 548: no lookup match | ZZZZ | 3:00 | 2010-03-18
+  row 549: no lookup match | ZZZZ | 3:00 | 2009-04-02
+  row 550: no lookup match, bad date | ZZZZ | 3:00 | NULL
+  row 551: no lookup match | ZZZZ | 6:00 | 2005-09-09
+  row 552: no lookup match | ZZZZ | 3:00 | 2008-03-25
+  row 553: no lookup match | ZZZZ | 3:00 | 2007-09-08
+  row 554: no lookup match | ZZZZ | 3:00 | 2006-10-31
+  row 555: no lookup match | ZZZZ | 3:00 | 2007-04-10
+  row 556: no lookup match | ZZZZ | 6:00 | 2008-03-25
+  row 557: no lookup match | ZZZZ | 6:00 | 2010-08-25
+  row 558: no lookup match | ZZZZ | 3:00 | 2011-02-07
+  row 559: no lookup match | ZZZZ | 6:00 | 2011-02-07
+  row 560: no lookup match | ZZZZ | 3:00 | 2002-09-21
+  row 561: no lookup match | ZZZZ | 6:00 | 2005-04-21
+  row 562: no lookup match | ZZZZ | 6:00 | 2004-09-04
+  row 563: no lookup match | ZZZZ | 6:00 | 2012-03-31
+  row 564: no lookup match | ZZZZ | 9:00 | 2012-03-31
+  row 565: no lookup match | ZZZZ | 12:00 | 2012-03-31
+  row 566: no lookup match | ZZZZ | 3:00 | 2005-04-21
+  row 567: no lookup match | ZZZZ | 3:00 | 2005-09-09
+  row 568: no lookup match | ZZZZ | 6:00 | 2008-09-04
+  row 569: no lookup match | ZZZZ | 9:00 | 2015-02-17
+  row 570: no lookup match | ZZZZ | 12:00 | 2015-02-17
+  row 571: no lookup match | ZZZZ | 3:00 | 2015-08-17
+  row 572: no lookup match | ZZZZ | 6:00 | 2015-08-17
+  row 573: no lookup match | ZZZZ | 9:00 | 2015-08-17
+  row 574: no lookup match | ZZZZ | 12:00 | 2015-08-17
+  row 575: no lookup match | ZZZZ | 12:00 | 2014-08-14
+  row 576: no lookup match | ZZZZ | 3:00 | 2014-08-14
+  row 577: no lookup match | ZZZZ | 6:00 | 2014-08-14
+  row 578: no lookup match | ZZZZ | 9:00 | 2014-08-14
+  row 579: no lookup match | ZZZZ | 3:00 | 2015-02-17
+  row 580: no lookup match | ZZZZ | 6:00 | 2015-02-17
+  row 581: no lookup match | ZZZZ | 3:00 | 2013-08-11
+  row 582: no lookup match | ZZZZ | 6:00 | 2013-08-11
+  row 583: no lookup match | ZZZZ | 3:00 | 2014-05-12
+  row 584: no lookup match | ZZZZ | 6:00 | 2014-05-12
+  row 585: no lookup match | ZZZZ | 9:00 | 2014-05-12
+  row 586: no lookup match | ZZZZ | 12:00 | 2014-05-12
+  row 587: no lookup match | ZZZZ | 9:00 | 2012-08-12
+  row 588: no lookup match | ZZZZ | 12:00 | 2012-08-12
+  row 589: no lookup match | ZZZZ | 3:00 | 2012-08-12
+  row 590: no lookup match | ZZZZ | 6:00 | 2012-08-12
+  row 591: no lookup match | ZZZZ | 9:00 | 2013-08-11
+  row 592: no lookup match | ZZZZ | 12:00 | 2013-08-11
+  row 593: no lookup match | ZZZZ | 6:00 | 2011-08-02
+  row 594: no lookup match | ZZZZ | 9:00 | 2011-08-02
+  row 595: no lookup match | ZZZZ | 12:00 | 2011-08-02
+  row 596: no lookup match | ZZZZ | 3:00 | 2011-08-02
+  row 597: no lookup match | ZZZZ | 6:00 | 1997-04-25
+  row 598: no lookup match | ZZZZ | 3:00 | 2012-03-31
+  row 599: no lookup match | ZZZZ | 9:00 | 2009-04-02
+  row 600: no lookup match | ZZZZ | 9:00 | 2009-09-03
+  row 601: no lookup match | ZZZZ | 9:00 | 2008-09-04
+  row 602: no lookup match | ZZZZ | 9:00 | 2010-08-25
+  row 603: no lookup match | ZZZZ | 12:00 | 2011-02-07
+  row 604: no lookup match | ZZZZ | 9:00 | 2011-02-07
+  row 605: no lookup match | ZZZZ | 12:00 | 2010-03-18
+  row 606: no lookup match | ZZZZ | 12:00 | 2009-04-02
+  row 607: no lookup match | ZZZZ | 12:00 | 2010-08-03
+  row 608: no lookup match | ZZZZ | 12:00 | 2009-09-03
+  row 609: no lookup match | ZZZZ | 12:00 | 2008-09-04
+  row 610: no lookup match | ZZZZ | 9:00 | 2010-03-18
+  row 611: no lookup match | ZZZZ | 12:00 | 2007-04-10
+  row 612: no lookup match | ZZZZ | 12:00 | 2006-10-31
+  row 613: no lookup match | ZZZZ | 9:00 | 2008-03-25
+  row 614: no lookup match | ZZZZ | 9:00 | 2007-09-08
+  row 615: no lookup match | ZZZZ | 9:00 | 2006-10-31
+  row 616: no lookup match | ZZZZ | 9:00 | 2007-04-10
+  row 617: no lookup match | ZZZZ | 12:00 | 2002-09-21
+  row 618: no lookup match | ZZZZ | 9:00 | 2005-04-21
+  row 619: no lookup match | ZZZZ | 9:00 | 2004-09-04
+  row 620: no lookup match | ZZZZ | 9:00 | 2005-09-09
+  row 621: no lookup match | ZZZZ | 12:00 | 2008-03-25
+  row 622: no lookup match | ZZZZ | 12:00 | 2007-09-08
+  row 623: bad date | FIELD>D-86 | 6:00 | NULL
+  row 648: bad date | FIELD>K-36 | 6:00 | NULL
+  row 649: bad date | FIELD>K-36 | 6:00 | NULL
+  row 678: bad date | FIELD>LS02 TIE IN | 12:00 | NULL
+  row 679: bad date | FIELD>LS02 TIE IN | 12:00 | NULL
+  row 699: bad date | FIELD>LS02 TIE IN | 9:00 | NULL
+  row 701: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 702: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 704: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 705: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 707: bad date | FIELD>LS02 TIE IN | 4:30 | NULL
+  row 709: bad date | FIELD>LS02 TIE IN | 7:30 | NULL
+  row 714: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 715: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 716: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 724: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 729: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 730: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 731: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 733: bad date | FIELD>LS02 TIE IN | 6:00 | NULL
+  row 735: bad date | FIELD>F-47 | 6:00 | NULL
+  row 748: bad date | FIELD>F-47 | 6:00 | NULL
+  row 773: bad time | FIELD>01C | 06:00 / RESHOT | 2019-07-10
+  row 785: bad date | FIELD>01C | 6:00 | NULL
+  row 798: bad date | FIELD>C-88 | 6:00 | NULL
+  row 799: bad date | FIELD>C-88 | 6:00 | NULL
+  row 812: bad date | FIELD>J-48 | 6:00 | NULL
+  row 869: no lookup match | 4946>FS3-BKP6-377 | 12:00 | 2021-12-17
+  row 870: no lookup match | 510>RB-01-D | 9:00 | 2008-01-11
+  row 871: no lookup match | 510>RB-01-D | 9:00 | 2017-03-31
+  row 872: no lookup match | 510>RB-01-D | 4:30 | 2021-05-26
+  row 873: no lookup match | 510>RB-01-D | 1:30 | 2021-05-26
+  row 874: no lookup match | 510>RB-01-D | 10:30 | 2021-05-26
+  row 875: no lookup match | 510>RB-01-D | 7:30 | 2021-05-26
+  row 876: no lookup match | 510>RB-01-D | 7:30 | 2021-05-26
+  row 903: bad date | FIELD>J-42 | 6:00 | NULL
+  row 909: bad date | FIELD>J-42 | 6:00 | NULL
+  row 910: bad date | FIELD>J-42 | 6:00 | NULL
+  row 911: bad date | FIELD>J-42 | 6:00 | NULL
+  row 1026: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 1027: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 1059: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 1068: bad date | FIELD>LS04/05 | 6:00 | NULL
+  row 1083: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1089: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1103: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1124: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1155: bad date | FIELD>PTMCLS0102 | 6:00 | NULL
+  row 1233: bad date | FIELD>J-46 | 6:00 | NULL
+  row 1242: bad date | FIELD>J-46 | 6:00 | NULL
+  row 1326: no lookup match | 301>2918-F2.4 | 9:00 | 2018-02-03
+  row 1327: no lookup match | 301>2918-F2.4 | 9:00 | 2021-07-14
+  row 1328: no lookup match | 301>2918-F2.4 | 3:00 | 2018-02-03
+  row 1329: no lookup match | 301>2918-F2.4 | 3:00 | 2021-07-14
+  row 1330: no lookup match | 301>2916K4 | 3:00 | 2018-02-05
+  row 1331: no lookup match | 301>2916K4 | 3:00 | 2018-10-30
+  row 1332: no lookup match | 301>2916K4 | 3:00 | 2021-07-20
+  row 1333: no lookup match, bad date | 301>2916K4 | 9:00 | NULL
+  row 1334: no lookup match | 301>2916K4 | 9:00 | 2007-06-25
+  row 1335: no lookup match | 301>2916K4 | 9:00 | 2012-04-20
+  row 1336: no lookup match | 301>2916K4 | 9:00 | 2017-05-22
+  row 1337: no lookup match | 301>2916K4 | 9:00 | 2018-02-05
+  row 1338: no lookup match | 301>2916K4 | 9:00 | 2020-05-18
+  row 1339: no lookup match | 301>2916K4 | 3:00 | 2021-07-16
+  row 1340: no lookup match | 301>2916K4 | 3:00 | 2018-02-05
+  row 1341: no lookup match | 301>2916K4 | 3:00 | 2018-10-30
+  row 1342: no lookup match | 301>2916K4 | 3:00 | 2021-07-16
+  row 1343: no lookup match | 513>10901K | 6:00 | 2012-01-20
+  row 1344: no lookup match | 513>10901K | 6:00 | 2017-05-15
+  row 1345: no lookup match | 513>10901K | 6:00 | 2018-03-04
+  row 1346: no lookup match | 513>10901K | 6:00 | 2021-07-12
+  row 1359: bad date | FIELD>12C | 6:00 | NULL

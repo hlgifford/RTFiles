@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Convert the inspection CSV to Excel and add the derived columns.
+
+Usage:
+  python transpose.py "2021 DATA.csv" "Area of Responsibility.csv" [--key-col MIMIR_EQUIP_ID]
+
+Output: "2021 DATA.xlsx" (same base name as the CSV), plus a list of rows
+that need review printed to the console.
+"""
+import argparse
+import csv
+import re
+import sys
+from pathlib import Path
+
+import zipfile
+from xml.sax.saxutils import escape
+
+try:
+    from openpyxl import load_workbook
+except ImportError:  # openpyxl not installed; only .csv lookups work then
+    load_workbook = None
+
+
+def col_letter(i):
+    s = ""
+    i += 1
+    while i:
+        i, r = divmod(i - 1, 26)
+        s = chr(65 + r) + s
+    return s
+
+
+def write_xlsx(path, rows):
+    """Minimal .xlsx writer (all cells stored as text) using only the stdlib."""
+    out = []
+    for r, row in enumerate(rows, start=1):
+        cells = "".join(
+            f'<c r="{col_letter(c)}{r}" t="inlineStr"><is><t xml:space="preserve">'
+            f"{escape(str(v))}</t></is></c>" for c, v in enumerate(row))
+        out.append(f'<row r="{r}">{cells}</row>')
+    sheet = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+             '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+             f'<sheetData>{"".join(out)}</sheetData></worksheet>')
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("[Content_Types].xml",
+            '<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+            '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+            '<Default Extension="xml" ContentType="application/xml"/>'
+            '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'
+            '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>')
+        z.writestr("_rels/.rels",
+            '<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>')
+        z.writestr("xl/workbook.xml",
+            '<?xml version="1.0" encoding="UTF-8"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
+            'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Sheet1" sheetId="1" r:id="rId1"/></sheets></workbook>')
+        z.writestr("xl/_rels/workbook.xml.rels",
+            '<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>')
+        z.writestr("xl/worksheets/sheet1.xml", sheet)
+
+HEADERS = ["Area", "InspectID", "Clock", "Date", "Path"]
+NEW_COLS = ["EquipID", "ResponseArea", "InspectionID", "CreateDate", "View", "Filename"]
+LOOKUP_VALUE_COL = "AREA_OF_RESPONSIBILITY_CL"
+
+
+def load_lookup(path, key_col):
+    if str(path).lower().endswith(".csv"):
+        f = open(path, newline="", encoding="utf-8-sig")
+        rows = iter(csv.reader(f))
+    else:
+        if load_workbook is None:
+            sys.exit('openpyxl needed for .xlsx lookup; use a .csv')
+        ws = load_workbook(path, read_only=True, data_only=True).active
+        rows = ws.iter_rows(values_only=True)
+    header = [str(h).strip() if h is not None else "" for h in next(rows)]
+    if LOOKUP_VALUE_COL not in header:
+        sys.exit(f"{LOOKUP_VALUE_COL} not found in lookup headers: {header}")
+    vi = header.index(LOOKUP_VALUE_COL)
+    if key_col:
+        if key_col not in header:
+            sys.exit(f"--key-col {key_col} not in lookup headers: {header}")
+        ki = header.index(key_col)
+    else:
+        ki = 0  # default: first column
+    out = {}
+    for r in rows:
+        if r[ki] is not None:
+            out.setdefault(str(r[ki]).strip().upper(), r[vi])
+    return out
+
+
+def equip_id(area):
+    return area.split(">", 1)[1].strip() if ">" in area else area.strip()
+
+
+def clean_inspect(s):
+    return s.replace("`", ".").replace("'", ".").replace('"', "")
+
+
+def create_date(s):
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", s.strip())
+    return "".join(m.groups()) if m else ""
+
+
+def view(s):
+    m = re.fullmatch(r"(\d{1,2})[:;](\d{2})", s.strip())
+    return f"{int(m.group(1)):02d}{m.group(2)}" if m else ""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("csv_file")
+    ap.add_argument("lookup_xlsx")
+    ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
+    a = ap.parse_args()
+
+    lookup = load_lookup(a.lookup_xlsx, a.key_col)
+    all_rows = [HEADERS + NEW_COLS]
+    review = []
+
+    with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
+        for n, row in enumerate(csv.reader(f), start=2):
+            row = (row + [""] * 5)[:5]
+            area, insp, clock, date, path = row
+            eid = equip_id(area)
+            resp = lookup.get(eid.upper(), "")
+            iid = clean_inspect(insp)
+            cd, vw = create_date(date), view(clock)
+            fn = "_".join([eid, iid, cd, vw])
+            all_rows.append(row + [eid, resp, iid, cd, vw, fn])
+            problems = [k for k, v in (("no EquipID", eid), ("no lookup match", resp),
+                                       ("bad date", cd), ("bad time", vw)) if not v]
+            if problems:
+                review.append((n, ", ".join(problems), area, clock, date))
+
+    out = Path(a.csv_file).with_suffix(".xlsx")
+    write_xlsx(out, all_rows)
+    print(f"Wrote {out} ({len(all_rows) - 1} rows)")
+    print(f"{len(review)} rows need review:")
+    for r in review[:200]:
+        print("  row %d: %s | %s | %s | %s" % r)
+
+
+if __name__ == "__main__":
+    main()
