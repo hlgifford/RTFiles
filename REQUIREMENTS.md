@@ -9,6 +9,12 @@ Convert the inspection source CSV into an Excel workbook with derived columns, i
 | Source data (e.g. `2021 DATA.csv`) | CSV, no header row, 5 columns | One row per inspection image |
 | Area of Responsibility (`Area of Responsibility.csv`) | CSV with header | Columns `MIMIR_EQUIP_ID`, `AREA_OF_RESPONSIBILITY_CL` |
 
+### FIRSTARCHIVEDATE layout (test)
+A source file may have 6 columns: `Area`, `InspectID`, `Clock`, `Date`, `FIRSTARCHIVEDATE`, `Path` (e.g. `2021 FIRSTARCHIVEDATE DATA.csv`). The script detects this automatically. In this layout:
+- The **date part** of `FIRSTARCHIVEDATE` (`2021-08-10 17:29:44.397` → `2021-08-10`) is used in place of `Date` for the year filter and the most-recent-date rules. The time is ignored.
+- `Date` and `FIRSTARCHIVEDATE` are both kept in the output as they appear in the source.
+- CreateDate still comes from `Path`.
+
 ## Output
 - An Excel file with the same base name as the source CSV (e.g. `2021 DATA.xlsx`).
 - A review list (`review.txt`) summarizing excluded rows and rows assigned MISC.

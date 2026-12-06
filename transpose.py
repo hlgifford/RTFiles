@@ -61,6 +61,8 @@ def write_xlsx(path, rows):
         z.writestr("xl/worksheets/sheet1.xml", sheet)
 
 HEADERS = ["Area", "InspectID", "Clock", "Date", "Path"]
+# 6-column layout: FIRSTARCHIVEDATE (date/time stamp) replaces Date for all date rules
+HEADERS_ARCHIVE = ["Area", "InspectID", "Clock", "Date", "FIRSTARCHIVEDATE", "Path"]
 NEW_COLS = ["EquipID", "ResponseArea", "InspectionID", "CreateDate", "View", "Filename"]
 LOOKUP_VALUE_COL = "AREA_OF_RESPONSIBILITY_CL"
 EXCLUDE = "ZZZZ"  # rows containing this text in any column are dropped
@@ -126,7 +128,7 @@ def drop_old_duplicates(rows, col=-1, date_col=3, min_year=2020, key=None):
     from collections import Counter, defaultdict
 
     def valid_date(r):
-        d = r[date_col].strip()
+        d = r[date_col].strip()[:10]  # date part of a date/time stamp
         return d if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) and int(d[:4]) >= min_year else None
 
     key = key or (lambda r: r[col])
@@ -191,7 +193,13 @@ def main():
         a.year = m.group(1)
 
     lookup = load_lookup(a.lookup_xlsx, a.key_col)
-    all_rows = [HEADERS + NEW_COLS]
+    with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
+        first = next(csv.reader(f), [])
+    archive = len(first) >= 6          # Area, InspectID, Clock, Date, FIRSTARCHIVEDATE, Path
+    ncols = 6 if archive else 5
+    rule_col = 4 if archive else 3     # column used for the year filter and latest-date rules
+    headers = HEADERS_ARCHIVE if archive else HEADERS
+    all_rows = [headers + NEW_COLS]
     review = []
 
     with open(a.csv_file, newline="", encoding="utf-8-sig") as f:
@@ -201,14 +209,14 @@ def main():
         dup_paths = 0
         bad_clock = []
         for n, row in enumerate(csv.reader(f), start=1):
-            row = (row + [""] * 5)[:5]
+            row = (row + [""] * ncols)[:ncols]
             if any(EXCLUDE in v.upper() for v in row):
                 excluded += 1
                 continue
-            if a.year and not row[3].strip().startswith(f"{a.year}-"):
+            if a.year and not row[rule_col].strip().startswith(f"{a.year}-"):
                 wrong_year += 1
                 continue
-            area, insp, clock, date, path = row
+            area, insp, clock, date, path = row[0], row[1], row[2], row[3], row[-1]
             eid = equip_id(area)
             resp = lookup.get(eid.upper(), "")
             matched = bool(resp)
@@ -235,10 +243,12 @@ def main():
     if a.date_source == "date":
         # Filename contains the Date, so group records of the same item
         # (EquipID + InspectionID + View) across dates and keep the latest.
+        o = ncols  # derived columns start after the source columns
         all_rows, old_dups = drop_old_duplicates(
-            all_rows, key=lambda r: (r[5].upper(), r[7].upper(), r[9]))
+            all_rows, date_col=rule_col,
+            key=lambda r: (r[o].upper(), r[o + 2].upper(), r[o + 4]))
     else:
-        all_rows, old_dups = drop_old_duplicates(all_rows)
+        all_rows, old_dups = drop_old_duplicates(all_rows, date_col=rule_col)
     if a.date_source == "path":
         # remaining duplicate Filenames (ties on the latest date): keep the first row only
         all_rows, later_dups = drop_later_duplicates(all_rows)
@@ -246,7 +256,7 @@ def main():
         later_dups = []
         number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {wrong_year} rows with Date not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
