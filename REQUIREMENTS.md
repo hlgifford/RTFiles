@@ -100,3 +100,5 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
 5. Rows with a duplicate Path are **excluded**; the first row for each Path is kept.
 6. A Clock range such as `12:00-06:00` uses the **first** clock position.
 7. For duplicate Filenames, only the row(s) with the **most recent Date (2020 or later)** are kept.
+8. If several rows tie on the most recent Date, **all tied rows are kept** and numbered `_1`, `_2`, ….
+9. Duplicate Filename groups with **no** row dated 2020 or later are **removed completely** (127 groups / 576 rows in 2021 DATA).
