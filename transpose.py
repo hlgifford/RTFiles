@@ -197,6 +197,8 @@ def main():
     ap.add_argument("--equip-source", choices=["area", "date", "auto"], default="area",
                     help="EquipID from the Area column (default), from the Date column, or "
                          "auto: Area when Date holds a date/NULL, otherwise Date")
+    ap.add_argument("--number-dups", action="store_true",
+                    help="keep repeated Filenames and number them _1, _2, ... instead of removing them")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
     a = ap.parse_args()
     if a.year is None:
@@ -264,7 +266,14 @@ def main():
                 review.append((len(all_rows), ", ".join(problems), area, clock, date))
 
     out = Path(a.output) if a.output else Path(a.csv_file).with_suffix(".xlsx")
-    if a.date_source == "date":
+    numbered = 0
+    if a.number_dups:
+        # keep every row; repeated Filenames get _1, _2, ... in source order
+        from collections import Counter
+        numbered = sum(n for n in Counter(r[-1] for r in all_rows[1:]).values() if n > 1)
+        old_dups, later_dups = [], []
+        number_duplicates(all_rows)
+    elif a.date_source == "date":
         # Filename contains the Date, so group records of the same item
         # (EquipID + InspectionID + View) across dates and keep the latest.
         o = ncols  # derived columns start after the source columns
@@ -273,14 +282,16 @@ def main():
             key=lambda r: (r[o].upper(), r[o + 2].upper(), r[o + 4]))
     else:
         all_rows, old_dups = drop_old_duplicates(all_rows, date_col=rule_col)
-    if a.date_source == "path":
+    if a.number_dups:
+        pass
+    elif a.date_source == "path":
         # remaining duplicate Filenames (ties on the latest date): keep the first row only
         all_rows, later_dups = drop_later_duplicates(all_rows)
     else:
         later_dups = []
         number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in Area or InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept))")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in Area or InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept), {numbered} rows numbered _1, _2, ...)")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
