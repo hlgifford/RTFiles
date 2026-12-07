@@ -99,6 +99,15 @@ def equip_id(area):
     return area.split(">", 1)[1].replace(">", "").strip() if ">" in area else area.strip()
 
 
+DATE_VALUE = re.compile(r"\d{4}[/-]\d{1,2}[/-]\d{1,2}|\d{1,2}[/-]\d{1,2}[/-](?:\d{4}|\d{2})")
+
+
+def date_has_no_id(date):
+    # True when the Date column holds a date (2016/02/25, 2021/10/2, 1/3/2022), NULL or blank
+    v = date.strip()
+    return not v or v.upper() == "NULL" or bool(DATE_VALUE.fullmatch(v))
+
+
 def clean_inspect(s):
     return s.replace("`", ".").replace("'", ".").replace('"', "")
 
@@ -185,8 +194,9 @@ def main():
     ap.add_argument("--year", default=None,
                     help="keep only rows whose Date is in this year "
                          "(default: the 4-digit year in the CSV file name; '' to disable)")
-    ap.add_argument("--equip-source", choices=["area", "date"], default="area",
-                    help="EquipID from the Area column (default) or from the Date column")
+    ap.add_argument("--equip-source", choices=["area", "date", "auto"], default="area",
+                    help="EquipID from the Area column (default), from the Date column, or "
+                         "auto: Area when Date holds a date/NULL, otherwise Date")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
     a = ap.parse_args()
     if a.year is None:
@@ -224,7 +234,8 @@ def main():
                 wrong_year += 1
                 continue
             area, insp, clock, date, path = row[0], row[1], row[2], row[3], row[-1]
-            eid = equip_id(date if a.equip_source == "date" else area)
+            use_date = a.equip_source == "date" or (a.equip_source == "auto" and not date_has_no_id(date))
+            eid = equip_id(date if use_date else area)
             resp = lookup.get(eid.upper(), "")
             matched = bool(resp)
             resp = resp or "MISC"
