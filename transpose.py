@@ -185,6 +185,8 @@ def main():
     ap.add_argument("--year", default=None,
                     help="keep only rows whose Date is in this year "
                          "(default: the 4-digit year in the CSV file name; '' to disable)")
+    ap.add_argument("--equip-source", choices=["area", "date"], default="area",
+                    help="EquipID from the Area column (default) or from the Date column")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
     a = ap.parse_args()
     if a.year is None:
@@ -222,7 +224,7 @@ def main():
                 wrong_year += 1
                 continue
             area, insp, clock, date, path = row[0], row[1], row[2], row[3], row[-1]
-            eid = equip_id(area)
+            eid = equip_id(date if a.equip_source == "date" else area)
             resp = lookup.get(eid.upper(), "")
             matched = bool(resp)
             resp = resp or "MISC"
