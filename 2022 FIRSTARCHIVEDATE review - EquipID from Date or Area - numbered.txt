@@ -1,4 +1,4 @@
-Wrote 2022 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (25655 rows, 82 rows containing ZZZZ removed, 15 rows with Test in Area or InspectID removed, 724 rows with FIRSTARCHIVEDATE not in 2022 removed, 54 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 0 repeated Filename rows removed (first kept), 11307 rows numbered _1, _2, ...)
+Wrote 2022 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (16398 rows, 82 rows containing ZZZZ removed, 15 rows with Test in Area or InspectID removed, 724 rows with FIRSTARCHIVEDATE not in 2022 removed, 9265 rows with a Date value not in 2022 removed, 46 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 0 repeated Filename rows removed (first kept), 2057 rows numbered _1, _2, ...)
   removed (invalid Clock): Name | Study | View | Gen 1 | 2022-03-04 17:31:57.433 | 2022\03\04\Test_ID\6128551.dcm
   removed (invalid Clock): FIELD>K-74 | 13.99D | 1 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216774.dcm
   removed (invalid Clock): FIELD>K-74 | 13.99D | 2 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216775.dcm
@@ -18,15 +18,12 @@ Wrote 2022 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (25
   removed (invalid Clock): FIELD>K-74 | 13.99D | 6 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216779.dcm
   removed (invalid Clock): FIELD>K-74 | 13.99D | 7 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216780.dcm
   removed (invalid Clock): FIELD>K-74 | 13.99D | 8 | NULL | 2022-02-24 13:14:09.853 | 2022\02\24\GC1_K_PAD\6216781.dcm
-  removed (invalid Clock): 4906>D-14-476 | 4906MW.4.12.2.D | 0300 | 2015/12/08 | 2022-03-16 17:42:30.153 | 2022\03\16\PBU_FS3\6131985.dcm
-  removed (invalid Clock): 4906>D-14-476 | 4906MW.4.12.2.D | 03.00 | 2015/12/08 | 2022-03-19 12:22:16.983 | 2022\03\19\PBU_FS3\6432017.dcm
   removed (invalid Clock): 4941>BQ-37-149 | 4941MW.4.7.U | 03:00A | 14B/14C | 2022-03-29 12:02:11.067 | 2022\03\27\FS3_DS14_WPM\6190794.dcm
   removed (invalid Clock): 4941>BQ-37-149 | 4941MW.4.7.U | 03:00B | 14B/14C | 2022-03-29 12:02:11.067 | 2022\03\27\FS3_DS14_WPM\6190795.dcm
   removed (invalid Clock): 4941>BQ-37-149 | 4941MW.4.7.U | 06:00A | 14B/14C | 2022-03-29 12:02:11.067 | 2022\03\27\FS3_DS14_WPM\6190798.dcm
   removed (invalid Clock): 4941>BQ-37-149 | 4941MW.4.7.U | 06:00B | 14B/14C | 2022-03-29 12:02:11.067 | 2022\03\27\FS3_DS14_WPM\6190799.dcm
   removed (invalid Clock): 4906>4"-DM-14-10401-P | 4906MW.5.2.D | .03:00 | 15B | 2022-04-13 04:14:37.290 | 2022\04\12\FS3_FS3\6469810.dcm
   removed (invalid Clock): 4906>4"-DM-14-10401-P | 4906MW.5.3.D | .03:00 | 15B | 2022-04-13 04:14:25.360 | 2022\04\12\FS3_FS3\6469807.dcm
-  removed (invalid Clock): FIELD>J-74 | 10504.25.D | 07:00is 05:00 | 2019/10/27 | 2022-05-09 15:27:40.017 | 2022\05\09\GC2_J_PAD\6154186.dcm
   removed (invalid Clock): FIELD>F-74 | B-2331.15D | 00-12 | NULL | 2022-05-14 15:02:25.060 | 2022\05\14\GC1_F_PAD\6338202.dcm
   removed (invalid Clock): FIELD>F-74 | B-2331.15D | 00-12 | NULL | 2022-05-14 15:02:25.060 | 2022\05\14\GC1_F_PAD\6338260.dcm
   removed (invalid Clock): FIELD>F-74 | B-2331.15D | 00-12 | NULL | 2022-05-14 15:02:25.060 | 2022\05\14\GC1_F_PAD\6338261.dcm
@@ -37,7 +34,6 @@ Wrote 2022 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (25
   removed (invalid Clock): FIELD>F-74 | B-2331.15D | 00-12 | NULL | 2022-05-14 15:02:25.060 | 2022\05\14\GC1_F_PAD\6338259.dcm
   removed (invalid Clock): 2604>PC-3055-BKP7 | 0.1.11.0.D | Hilcorp | C PAD PC 24 | 2022-06-03 15:38:40.333 | 2022\06\03\MPU_C_PAD\6753174.dcm
   removed (invalid Clock): 2604>PC-3055-BKP7 | 0.1.11.0.D | Hilcorp | C PAD PC 24 | 2022-06-03 15:38:40.333 | 2022\06\03\MPU_C_PAD\6753175.dcm
-  removed (invalid Clock): YRD PPNG>BKP6-FS3-451 | A-FS3HSM-78.9B.0 | RS 09:00 | 2020/09/27 | 2022-09-10 16:18:20.010 | 2022\09\10\FS3_FS3\6226285.dcm
   removed (invalid Clock): FIELD>B-36 | A-667B.25.D | US | NULL | 2022-07-19 14:28:53.327 | 2022\07\19\GC3_B_PAD\6191536.dcm
   removed (invalid Clock): FIELD>B-36 | A-667B.25.D | US | NULL | 2022-07-19 14:28:53.327 | 2022\07\19\GC3_B_PAD\6191537.dcm
   removed (invalid Clock): FIELD>B-36 | A-667B.25.D | US | NULL | 2022-07-19 14:28:53.327 | 2022\07\19\GC3_B_PAD\6191538.dcm
@@ -47,210 +43,206 @@ Wrote 2022 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (25
   removed (invalid Clock): FIELD>F-74 | B-10128.23.D-GW | 23 - 38 | F-74 | 2022-10-19 08:34:09.600 | 2022\10\19\GC1_F_PAD\6239440.dcm
   removed (invalid Clock): FIELD>F-74 | B-10128.23.D-GW | 36 - 50 | F-74 | 2022-10-19 08:34:09.600 | 2022\10\19\GC1_F_PAD\6239441.dcm
   removed (invalid Clock): FIELD>F-74 | B-10128.23.D-GW | 49 - 63 | F-74 | 2022-10-19 08:34:09.600 | 2022\10\19\GC1_F_PAD\6239442.dcm
-  removed (invalid Clock): 329PR>D-36 | PRE1395.4.D-V3 | 03:00/06:00 | 2007/09/01 | 2022-11-07 13:52:44.207 | 2022\11\07\GC1_GC1\6248757.dcm
-  removed (invalid Clock): 329PR>D-36 | PRE1395.4.D-V3 | 03:00/06:00 | 2007/09/01 | 2022-11-07 13:52:44.207 | 2022\11\07\GC1_GC1\6248758.dcm
   removed (invalid Clock): FIELD>GHX-60 | 3568.105'07".D | ARC STRIKE 2 | GHX-60 | 2022-11-28 07:16:09.643 | 2022\11\27\DIS_CROSS\6248274.dcm
   removed (invalid Clock): FIELD>GHX-60 | 3568.105'05".D | ARC STRIKE 1 | GHX-60 | 2022-11-28 07:16:12.147 | 2022\11\27\DIS_CROSS\6248278.dcm
-  removed (invalid Clock): FIELD>D-36 | PRE1395.4.D | 03:00/06:00 | 2007/09/01 | 2022-12-01 16:09:08.983 | 2022\11\30\GC1_GC1\6248956.dcm
-  removed (invalid Clock): FIELD>D-36 | PRE1395.4.D | 03:00/06:00 | 2007/09/01 | 2022-12-01 16:09:08.983 | 2022\11\30\GC1_GC1\6248957.dcm
-3923 rows need review:
-  row 37: no lookup match (MISC) | 4906>12"-DM-15-10415-P | 06:00 | 2010/02/23
-  row 38: no lookup match (MISC) | 4906>12"-DM-15-10415-P | 06:00 | 2009/05/04
-  row 39: no lookup match (MISC) | 4906>12"-DM-15-10415-P | 06:00 | 2011/06/15
-  row 40: no lookup match (MISC) | 4906>12"-DM-15-10415-P | 06:00 | 1997/12/11
-  row 41: no lookup match (MISC) | 4906>12"-DM-15-10415-P | 06:00 | 2017/08/21
-  row 109: no lookup match (MISC) | 4906>BM-15-10404 | 06:00 | 2015/12/10
-  row 111: no lookup match (MISC) | 4906>BM-15-10404 | 06:00 | 2005/12/19
-  row 112: no lookup match (MISC) | 4906>BM-15-10404 | 06:00 | 2009/07/10
-  row 260: no lookup match (MISC) | 54>A-1238KE-4" | 09:00 | 2021/08/27
-  row 278: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/30
-  row 279: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 280: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 281: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 282: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 283: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 284: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 285: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 286: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 287: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 288: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 289: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 290: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 291: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 292: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 293: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 294: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 295: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 03:00 | 2021/12/31
-  row 296: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 03:00 | 2021/12/31
-  row 297: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 298: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 299: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 300: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 301: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/30
-  row 302: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/30
-  row 303: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 12:00 | 2022/01/01
-  row 304: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 305: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 306: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/30
-  row 307: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 308: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 309: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 310: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 311: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 312: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 313: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 314: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 03:00 | 2021/12/31
-  row 315: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 03:00 | 2021/12/31
-  row 316: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 317: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 318: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 319: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 320: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 321: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 322: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 323: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 324: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 325: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 09:00 | 2021/12/31
-  row 326: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 327: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 328: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 07:00 | 2021/12/31
-  row 329: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 07:00 | 2021/12/31
-  row 330: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2021/12/31
-  row 331: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 332: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 333: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2016/06/22
-  row 334: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2017/05/29
-  row 335: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2021/12/31
-  row 336: no lookup match (MISC) | EWE JCT>RB-7501 | 06:00 | 2007/06/11
-  row 337: no lookup match (MISC) | EWE JCT>RB-7501 | 06:00 | 2017/05/29
-  row 338: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 339: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/10/08
-  row 340: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2010/07/04
-  row 341: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2015/03/19
-  row 342: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2016/06/22
-  row 343: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 344: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 345: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/06/11
-  row 346: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2011/01/26
-  row 347: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 348: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 349: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/06/11
-  row 350: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2012/05/01
-  row 351: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2016/06/22
-  row 352: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 353: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 354: no lookup match (MISC) | EWE JCT>RB-7501 | 06:00 | 2007/06/11
-  row 355: no lookup match (MISC) | EWE JCT>RB-7501 | 06:00 | 2016/06/22
-  row 356: no lookup match (MISC) | EWE JCT>RB-7501 | 06:00 | 2017/05/29
-  row 357: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 358: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/06/11
-  row 359: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2012/05/01
-  row 360: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 361: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 362: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/06/11
-  row 363: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2011/01/26
-  row 364: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2016/06/22
-  row 365: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 366: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 367: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/06/16
-  row 368: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2011/01/26
-  row 369: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2016/06/22
-  row 370: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 371: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 372: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2007/06/16
-  row 373: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2014/02/21
-  row 374: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2017/05/29
-  row 375: no lookup match (MISC) | EWE JCT>RB-7501 | 03:00 | 2021/12/31
-  row 376: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2016/06/22
-  row 377: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2017/05/29
-  row 378: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2017/08/07
-  row 379: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2021/12/31
-  row 386: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 387: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 388: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 389: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 390: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 391: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 392: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 393: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 394: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 395: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 396: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 397: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 398: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 399: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 400: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 401: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 402: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 403: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 404: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 405: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 406: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 407: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 408: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 409: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 410: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 411: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 412: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 417: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 418: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 419: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 426: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2021/12/31
-  row 430: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2016/06/22
-  row 431: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2017/05/29
-  row 432: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2022/01/01
-  row 435: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 436: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 437: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 438: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 439: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 440: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 441: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 442: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 443: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 444: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 445: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 446: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 447: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 448: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 449: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 450: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 451: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 452: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 453: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 454: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 455: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 456: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 457: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 458: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 459: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 460: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 461: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 462: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 463: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 464: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 465: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 466: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 467: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 468: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 469: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 470: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
-  row 471: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
-  row 472: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
-  row 473: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 09:00 | 2022/01/01
-  row 474: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
-  row 475: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
-  row 476: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
-  row 477: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 09:00 | 2022/01/01
-  row 478: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 09:00 | 2022/01/01
-  row 479: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
-  row 480: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
-  row 481: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
-  row 482: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
-  row 483: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
-  row 484: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
-  row 491: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
-  row 492: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
-  row 493: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
-  row 494: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
-  row 495: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+2036 rows need review:
+  row 68: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 12:00 | 2022/01/01
+  row 69: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 70: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 71: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 75: no lookup match (MISC) | EWE JCT>RB-7501 | 09:00 | 2022/01/01
+  row 78: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 79: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 80: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 81: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 82: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 83: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 84: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 85: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 86: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 87: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 88: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 89: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 90: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 91: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 92: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 93: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 94: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 95: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 96: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 97: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 98: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 99: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 100: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 101: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 102: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 103: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 104: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 105: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 106: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 107: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 108: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 109: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 110: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 111: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 112: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 113: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
+  row 114: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
+  row 115: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
+  row 116: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 09:00 | 2022/01/01
+  row 117: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
+  row 118: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
+  row 119: no lookup match (MISC) | 4946>FS3-BKP6-10054 | 06:00 | 2022/01/01
+  row 120: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 09:00 | 2022/01/01
+  row 121: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 09:00 | 2022/01/01
+  row 122: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
+  row 123: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
+  row 124: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
+  row 125: no lookup match (MISC) | 4946>FS3-BKP6-10037 | 06:00 | 2022/01/01
+  row 126: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 127: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 134: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 135: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 136: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 137: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 138: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 139: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 140: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 141: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 142: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 143: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 05:00 | 2022/01/02
+  row 144: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 145: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 146: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 147: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 148: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 149: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 150: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 151: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 152: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 153: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 154: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 155: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 156: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 157: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 158: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 159: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 160: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 161: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 162: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 183: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 184: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 185: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 186: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 187: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 188: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 189: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 190: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 191: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 192: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 193: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 194: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 195: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 196: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 197: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 198: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 199: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 200: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 201: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 202: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 203: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 204: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 205: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 206: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 207: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 208: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 209: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 210: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 211: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 212: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 213: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 214: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 215: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 216: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 217: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 218: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/01
+  row 219: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 220: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 2022/01/02
+  row 221: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 222: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 03:00 | 2022/01/02
+  row 223: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 03:00 | 2022/01/02
+  row 224: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 225: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 226: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 227: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 228: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 229: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 230: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 231: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 232: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 233: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 234: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 235: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 236: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 237: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 238: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 239: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 240: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 241: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 242: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 243: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 244: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 245: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 246: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 247: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 248: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 249: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 250: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 251: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 252: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 253: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 254: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 255: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 256: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 257: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 258: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 259: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 260: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 261: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 262: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 263: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 264: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 265: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 266: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 267: no lookup match (MISC) | 450>3952KB | 03:00 | NULL
+  row 268: no lookup match (MISC) | 450>3952KB | 03:00 | NULL
+  row 269: no lookup match (MISC) | 510>3952B | 03:00 | NULL
+  row 270: no lookup match (MISC) | 450>3952KB | 03:00 | NULL
+  row 271: no lookup match (MISC) | 450>3952KB | 03:00 | NULL
+  row 272: no lookup match (MISC) | 450>3952KB | 03:00 | NULL
+  row 273: no lookup match (MISC) | 450>3952KB | 12:00 | NULL
+  row 274: no lookup match (MISC) | 450>3952KB | 09:00 | NULL
+  row 275: no lookup match (MISC) | 450>3952KB | 06:00 | NULL
+  row 276: no lookup match (MISC) | 510>3952B | 03:00 | NULL
+  row 287: no lookup match (MISC) | 301>2714KF | 12:00 | NULL
+  row 299: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 300: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 301: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 302: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 303: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 304: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 305: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 306: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 307: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 308: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 309: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 310: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 311: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | 1/3/2022
+  row 312: no lookup match (MISC) | YRD PPNG>BKP6-NGL-159 | 06:00 | NULL
+  row 320: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 12:00 | NULL
+  row 321: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 12:00 | NULL
+  row 322: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 09:00 | NULL
+  row 323: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 12:00 | NULL
+  row 324: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 12:00 | NULL
+  row 325: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 12:00 | NULL
+  row 326: no lookup match (MISC) | FIELD>B5.4-NGL-196 | 12:00 | NULL

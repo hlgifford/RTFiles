@@ -108,6 +108,18 @@ def date_has_no_id(date):
     return not v or v.upper() == "NULL" or bool(DATE_VALUE.fullmatch(v))
 
 
+def date_value_year(date):
+    """Year of a date held in the Date column, or None if Date is not a date
+    (NULL, blank or an ID). 2016/02/25, 2021/10/2 -> first part; 1/3/2022 -> last part;
+    5/8/21 -> 2021."""
+    v = date.strip()
+    if not DATE_VALUE.fullmatch(v):
+        return None
+    parts = re.split(r"[/-]", v)
+    y = parts[0] if len(parts[0]) == 4 else parts[-1]
+    return y if len(y) == 4 else "20" + y
+
+
 def clean_inspect(s):
     return s.replace("`", ".").replace("'", ".").replace('"', "")
 
@@ -197,6 +209,9 @@ def main():
     ap.add_argument("--equip-source", choices=["area", "date", "auto"], default="area",
                     help="EquipID from the Area column (default), from the Date column, or "
                          "auto: Area when Date holds a date/NULL, otherwise Date")
+    ap.add_argument("--date-year-filter", action="store_true",
+                    help="also remove rows whose Date column holds a date outside the file year "
+                         "(NULL and non-date values are kept)")
     ap.add_argument("--number-dups", action="store_true",
                     help="keep repeated Filenames and number them _1, _2, ... instead of removing them")
     ap.add_argument("--key-col", default="MIMIR_EQUIP_ID", help="lookup column holding the equipment id")
@@ -221,6 +236,7 @@ def main():
         excluded = 0
         test_rows = 0
         wrong_year = 0
+        wrong_date_year = 0
         seen_paths = set()
         dup_paths = 0
         bad_clock = []
@@ -234,6 +250,9 @@ def main():
                 continue
             if a.year and not row[rule_col].strip().startswith(f"{a.year}-"):
                 wrong_year += 1
+                continue
+            if a.date_year_filter and a.year and date_value_year(row[3]) not in (None, a.year):
+                wrong_date_year += 1
                 continue
             area, insp, clock, date, path = row[0], row[1], row[2], row[3], row[-1]
             use_date = a.equip_source == "date" or (a.equip_source == "auto" and not date_has_no_id(date))
@@ -291,7 +310,7 @@ def main():
         later_dups = []
         number_duplicates(all_rows)
     write_xlsx(out, all_rows)
-    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in Area or InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept), {numbered} rows numbered _1, _2, ...)")
+    print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in Area or InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {wrong_date_year} rows with a Date value not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept), {numbered} rows numbered _1, _2, ...)")
     for r in bad_clock:
         print("  removed (invalid Clock): " + " | ".join(r))
     print(f"{len(review)} rows need review:")
