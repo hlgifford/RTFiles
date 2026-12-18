@@ -1,0 +1,213 @@
+Wrote 2023 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (25294 rows, 22 rows containing ZZZZ removed, 40 rows with Test in Area or InspectID removed, 591 rows with FIRSTARCHIVEDATE not in 2023 removed, 3904 rows with a Date value not in 2023 removed, 11 rows with invalid Clock removed, 0 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 0 repeated Filename rows removed (first kept), 2102 rows numbered _1, _2, ...)
+  removed (invalid Clock): 301>LBRB-51-8002 | GC1-301MW.27A.0. | RS 03:00 | RS2020/09/18 | 2023-01-16 09:43:08.873 | 2023\01\16\GC1_GC1\6264675.dcm
+  removed (invalid Clock): SPENCER FENNELL | RT-1179 | TEST PLATE | PRACTICAL | 2023-05-18 18:16:57.637 | 2023\05\18\PRACTICAL\6325081.dcm
+  removed (invalid Clock): SPENCER FENNELL | RT-1180 | TEST PLATE | PRACTICAL | 2023-05-18 18:17:10.533 | 2023\05\18\PRACTICAL\6325089.dcm
+  removed (invalid Clock): 303>83BDA | 0.2.0-N.D | 1 | END PC 28 | 2023-08-06 16:07:46.257 | 2023\08\06\END_MPI\6364784.dcm
+  removed (invalid Clock): 303>83BDA | 0.2.0-N.D | 2 | END PC 28 | 2023-08-06 16:07:46.257 | 2023\08\06\END_MPI\6364785.dcm
+  removed (invalid Clock): 303>83BDA | 0.2.0-N.D | 3 | END PC 28 | 2023-08-06 16:07:46.257 | 2023\08\06\END_MPI\6364786.dcm
+  removed (invalid Clock): 303>83BDA | 0.2.0-N.D | 4 | END PC 28 | 2023-08-06 16:07:46.257 | 2023\08\06\END_MPI\6364787.dcm
+  removed (invalid Clock): 303>83BDA | 0.2.0-N.D | 5 | END PC 28 | 2023-08-06 16:07:46.257 | 2023\08\06\END_MPI\6364788.dcm
+  removed (invalid Clock): 4911>RB-27-28110 | 4911MW.14B.0.U-W | 09:00, 06:00 | NULL | 2023-11-08 06:15:54.900 | 2023\11\07\FS2_DS04\6407391.dcm
+  removed (invalid Clock): 4911>RB-27-28110 | 4911MW.14B.0.U-W | 09:00, 06:00 | NULL | 2023-11-08 06:15:54.900 | 2023\11\07\FS2_DS04\6407390.dcm
+  removed (invalid Clock): 4911>RB-27-28111 | 4911MW.20.1.U-VL | RS VIEW ? 12:00 | 04-SWI | 2023-11-16 14:32:58.467 | 2023\11\15\FS2_DS04\6474888.dcm
+1866 rows need review:
+  row 190: no lookup match (MISC) | FIELD>PBW D-90 @ Main | 09:00 | NULL
+  row 191: no lookup match (MISC) | FIELD>PBW D-90 @ Main | 09:00 | NULL
+  row 192: no lookup match (MISC) | FIELD>PBW D-90 @ Main | 09:00 | NULL
+  row 197: no lookup match (MISC) | FIELD>LB-410010 | 03:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 198: no lookup match (MISC) | FIELD>LB-410010 | 03:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 199: no lookup match (MISC) | FIELD>LB-410010 | 09:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 200: no lookup match (MISC) | FIELD>LB-410010 | 09:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 201: no lookup match (MISC) | FIELD>RB-410011 | 03:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 202: no lookup match (MISC) | FIELD>RB-410011 | 06:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 203: no lookup match (MISC) | FIELD>RB-410011 | 03:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 204: no lookup match (MISC) | FIELD>RB-410011 | 09:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 205: no lookup match (MISC) | FIELD>RB-410011 | 09:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 206: no lookup match (MISC) | FIELD>RB-410011 | 06:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 207: no lookup match (MISC) | FIELD>RB-410011 | 03:00 | AGL PORTABLE LAUNCHER/RECEIVER
+  row 236: no lookup match (MISC) | 4940>B3.3-14-16187 | 09:00 | TLGC3-FS3
+  row 237: no lookup match (MISC) | 4940>B3.3-14-16187 | 09:00 | TLGC3-FS3
+  row 238: no lookup match (MISC) | 4940>B3.3-FS3-448 | 03:00 | TLGC3-FS3
+  row 239: no lookup match (MISC) | 4940>B3.3-FS3-448 | 06:00 | TLGC3-FS3
+  row 240: no lookup match (MISC) | 4940>B3.3-FS3-448 | 06:00 | TLGC3-FS3
+  row 241: no lookup match (MISC) | 4940>B3.3-FS3-448 | 09:00 | TLGC3-FS3
+  row 242: no lookup match (MISC) | 4940>B3.3-FS3-448 | 09:00 | TLGC3-FS3
+  row 243: no lookup match (MISC) | 4940>B3.3-FS3-448 | 06:00 | TLGC3-FS3
+  row 244: no lookup match (MISC) | 4940>**-14-10946 | 12:00 | TLGC3-FS3
+  row 245: no lookup match (MISC) | 4940>**-14-10946 | 06:00 | TLGC3-FS3
+  row 246: no lookup match (MISC) | 4940>B3.3-14-10946 | 03:00 | TLGC3-FS3
+  row 247: no lookup match (MISC) | 4940>B3.3-14-10946 | 03:00 | TLGC3-FS3
+  row 248: no lookup match (MISC) | 4940>B3.3-14-10946 | 03:00 | TLGC3-FS3
+  row 249: no lookup match (MISC) | 4940>B3.3-14-10946 | 12:00 | TLGC3-FS3
+  row 250: no lookup match (MISC) | 4940>B3.3-14-10946 | 12:00 | TLGC3-FS3
+  row 251: no lookup match (MISC) | 4940>FX-14-10930 | 09:00 | TLGC3-FS3
+  row 252: no lookup match (MISC) | 4940>FX-14-10930 | 09:00 | TLGC3-FS3
+  row 253: no lookup match (MISC) | 4940>B3.3-14-10946 | 09:00 | TLGC3-FS3
+  row 254: no lookup match (MISC) | 4940>FX-14-10946 | 09:00 | TLGC3-FS3
+  row 255: no lookup match (MISC) | 4940>**-14-10946 | 06:00 | TLGC3-FS3
+  row 275: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 276: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 277: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 278: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 279: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 280: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 283: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 284: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 285: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 286: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 287: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 288: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 289: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 290: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 291: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 292: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 293: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 294: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 295: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 296: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 297: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 298: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 299: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 300: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 301: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 302: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 303: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 304: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 305: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 306: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 307: no lookup match (MISC) | 301>12-2521-KF | 03:00 | TLGC3-FS3
+  row 308: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 309: no lookup match (MISC) | 301>12-2521-KF | 06:00 | TLGC3-FS3
+  row 310: no lookup match (MISC) | 301>12-2521-KF | 12:00 | TLGC3-FS3
+  row 311: no lookup match (MISC) | 301>12-2521-KF | 03:00 | TLGC3-FS3
+  row 312: no lookup match (MISC) | 301>12-2521-KF | 09:00 | TLGC3-FS3
+  row 325: no lookup match (MISC) | 57>S-11002JE | 12:00 | S=36
+  row 326: no lookup match (MISC) | 57>S-11002JE | 12:00 | S=36
+  row 336: no lookup match (MISC) | 49401>31-39411 | 09:00 | SIP-IMF2
+  row 341: no lookup match (MISC) | 450>3977KB | 06:00 | 07:30
+  row 342: no lookup match (MISC) | YRD PPNG>DL-14-19216 | 06:00 | 02-FS3-NGL
+  row 629: no lookup match (MISC) | FIELD>WI-062-F2-5 | 09:00 | WI-062-F2-5
+  row 630: no lookup match (MISC) | FIELD>WI-062-F2-5 | 09:00 | WI-062-F2-5
+  row 631: no lookup match (MISC) | FIELD>WI-062-F2-5 | 09:00 | WI-062-F2-5
+  row 888: no lookup match (MISC) | Field>F-74 | 09:00 | PBW F-74 @ Main
+  row 989: no lookup match (MISC) | 58>PC-2737 | 06:00 | MPU T14-CFP PC 14
+  row 990: no lookup match (MISC) | 58>PC-2737 | 12:00 | MPU T14-CFP PC 14
+  row 991: no lookup match (MISC) | 58>PC-2737 | 12:00 | MPU T14-CFP PC 14
+  row 992: no lookup match (MISC) | 58>PC-2737 | 12:00 | MPU T14-CFP PC 14
+  row 993: no lookup match (MISC) | 58>PC-2737 | 12:00 | MPU T14-CFP PC 14
+  row 1148: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1149: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1150: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1151: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1152: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1161: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1162: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1163: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1164: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1165: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1166: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1167: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1168: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1169: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1170: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1171: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1173: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1174: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1175: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1176: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1177: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1178: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1179: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1202: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1203: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 09:00 | ALGASTL-ALPS
+  row 1204: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 09:00 | ALGASTL-ALPS
+  row 1205: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 09:00 | ALGASTL-ALPS
+  row 1206: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 03:00 | ALGASTL-ALPS
+  row 1207: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1208: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1209: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 06:00 | ALGASTL-ALPS
+  row 1210: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1211: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1212: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1213: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1214: no lookup match (MISC) | Field>GLT-PL7-EPD6-10124 | 09:00 | ALGASTL-ALPS
+  row 1215: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1216: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1217: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1218: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1219: no lookup match (MISC) | 4906>F-4.8-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1220: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1221: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1222: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1223: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1224: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1225: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1226: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1227: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1228: no lookup match (MISC) | 4906>F-4.8-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1231: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1232: no lookup match (MISC) | Field>GLT TO GC3 | 09:00 | ALGASTL-ALPS
+  row 1233: no lookup match (MISC) | Field>GLT TO GC3 | 09:00 | ALGASTL-ALPS
+  row 1234: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1235: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1236: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1237: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 09:00 | ALGASTL-ALPS
+  row 1238: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 06:00 | ALGASTL-ALPS
+  row 1239: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 06:00 | ALGASTL-ALPS
+  row 1240: no lookup match (MISC) | Field>GLT-PL7-EPD6-10125 | 06:00 | ALGASTL-ALPS
+  row 1280: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1299: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1300: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1301: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1302: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1303: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1304: no lookup match (MISC) | 4906>FH-14-10823 | 04:30 | ALGASTL-ALPS
+  row 1305: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1306: no lookup match (MISC) | 4906>FH-14-10823 | 04:30 | ALGASTL-ALPS
+  row 1307: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1308: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1309: no lookup match (MISC) | 4906>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1310: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1311: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1312: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1313: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1314: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1315: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1316: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1317: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1318: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1319: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1320: no lookup match (MISC) | 4906>FH-14-10823 | 06:00 | ALGASTL-ALPS
+  row 1324: no lookup match (MISC) | 4906>FH-14-10823 | 06:00 | ALGASTL-ALPS
+  row 1325: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1326: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1327: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1328: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1329: no lookup match (MISC) | 4906>FL-14-10842 | 09:00 | ALGASTL-ALPS
+  row 1330: no lookup match (MISC) | 4906>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1331: no lookup match (MISC) | Field>FH-14-10823 | 06:00 | ALGASTL-ALPS
+  row 1332: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1333: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1334: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1335: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1336: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1337: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1338: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1339: no lookup match (MISC) | Field>FH-14-10823 | 06:00 | ALGASTL-ALPS
+  row 1340: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1341: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1349: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1350: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1351: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1352: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1353: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1354: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1355: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1356: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1357: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS
+  row 1358: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1359: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1360: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1361: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1362: no lookup match (MISC) | Field>FH-14-10823 | 03:00 | ALGASTL-ALPS
+  row 1363: no lookup match (MISC) | Field>FH-14-10823 | 09:00 | ALGASTL-ALPS

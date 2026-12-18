@@ -1,0 +1,313 @@
+Wrote 2025 FIRSTARCHIVEDATE DATA - EquipID from Date or Area - numbered.xlsx (15728 rows, 0 rows containing ZZZZ removed, 36 rows with Test in Area or InspectID removed, 4776 rows with FIRSTARCHIVEDATE not in 2025 removed, 1305 rows with a Date value not in 2025 removed, 111 rows with invalid Clock removed, 8 rows with duplicate Path removed, 0 duplicate-Filename rows removed (not the most recent 2020+ date), 0 repeated Filename rows removed (first kept), 4305 rows numbered _1, _2, ...)
+  removed (invalid Clock): FIELD>N-42 | 15668B.17.D | . | N-42 | 2025-12-31 12:41:54.067 | 2025\12\31\GC2_GC2\6720266.dcm
+  removed (invalid Clock): 54>J-38K | MW.15.1.U | 9 OR 3 | J-41 | 2025-01-17 13:28:07.500 | 2025\01\16\GC2_J_PAD\6596230.dcm
+  removed (invalid Clock): FIELD>G-42 | 3146.12.D | HILCORP | G-42 | 2025-07-22 09:17:26.307 | 2025\07\22\GC1_G_PAD\6766954.dcm
+  removed (invalid Clock): FIELD>B-86 | 3787.30.D | 06:00, 12:00 | NULL | 2025-08-25 09:24:28.530 | 2025\08\25\GC3_B_PAD\6672128.dcm
+  removed (invalid Clock): FIELD>J-47 | 17056.11.D | . | J-47 | 2025-12-29 10:23:35.443 | 2025\12\29\GC2_J_PAD\6719049.dcm
+  removed (invalid Clock): FIELD>OT-28 | MW.17.0.D-WOL | . | OT-28 | 2025-12-29 10:41:02.380 | 2025\12\29\GC1_GC1\6719081.dcm
+  removed (invalid Clock): FIELD>OT-28 | MW.4.0.D-WOL | . | OT-28 | 2025-12-29 10:41:15.420 | 2025\12\29\GC1_GC1\6719115.dcm
+  removed (invalid Clock): 4405>PC-3148-DPG6 | 0.1.14.0.D | . | J Pad - T14 PC 10 | 2025-12-29 11:35:38.300 | 2025\12\29\MPU_MPJ\6719170.dcm
+  removed (invalid Clock): 4405>PC-3148-DPG6 | 0.1.14.0.D | . | J Pad - T14 PC 10 | 2025-12-29 11:35:38.300 | 2025\12\29\MPU_MPJ\6719203.dcm
+  removed (invalid Clock): 3401>PC-3148-DPG6 | 0.1.14.4.D | . | J Pad - T14 PC 10 | 2025-12-29 11:35:40.193 | 2025\12\29\MPU_MPJ\6719175.dcm
+  removed (invalid Clock): 3401>PC-3148-DPG6 | 0.1.14.3.D | . | J Pad - T14 PC 10 | 2025-12-29 11:35:41.713 | 2025\12\29\MPU_MPJ\6719180.dcm
+  removed (invalid Clock): 3401>PC-3148-DPG6 | 0.1.14.2.D | . | J Pad - T14 PC 10 | 2025-12-29 11:35:43.570 | 2025\12\29\MPU_MPJ\6719185.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.12.U | . | ALPS8-NGL | 2025-12-29 13:11:52.760 | 2025\12\29\FS3_PRB\6719321.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.9.U | . | ALPS8-NGL | 2025-12-29 13:11:56.627 | 2025\12\29\FS3_PRB\6719325.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.9.U | . | ALPS8-NGL | 2025-12-29 13:11:56.627 | 2025\12\29\FS3_PRB\6719326.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.9.U | . | ALPS8-NGL | 2025-12-29 13:11:56.627 | 2025\12\29\FS3_PRB\6719327.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.8.U | . | ALPS8-NGL | 2025-12-29 13:11:59.023 | 2025\12\29\FS3_PRB\6719329.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.7.U | . | ALPS8-NGL | 2025-12-29 13:12:00.697 | 2025\12\29\FS3_PRB\6719331.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.3.U | . | ALPS8-NGL | 2025-12-29 13:12:03.873 | 2025\12\29\FS3_PRB\6720082.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.2.U | . | ALPS8-NGL | 2025-12-29 13:12:05.183 | 2025\12\29\FS3_PRB\6719337.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.17.U | . | ALPS8-NGL | 2025-12-30 10:06:30.970 | 2025\12\30\FS3_PRB\6719436.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.17.U | . | ALPS8-NGL | 2025-12-30 10:06:30.970 | 2025\12\30\FS3_PRB\6719437.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.15.U | . | ALPS8-NGL | 2025-12-30 10:06:35.930 | 2025\12\30\FS3_PRB\6719439.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.15.U | . | ALPS8-NGL | 2025-12-30 10:06:35.930 | 2025\12\30\FS3_PRB\6719440.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.16.U | . | ALPS8-NGL | 2025-12-30 10:06:39.187 | 2025\12\30\FS3_PRB\6719442.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.16.U | . | ALPS8-NGL | 2025-12-30 10:06:39.187 | 2025\12\30\FS3_PRB\6719443.dcm
+  removed (invalid Clock): 4984>B5.3-NGL-62 | MW.16.U | . | ALPS8-NGL | 2025-12-30 10:06:39.187 | 2025\12\30\FS3_PRB\6719444.dcm
+  removed (invalid Clock): 54>A-61KH | MW.5.34.0.U-NPL | . | A-49 | 2025-12-29 10:47:26.550 | 2025\12\29\GC3_A_PAD\6719156.dcm
+  removed (invalid Clock): 3401>PC-3142-DPG6 | 506.31.1.0.D | . | J Pad - T14 PC 10 | 2025-12-29 11:37:51.193 | 2025\12\29\MPU_MPT14_Junction\6719199.dcm
+  removed (invalid Clock): 4405>PC-3148-DPG6 | 0.1.14.1.D | . | J Pad - T14 PC 10 | 2025-12-29 12:19:36.160 | 2025\12\29\MPU_MPJ\6719213.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.113.D | . | ALPS8-NGL | 2025-12-30 10:53:06.077 | 2025\12\30\FS3_PRB\6719590.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.113.D | . | ALPS8-NGL | 2025-12-30 10:53:06.077 | 2025\12\30\FS3_PRB\6719591.dcm
+  removed (invalid Clock): FIELD>G-44 | MW.1A.2.D-NPL | . | G-44 | 2025-12-30 11:13:34.170 | 2025\12\30\GC1_GC1\6719605.dcm
+  removed (invalid Clock): FIELD>G-44 | MW.1A.2.D-NPL | . | G-44 | 2025-12-30 11:13:34.170 | 2025\12\30\GC1_GC1\6719606.dcm
+  removed (invalid Clock): FIELD>G-44 | MW.1A.2.D-NPL | . | G-44 | 2025-12-30 11:13:34.170 | 2025\12\30\GC1_GC1\6719607.dcm
+  removed (invalid Clock): FIELD>G-44 | MW.1A.1.D-NPL1 | . | G-44 | 2025-12-30 11:13:40.977 | 2025\12\30\GC1_GC1\6719609.dcm
+  removed (invalid Clock): 530>DX-01-20303 | MW.5B.2.D | . | GHX-E | 2025-12-30 15:03:04.207 | 2025\12\30\GC1_GC1\6720048.dcm
+  removed (invalid Clock): 530>DX-01-20303 | MW.5B.2.D | . | GHX-E | 2025-12-30 15:03:04.207 | 2025\12\30\GC1_GC1\6720049.dcm
+  removed (invalid Clock): 530>DX-01-20303 | MW.5B.1.D-ELL | . | GHX-E | 2025-12-30 15:03:06.330 | 2025\12\30\GC1_GC1\6720060.dcm
+  removed (invalid Clock): 530>DX-01-20303 | MW.5B.1.D-ELL | . | GHX-E | 2025-12-30 15:03:06.330 | 2025\12\30\GC1_GC1\6720061.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.99.D | . | ALPS8-NGL | 2025-12-29 15:51:24.823 | 2025\12\30\FS3_PRB\6719526.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.99.D | . | ALPS8-NGL | 2025-12-29 15:51:24.823 | 2025\12\30\FS3_PRB\6719527.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.82.D | . | ALPS8-NGL | 2025-12-29 15:51:26.253 | 2025\12\29\FS3_PRB\6719349.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.82.D | . | ALPS8-NGL | 2025-12-29 15:51:26.253 | 2025\12\29\FS3_PRB\6719350.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.82.D | . | ALPS8-NGL | 2025-12-29 15:51:26.253 | 2025\12\29\FS3_PRB\6719351.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.82.D | . | ALPS8-NGL | 2025-12-29 15:51:26.253 | 2025\12\29\FS3_PRB\6719352.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.83.D | . | ALPS8-NGL | 2025-12-29 15:51:29.337 | 2025\12\29\FS3_PRB\6719354.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.79.D | . | ALPS8-NGL | 2025-12-29 15:51:30.637 | 2025\12\29\FS3_PRB\6719356.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.79.D | . | ALPS8-NGL | 2025-12-29 15:51:30.637 | 2025\12\29\FS3_PRB\6719357.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.79.D | . | ALPS8-NGL | 2025-12-29 15:51:30.637 | 2025\12\29\FS3_PRB\6719358.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.79.D | . | ALPS8-NGL | 2025-12-29 15:51:30.637 | 2025\12\29\FS3_PRB\6719359.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.85.D | . | ALPS8-NGL | 2025-12-29 15:51:33.680 | 2025\12\30\FS3_PRB\6719459.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.85.D | . | ALPS8-NGL | 2025-12-29 15:51:33.680 | 2025\12\30\FS3_PRB\6719460.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.111.D | . | ALPS8-NGL | 2025-12-29 15:51:34.527 | 2025\12\30\FS3_PRB\6719582.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.111.D | . | ALPS8-NGL | 2025-12-29 15:51:34.527 | 2025\12\30\FS3_PRB\6719583.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.86.D | . | ALPS8-NGL | 2025-12-29 15:51:36.240 | 2025\12\30\FS3_PRB\6719464.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.86.D | . | ALPS8-NGL | 2025-12-29 15:51:36.240 | 2025\12\30\FS3_PRB\6719465.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.110.D | . | ALPS8-NGL | 2025-12-29 15:51:37.587 | 2025\12\30\FS3_PRB\6719577.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.110.D | . | ALPS8-NGL | 2025-12-29 15:51:37.587 | 2025\12\30\FS3_PRB\6719578.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.87.D | . | ALPS8-NGL | 2025-12-29 15:51:38.917 | 2025\12\30\FS3_PRB\6719469.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.87.D | . | ALPS8-NGL | 2025-12-29 15:51:38.917 | 2025\12\30\FS3_PRB\6719470.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.109.D | . | ALPS8-NGL | 2025-12-29 15:51:40.350 | 2025\12\30\FS3_PRB\6719537.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.109.D | . | ALPS8-NGL | 2025-12-29 15:51:40.350 | 2025\12\30\FS3_PRB\6719538.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.90.D | . | ALPS8-NGL | 2025-12-29 15:51:41.787 | 2025\12\30\FS3_PRB\6719477.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.90.D | . | ALPS8-NGL | 2025-12-29 15:51:41.787 | 2025\12\30\FS3_PRB\6719478.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.100.D | . | ALPS8-NGL | 2025-12-29 15:51:43.147 | 2025\12\30\FS3_PRB\6719542.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.100.D | . | ALPS8-NGL | 2025-12-29 15:51:43.147 | 2025\12\30\FS3_PRB\6719543.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.101.D | . | ALPS8-NGL | 2025-12-29 15:51:44.473 | 2025\12\30\FS3_PRB\6719547.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.101.D | . | ALPS8-NGL | 2025-12-29 15:51:44.473 | 2025\12\30\FS3_PRB\6719548.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.102.D | . | ALPS8-NGL | 2025-12-29 15:51:45.850 | 2025\12\30\FS3_PRB\6719552.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.102.D | . | ALPS8-NGL | 2025-12-29 15:51:45.850 | 2025\12\30\FS3_PRB\6719553.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.105.D | . | ALPS8-NGL | 2025-12-29 15:51:47.270 | 2025\12\30\FS3_PRB\6719557.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.105.D | . | ALPS8-NGL | 2025-12-29 15:51:47.270 | 2025\12\30\FS3_PRB\6719558.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.106.D | . | ALPS8-NGL | 2025-12-29 15:51:48.680 | 2025\12\30\FS3_PRB\6719562.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.106.D | . | ALPS8-NGL | 2025-12-29 15:51:48.680 | 2025\12\30\FS3_PRB\6719563.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.107.D | . | ALPS8-NGL | 2025-12-29 15:51:49.670 | 2025\12\30\FS3_PRB\6719567.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.107.D | . | ALPS8-NGL | 2025-12-29 15:51:49.670 | 2025\12\30\FS3_PRB\6719568.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.108.D | . | ALPS8-NGL | 2025-12-29 15:51:51.077 | 2025\12\30\FS3_PRB\6719572.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.108.D | . | ALPS8-NGL | 2025-12-29 15:51:51.077 | 2025\12\30\FS3_PRB\6719573.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.91.D | . | ALPS8-NGL | 2025-12-29 15:51:52.400 | 2025\12\30\FS3_PRB\6719486.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.91.D | . | ALPS8-NGL | 2025-12-29 15:51:52.400 | 2025\12\30\FS3_PRB\6719487.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.92.D | . | ALPS8-NGL | 2025-12-29 15:51:53.277 | 2025\12\30\FS3_PRB\6719491.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.92.D | . | ALPS8-NGL | 2025-12-29 15:51:53.277 | 2025\12\30\FS3_PRB\6719492.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.93.D | . | ALPS8-NGL | 2025-12-29 15:51:54.670 | 2025\12\30\FS3_PRB\6719496.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.93.D | . | ALPS8-NGL | 2025-12-29 15:51:54.670 | 2025\12\30\FS3_PRB\6719497.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.94.D | . | ALPS8-NGL | 2025-12-29 15:51:56.033 | 2025\12\30\FS3_PRB\6719501.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.94.D | . | ALPS8-NGL | 2025-12-29 15:51:56.033 | 2025\12\30\FS3_PRB\6719502.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.95.D | . | ALPS8-NGL | 2025-12-29 15:51:57.320 | 2025\12\30\FS3_PRB\6719506.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.95.D | . | ALPS8-NGL | 2025-12-29 15:51:57.320 | 2025\12\30\FS3_PRB\6719507.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.96.D | . | ALPS8-NGL | 2025-12-29 15:51:58.147 | 2025\12\30\FS3_PRB\6719511.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.96.D | . | ALPS8-NGL | 2025-12-29 15:51:58.147 | 2025\12\30\FS3_PRB\6719512.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.97.D | . | ALPS8-NGL | 2025-12-29 15:51:59.507 | 2025\12\30\FS3_PRB\6719517.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.97.D | . | ALPS8-NGL | 2025-12-29 15:51:59.507 | 2025\12\30\FS3_PRB\6719516.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.98.D | . | ALPS8-NGL | 2025-12-29 15:52:01.127 | 2025\12\30\FS3_PRB\6719521.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.98.D | . | ALPS8-NGL | 2025-12-29 15:52:01.127 | 2025\12\30\FS3_PRB\6719522.dcm
+  removed (invalid Clock): FIELD>OT-21 | 11884.4.D | . | OT-21 | 2025-12-31 12:11:58.263 | 2025\12\30\DIS_CROSS\6719824.dcm
+  removed (invalid Clock): FIELD>OT-21 | 3605.145.D | . | OT-21 | 2025-12-31 12:13:05.327 | 2025\12\30\DIS_CROSS\6719948.dcm
+  removed (invalid Clock): FIELD>OT-21 | 3531.31.D | . | OT-21 | 2025-12-31 12:13:14.043 | 2025\12\30\DIS_CROSS\6719961.dcm
+  removed (invalid Clock): FIELD>OT-21 | 14464.41.D | . | OT-21 | 2025-12-31 12:13:22.547 | 2025\12\30\DIS_CROSS\6719976.dcm
+  removed (invalid Clock): FIELD>OT-21 | 13864.33.D | . | OT-21 | 2025-12-31 12:13:32.400 | 2025\12\30\DIS_CROSS\6719991.dcm
+  removed (invalid Clock): 525>DT-01-20306 | MW.73.0.D-WOL | . | XF-31 | 2025-12-31 12:16:18.780 | 2025\12\30\GC1_GC1\6720027.dcm
+  removed (invalid Clock): 8A>DD6-101-K-CO | MW.3.0.D-WOL | . | D-81 | 2025-12-31 12:23:27.867 | 2025\12\31\GC1_GC1\6720099.dcm
+  removed (invalid Clock): 57>S-176-F4.4 | MW.17.13.U | . | S-69 | 2025-12-31 12:25:04.657 | 2025\12\31\GC2_S_PAD\6720105.dcm
+  removed (invalid Clock): 525>DT-01-20073 | MW.16.8.0.D-NPL | . | XF-31 | 2025-12-31 12:28:33.927 | 2025\12\30\DIS_CROSS\6720139.dcm
+  removed (invalid Clock): 525>DT-01-20073 | MW.16.9.0.D-NPL | . | XF-31 | 2025-12-31 12:28:38.713 | 2025\12\30\DIS_CROSS\6720155.dcm
+  removed (invalid Clock): 301>03-2361-F1.4 | MW.12B.17.D | . | Y-69 | 2025-12-31 12:30:57.710 | 2025\12\31\GC2_GC2\6720171.dcm
+  removed (invalid Clock): 301>03-2361-F1.4 | MW.12B.17.D | . | Y-69 | 2025-12-31 12:30:57.710 | 2025\12\31\GC2_GC2\6720172.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.112.D | . | ALPS8-NGL | 2025-12-31 12:36:04.787 | 2025\12\30\FS3_PRB\6720211.dcm
+  removed (invalid Clock): 4955>B5.3-NGL-62 | MW.112.D | . | ALPS8-NGL | 2025-12-31 12:36:04.787 | 2025\12\30\FS3_PRB\6720212.dcm
+  removed (invalid Clock): 8A>YY2-201-K-CO | MW.1.3.D | . | Y-43 | 2025-12-31 12:38:46.827 | 2025\12\31\GC2_GC2\6720236.dcm
+  removed (invalid Clock): FIELD>OT-21 | 7892.36.D | . | OT-21 | 2025-12-31 12:39:30.750 | 2025\12\30\DIS_CROSS\6720246.dcm
+4013 rows need review:
+  row 3: no lookup match (MISC) | FIELD>EWE-69 | 06:00 | FS1-CCP-42-RG
+  row 18: no lookup match (MISC) | FIELD>J-45 | 03:00 | 19.1.U-DL@V3
+  row 27: no lookup match (MISC) | 46>PC-4604-BKP7 | 09:00 | MPU R TO F-L-MOOSE
+  row 28: no lookup match (MISC) | 46>PC-4604-BKP7 | 12:00 | MPU R TO F-L-MOOSE
+  row 31: no lookup match (MISC) | 4984>B5.3-NGL-87 | 06:00 | ALPS6-NGL
+  row 33: no lookup match (MISC) | 4906>D-15-472 | 03:00 | 02D-05E
+  row 41: no lookup match (MISC) | 59>H-74KA | 03:00 | NULL
+  row 54: no lookup match (MISC) | 46>PC-4610-DNC7 | 06:00 | MPU F TO L-MOOSE PC 14
+  row 55: no lookup match (MISC) | 46>PC-4610-DNC7 | 03:00 | MPU F TO L-MOOSE PC 14
+  row 56: no lookup match (MISC) | 4920>RB-42-2849 | 03:00 | LS04-05
+  row 57: no lookup match (MISC) | 4920>RB-42-2849 | 03:00 | LS04-05
+  row 60: no lookup match (MISC) | 4901>BL-19-647 | 06:00 | CGF-FFGU TIE
+  row 65: no lookup match (MISC) | 4906>DL-14-19216 | 09:00 | 02-FS3-NGL
+  row 66: no lookup match (MISC) | 4906>DL-14-19216 | 09:00 | 02-FS3-NGL
+  row 67: no lookup match (MISC) | 4906>DL-14-19216 | 06:00 | 02-FS3-NGL
+  row 68: no lookup match (MISC) | 4906>DL-14-19216 | 06:00 | 02-FS3-NGL
+  row 93: no lookup match (MISC) | 4901>WI-547-FNC7-N | 06:00 | SIP-IMF2-PSI
+  row 94: no lookup match (MISC) | 4901>WI-547-FNC7-N | 03:00 | SIP-IMF2-PSI
+  row 95: no lookup match (MISC) | 4901>WI-547-FNC7-N | 06:00 | SIP-IMF2-PSI
+  row 96: no lookup match (MISC) | 4901>WI-547-FNC7-N | 03:00 | SIP-IMF2-PSI
+  row 103: no lookup match (MISC) | FIELD>FG-2542-F2-6 | 06:00 | MPU E PAD FUEL 4
+  row 816: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 817: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 995: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 996: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 997: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 998: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 999: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1000: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1001: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1002: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1003: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1004: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1067: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1068: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1069: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1070: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1071: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1072: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1073: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1074: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1075: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1076: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1077: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1078: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1079: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1080: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1081: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1082: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1083: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1084: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1085: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1086: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1087: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1088: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1089: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1090: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1091: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1092: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1093: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1094: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1120: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1121: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1122: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1123: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1124: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1125: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1126: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1127: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1128: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1129: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1130: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1131: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1132: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1133: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1134: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1135: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1136: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1137: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1138: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1139: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1140: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1141: no lookup match (MISC) | 4920>B5.3-42-253 | 09:00 | LS04-05
+  row 1142: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1143: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1144: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1145: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1146: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1147: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1148: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1149: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1150: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1151: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1152: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1153: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1154: no lookup match (MISC) | 4920>B5.3-42-253 | 12:00 | LS04-05
+  row 1155: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1168: no lookup match (MISC) | 26>WI-2955-FNC7 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1169: no lookup match (MISC) | 26>WI-2955-FNC7 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1170: no lookup match (MISC) | 26>WI-2959-FNC6 | 12:00 | MPU C PAD WI 6 BCI SCR
+  row 1171: no lookup match (MISC) | 26>WI-2959-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1172: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1173: no lookup match (MISC) | 4920>B5.3-42-253 | 03:00 | LS04-05
+  row 1174: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1175: no lookup match (MISC) | 4920>B5.3-42-253 | 06:00 | LS04-05
+  row 1176: no lookup match (MISC) | 26>WI-2959-FNC6 | 12:00 | MPU C PAD WI 6 BCI SCR
+  row 1177: no lookup match (MISC) | 26>WI-2959-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1178: no lookup match (MISC) | 26>WI-2959-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1179: no lookup match (MISC) | 26>WI-2960-FNC6 | 03:00 | MPU C PAD WI 6 BCI SCR
+  row 1180: no lookup match (MISC) | 26>WI-2960-FNC6 | 06:00 | MPU C PAD WI 6 BCI SCR
+  row 1181: no lookup match (MISC) | 26>WI-2960-FNC6 | 03:00 | MPU C PAD WI 6 BCI SCR
+  row 1182: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1183: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1184: no lookup match (MISC) | 26>Z-2605-FNC6 | 12:00 | MPU C PAD WI 6 BCI SCR
+  row 1185: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1186: no lookup match (MISC) | 26>WI-2959-FNC6 | 03:00 | MPU C PAD WI 6 BCI SCR
+  row 1187: no lookup match (MISC) | 26>WI-2959-FNC6 | 12:00 | MPU C PAD WI 6 BCI SCR
+  row 1188: no lookup match (MISC) | 26>WI-2959-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1189: no lookup match (MISC) | 26>WI-2959-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1190: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1191: no lookup match (MISC) | 26>WI-2955-FNC7 | 06:00 | MPU C PAD WI 6 BCI SCR
+  row 1192: no lookup match (MISC) | 26>WI-2955-FNC7 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1193: no lookup match (MISC) | 26>WI-2955-FNC7 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1194: no lookup match (MISC) | 26>WI-2955-FNC7 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1195: no lookup match (MISC) | 26>Z-2605-FNC6 | 12:00 | MPU C PAD WI 6 BCI SCR
+  row 1196: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1197: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1198: no lookup match (MISC) | 26>Z-2605-FNC6 | 06:00 | MPU C PAD WI 6 BCI SCR
+  row 1199: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1200: no lookup match (MISC) | 26>WI-2955-FNC7 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1201: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1202: no lookup match (MISC) | 26>Z-2605-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1203: no lookup match (MISC) | 26>WI-2959-FNC6 | 09:00 | MPU C PAD WI 6 BCI SCR
+  row 1204: no lookup match (MISC) | 26>WI-2959-FNC6 | 03:00 | MPU C PAD WI 6 BCI SCR
+  row 1505: no lookup match (MISC) | 4922>RB-18-2835 | 06:00 | FS1-CCP-42-RG
+  row 1506: no lookup match (MISC) | 4922>RB-18-2835 | 09:00 | FS1-CCP-42-RG
+  row 1507: no lookup match (MISC) | 4922>RB-18-2835 | 06:00 | FS1-CCP-42-RG
+  row 1508: no lookup match (MISC) | 4922>RB-18-2835 | 09:00 | FS1-CCP-42-RG
+  row 1509: no lookup match (MISC) | 4922>RB-18-2835 | 06:00 | FS1-CCP-42-RG
+  row 1510: no lookup match (MISC) | 4922>RB-18-2835 | 09:00 | FS1-CCP-42-RG
+  row 1511: no lookup match (MISC) | 4922>RB-18-2835 | 06:00 | FS1-CCP-42-RG
+  row 1512: no lookup match (MISC) | 4922>RB-18-2835 | 09:00 | FS1-CCP-42-RG
+  row 1680: no lookup match (MISC) | 301>GC3-50097-FNC7 | 03:00 | NULL
+  row 1682: no lookup match (MISC) | 301>GC3-50097-FNC7 | 03:00 | NULL
+  row 1684: no lookup match (MISC) | 301>GC3-50097-FNC7 | 03:00 | NULL
+  row 1686: no lookup match (MISC) | 301>GC3-50097-FNC7 | 03:00 | NULL
+  row 1688: no lookup match (MISC) | 301>GC3-50097-FNC7 | 03:00 | NULL
+  row 1748: no lookup match (MISC) | 301>LB-03-8008 | 09:00 | NULL
+  row 1979: no lookup match (MISC) | 4922>RB-18-2835 | 03:00 | FS1-CCP-42-RG
+  row 1980: no lookup match (MISC) | 4922>RB-18-2835 | 03:00 | FS1-CCP-42-RG
+  row 1981: no lookup match (MISC) | 4922>RB-18-2835 | 12:00 | FS1-CCP-42-RG
+  row 1982: no lookup match (MISC) | 4922>RB-18-2835 | 12:00 | FS1-CCP-42-RG
+  row 1983: no lookup match (MISC) | 4922>RB-18-2835 | 12:00 | FS1-CCP-42-RG
+  row 1984: no lookup match (MISC) | 4922>RB-18-2835 | 03:00 | FS1-CCP-42-RG
+  row 1985: no lookup match (MISC) | 4922>RB-18-2835 | 03:00 | FS1-CCP-42-RG
+  row 2059: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 09:00 | ODS to OTP PO 12
+  row 2060: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 03:00 | ODS to OTP PO 12
+  row 2061: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 03:00 | ODS to OTP PO 12
+  row 2062: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 03:00 | ODS to OTP PO 12
+  row 2063: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 09:00 | ODS to OTP PO 12
+  row 2064: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 06:00 | ODS to OTP PO 12
+  row 2065: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 09:00 | ODS to OTP PO 12
+  row 2066: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 06:00 | ODS to OTP PO 12
+  row 2067: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 06:00 | ODS to OTP PO 12
+  row 2074: no lookup match (MISC) | 450>RB-02-N | 09:00 | NULL
+  row 2098: no lookup match (MISC) | 58>PC-2737 | 09:00 | MPU T14-CFP PC 14
+  row 2099: no lookup match (MISC) | 58>PC-2737 | 03:00 | PC-2737
+  row 2100: no lookup match (MISC) | 58>PC-2737 | 09:00 | MPU T14-CFP PC 14
+  row 2101: no lookup match (MISC) | 58>PC-2737 | 09:00 | MPU T14-CFP PC 14
+  row 2104: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 09:00 | ODS to OTP PO 12
+  row 2105: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 09:00 | ODS to OTP PO 12
+  row 2106: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 03:00 | ODS to OTP PO 12
+  row 2107: no lookup match (MISC) | P103>12"-PF-D-PN2-0016-3F-E | 03:00 | ODS to OTP PO 12
+  row 2129: no lookup match (MISC) | FIELD>CCP-STP FFG | 03:00 | CCP-STP FFG
+  row 2130: no lookup match (MISC) | FIELD>CCP-STP FFG | 03:00 | CCP-STP FFG
+  row 2131: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2132: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2133: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2134: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2135: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2136: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2137: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2138: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2139: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2140: no lookup match (MISC) | 4929>DND6-PP1-102 | 05:00 | CCP-STP FFG
+  row 2141: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2142: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2143: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2144: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2145: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2146: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2147: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2148: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
+  row 2149: no lookup match (MISC) | 4929>DND6-PP1-102 | 06:00 | CCP-STP FFG
+  row 2150: no lookup match (MISC) | 49401>F2.4-31-16081 | 03:00 | SIP-IMF2
+  row 2151: no lookup match (MISC) | 49401>F2.4-31-16081 | 03:00 | SIP-IMF2
+  row 2152: no lookup match (MISC) | 49401>F2.4-31-16081 | 03:00 | SIP-IMF2
+  row 2153: no lookup match (MISC) | 49401>F2.4-31-16081 | 03:00 | SIP-IMF2
+  row 2154: no lookup match (MISC) | 49401>F2.4-31-16081 | 09:00 | SIP-IMF2
+  row 2155: no lookup match (MISC) | 4929>DND6-PP1-102 | 03:00 | CCP-STP FFG
