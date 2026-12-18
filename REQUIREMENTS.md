@@ -52,6 +52,7 @@ The source CSV is not modified; rows are only left out of the Excel output.
 - Look up `EquipID` in `MIMIR_EQUIP_ID` of the Area of Responsibility file and return `AREA_OF_RESPONSIBILITY_CL`.
 - Matching is exact but not case sensitive.
 - If there is no match, enter `MISC`.
+- If the result is `NORTH`, enter `North Assets`.
 
 ### 6. InspectionID
 From `InspectID`:
@@ -81,6 +82,7 @@ Example: `003+78,029`00"-NP` → `003+78,029.00-NP`
    - Replace `/` with `-`
    - Remove every `*` (e.g. `**-16-10951` → `-16-10951`)
    - Remove every `:`
+   - Add `.dcm` to the end (after any `_1`, `_2` number, e.g. `K-74_450MW.14.16.D_20220806_0300_1.dcm`)
 3. If the same Filename occurs more than once, keep only the row(s) with the **most recent `Date`**, and only if that Date is in **2020 or later**. All other rows in the group are removed. Rows with `Date` = NULL (or not a date) in a duplicate group are removed. Rows with a unique Filename are always kept, whatever their Date. If no row in a duplicate group is 2020 or later, the whole group is removed.
 4. If the same Filename still occurs more than once (rows tied on the most recent Date), keep the **first** row in source order and remove the others. No sequence numbers are added.
 

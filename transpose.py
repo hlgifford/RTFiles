@@ -260,6 +260,8 @@ def main():
             resp = lookup.get(eid.upper(), "")
             matched = bool(resp)
             resp = resp or "MISC"
+            if resp.strip().upper() == "NORTH":
+                resp = "North Assets"
             iid = clean_inspect(insp)
             if archive:   # CreateDate (and Filename date) from FIRSTARCHIVEDATE date part
                 cd = create_date_from_date(row[4].strip()[:10])
@@ -309,6 +311,8 @@ def main():
     else:
         later_dups = []
         number_duplicates(all_rows)
+    for r in all_rows[1:]:  # extension goes last, after any _1, _2 numbering
+        r[-1] += ".dcm"
     write_xlsx(out, all_rows)
     print(f"Wrote {out} ({len(all_rows) - 1} rows, {excluded} rows containing {EXCLUDE} removed, {test_rows} rows with Test in Area or InspectID removed, {wrong_year} rows with {headers[rule_col]} not in {a.year} removed, {wrong_date_year} rows with a Date value not in {a.year} removed, {len(bad_clock)} rows with invalid Clock removed, {dup_paths} rows with duplicate Path removed, {len(old_dups)} duplicate-Filename rows removed (not the most recent 2020+ date), {len(later_dups)} repeated Filename rows removed (first kept), {numbered} rows numbered _1, _2, ...)")
     for r in bad_clock:
